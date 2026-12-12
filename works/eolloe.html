@@ -1,0 +1,506 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="언로이(eolloe) 상세페이지. 회의 전 독립 사고와 준비도 체크부터 5W2H 안건 설계, 대안 비교, 회의록 확정·Notion 공유까지 잇는 팀 의사결정 도구입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>언로이 (eolloe) 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">언로이 (eolloe)</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 02 · TEAM DECISION SAAS</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 배포 · 실사용</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">언로이 (eolloe)</h1>
+        <p class="detail-subtitle">회의 전 각자의 독립 사고를 준비도 지표로 확인하고, 5W2H 안건 설계와 대안 검토, 결정 근거 기록까지 하나로 잇는 조직 의사결정 서비스입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“회의실에 들어가기 전에 생각을 정리하고, 끝날 때는 결정의 이유와 다음 실행을 한 번에 확정합니다.”</h3>
+          <p>단순 회의록 도구가 아니라 <strong>평균 준비도 75% 이상 기준</strong>과 <strong>관점 전환형 5W2H AI 안건 설계</strong>를 통해, ‘결론 없는 회의’를 ‘근거가 남는 의사결정’으로 바꿉니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>팀 의사결정 · 회의 운영 SaaS</strong>
+            <span>공유/보고 · 의사결정 · 문제해결 3유형</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>기획 · 브랜드 · 풀스택 개발</strong>
+            <span>멀티테넌트 RLS · AI 설계 · 운영 배포</span>
+          </div>
+          <div class="meta-cell">
+            <small>CORE METRIC</small>
+            <strong>평균 준비도 75% 개시 기준</strong>
+            <span>역할 4단계(creator · admin · lead · member)</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>운영 배포 · 실계정 검증</strong>
+            <span>GitHub 비공개 · 멀티 회사 RLS 격리</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">회의가 길어지고 결론이 흐려지는 이유는<br>회의실 밖에서 이미 시작됩니다.</h2>
+          </div>
+          <p class="section-desc">기업 AX 교육과 조직 회의를 함께 운영하며 반복적으로 마주한 세 가지 의사결정 병목에서 출발했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">UNPREPARED ENTRY</span>
+            </div>
+            <h3>준비 없이 들어오는 회의</h3>
+            <p>안건과 배경 자료를 회의 시작 직전에야 처음 읽다 보니, 1시간 중 절반을 상황 설명으로 소모하고 정작 선택과 판단은 미뤄집니다.</p>
+            <ul>
+              <li>참석자별 사전 사고 여부 확인 불가</li><li>발언권이 큰 사람 의견으로 쏠림</li><li>회의 유형(보고·결정·해결)이 뒤섞임</li>
+            </ul>
+            <p class="audience">해법: 회의 전 독립 사고 입력과 평균 준비도 75% 기준</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">MISSING ALTERNATIVES</span>
+            </div>
+            <h3>대안 비교 없는 단일안 통과</h3>
+            <p>안건이 추상적으로 올라오면 찬반 논쟁만 반복됩니다. 어떤 조건에서 어떤 대안이 나은지 비교할 틀이 필요합니다.</p>
+            <ul>
+              <li>고정 질문 양식은 형식적 복붙에 그침</li><li>대안별 트레이드오프 정리 누락</li><li>결정 뒤 왜 그렇게 정했는지 기억 소실</li>
+            </ul>
+            <p class="audience">해법: 관점 전환형 5W2H AI 안건·대안 설계</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">POST-MEETING GAP</span>
+            </div>
+            <h3>확정과 공유가 끊긴 회의록</h3>
+            <p>회의가 끝나도 회의록 초안이 여기저기 흩어지고, 녹음 파일 보관 부담과 공유 지연 때문에 실행 항목이 누락됩니다.</p>
+            <ul>
+              <li>임시 초안과 확정 회의록의 경계 모호</li><li>녹음 원본 장기 보관에 따른 보안 부담</li><li>외부 협업 도구(Notion)로 다시 옮겨 적는 수고</li>
+            </ul>
+            <p class="audience">해법: 원클릭 저장·공유 확정 + 녹음 전사 후 즉시 삭제</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">고정 질문 폼에서<br>관점 전환형 AI 안건·확정 파이프라인으로.</h2>
+          </div>
+          <p class="section-desc">초기 회의준비도 체크 앱에서 출발해, 실제 기업 팀 운영 피드백을 반영하며 브랜드(‘언로이’)와 다중 회사 격리 구조까지 고도화했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>사전 독립 사고 · 준비도 75%</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">5W2H AI 안건·대안 설계</span>
+            <span class="flow-arrow">→</span>
+            <span>회의 진행 · 결정 근거 기록</span>
+            <span class="flow-arrow">→</span>
+            <span>원클릭 확정 · Notion 내보내기</span>
+          </div>
+          <span class="flow-caption">운영 배포 중 · 지속 회귀 검증</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 설계</p>
+            <h3>준비도 기준과 3유형 모델</h3>
+            <p>회의를 공유/보고·의사결정·문제해결 3가지로 나누고, 평균 준비도 75%를 넘는 시점에 회의를 열도록 구조화했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 고도화</p>
+            <h3>관점 전환형 5W2H AI 도입</h3>
+            <p>고정 설문 방식을 폐기하고 Gemini 기반 관점 전환형 5W2H 대화로 안건과 대안을 함께 깎아내는 흐름으로 개편했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 운영 체계</p>
+            <h3>멀티 회사 RLS와 4단계 권한</h3>
+            <p><code>company_id</code> 기반 Supabase RLS와 4단계 권한(creator/admin/lead/member), 휴지통 복구 경계를 정립했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 안정화</p>
+            <h3>원클릭 확정 · 출력 한도 보강</h3>
+            <p><code>저장하고 공유</code> 한 번으로 확정 전환되도록 단순화하고, 대안 설계 출력 한도(65,536 토큰)와 회귀 테스트 체계를 다졌습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">ARCHITECTURE PRINCIPLE · 운영에서 굳힌 원칙</span>
+          <h3>“핵심 파생 로직은 컴포넌트 밖 순수 모듈로 빼고, 사용자 알림은 단일 창구로 통일합니다.”</h3>
+          <p>실운영 중 휴지통 필터(<code>!deletedAt</code>) 누락 재발을 겪은 뒤 파생 집계를 <code>src/lib/</code> 테스트 가능 모듈로 분리했고, 알림 UI도 단일 팝업 컴포넌트로 고정해 상태 혼선을 없앴습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">회의 전·중·후 전 과정을<br>여섯 가지 기능으로 단단히 연결했습니다.</h2>
+          </div>
+          <p class="section-desc">독립 사고에서 최종 공유까지 끊기지 않는 업무 흐름과 보안 경계를 함께 설계했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">READINESS CHECK</span>
+            </div>
+            <h3>사전 독립 사고 & 준비도 75% 게이트</h3>
+            <p>참석자가 회의 전 자신의 관점과 질문을 먼저 작성해야 전체 준비도가 올라갑니다. 평균 75% 기준을 시각화해 준비된 회의를 유도합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">5W2H AI DESIGN</span>
+            </div>
+            <h3>관점 전환형 5W2H 안건·대안 설계</h3>
+            <p>Gemini(<code>gemini-3.5-flash-lite</code>)가 모호한 안건을 5W2H 질문으로 구체화하고, 복수의 실행 대안과 검토 기준을 함께 도출합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">MULTI-TENANT RLS</span>
+            </div>
+            <h3>회사별 데이터 격리와 4단계 권한</h3>
+            <p><code>company_id</code>와 Supabase RLS 정책으로 조직 간 데이터를 완전히 분리하고, creator·admin·lead·member 역할별 접근을 제어합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">ONE-CLICK CONFIRM</span>
+            </div>
+            <h3>원클릭 회의록 확정 & Notion 내보내기</h3>
+            <p>미공유 회의록은 ‘작성 중’으로 유지하고, <code>저장하고 공유</code> 한 번으로 확정 상태(<code>minutes_confirmed</code>) 전환 및 Notion 연동을 수행합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">05</span>
+              <span class="feature-tag">PRIVACY FIRST</span>
+            </div>
+            <h3>녹음 원본 전사 후 삭제 정책</h3>
+            <p>회의 음성은 전사 완료 직후 원본을 삭제하고 STT 원문을 기본 저장하지 않아, 조직 내부 논의의 보안 부담을 최소화했습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">06</span>
+              <span class="feature-tag">SAFE RECOVERY</span>
+            </div>
+            <h3>회의 목록·회의록 이중 휴지통</h3>
+            <p>회의 목록과 확정 회의록의 휴지통을 분리 관리하고, 권한 있는 역할만 복구·영구 삭제할 수 있도록 안전장치를 두었습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">준비도에서 확정 회의록까지,<br>한 화면 흐름으로 이어집니다.</h2>
+          </div>
+          <p class="section-desc">운영 화면의 핵심 정보 구조를 비식별 샘플 회의로 재구성한 인터페이스 블루프린트입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 회의 목록 &amp; 준비도 대시보드</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>EOLLOE · MEETINGS</span><span class="ui-badge-today" style="background:#165424;">준비도 84%</span></div>
+                <div class="ui-group ui-group--education"><p class="ui-group-label">의사결정 · 진행 가능</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>하반기 AX 교육 커리큘럼 개편안</span></div><div style="font-size:10.5px;color:#666;padding-left:21px;">참석 5명 · 사전 의견 5/5 제출 · 대안 3건</div></div>
+                <div class="ui-group"><p class="ui-group-label">문제해결 · 준비 중 (60%)</p><div class="ui-task"><span class="ui-chk"></span><span>신규 온보딩 자료 전달 지연 해소</span></div></div>
+            </div>
+            <p class="mockup-caption">조회 완료 전 빈 상태 오인을 막기 위해 store hydration 확인 후 목록을 렌더링합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 5W2H AI 대안 설계</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>AI 안건 설계</span><span style="font-size:10px;color:#7a1220;font-weight:700;">5W2H DIALOGUE</span></div>
+                <div class="ui-ai-box" style="margin-top:0;"><strong>✦ 관점 전환 질문</strong>“교육 시간 단축이 목표인가요, 현업 적용률 향상이 우선인가요?”</div>
+                <div style="margin-top:10px;padding:9px;background:#fff;border:1px solid #e4e5e1;border-radius:8px;font-size:11px;line-height:1.6;">
+                  <strong style="display:block;margin-bottom:3px;">도출된 대안 비교</strong>
+                  • A안: 4시간 집중 실습 + 사후 과제 1회<br>
+                  • B안: 2시간×2회 분할 + 현업 문서 점검
+                </div>
+            </div>
+            <p class="mockup-caption">고정 양식 대신 대화형 질문으로 안건의 핵심 조건과 대안 2~3건을 구조화합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 확정 회의록 &amp; Notion 공유</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>MINUTES CONFIRMED</span><span style="font-size:10px;color:#165424;font-weight:700;">확정됨</span></div>
+                <div class="ui-suggest-card" style="margin-top:0;border-left-color:#1d4e89;"><small style="color:#1d4e89;">결정 사항 · 근거 기록</small><p>B안(2시간×2회 분할) 채택. 1회차 산출물을 다음 주 실무에 바로 대조할 수 있어 전이 효과가 높음.</p><div class="ui-suggest-actions"><span class="ui-mini-btn">Notion 내보내기</span><span class="ui-mini-btn ui-mini-btn--ghost">실행 항목 3건</span></div></div>
+            </div>
+            <p class="mockup-caption">원클릭 저장·공유로 확정 상태를 고정하고, Notion 워크스페이스로 결과를 내보냅니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">멀티 회사 보안 경계와<br>AI 응답 안정성을 함께 설계했습니다.</h2>
+          </div>
+          <p class="section-desc">Next.js + Supabase RLS + Gemini + Notion 연동으로 실제 팀이 안심하고 쓸 수 있는 운영 구조를 구축했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="언로이 (eolloe) 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>WEB CLIENT</small>
+                <strong>Next.js · TypeScript UI</strong>
+                <span>회의 준비 · 5W2H 설계 · 확정 회의록</span>
+              </div>
+              <div class="arch-node">
+                <small>AUTH &amp; TENANCY</small>
+                <strong>Supabase Auth (PKCE)</strong>
+                <span>company_id · 4단계 역할 권한</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>DATABASE &amp; RLS</small>
+                <strong>Supabase PostgreSQL + RLS</strong>
+                <span>meetings · alternatives · confirmed_minutes · task_items · trash</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>AI ENGINE</small>
+                <strong>Gemini 3.5 Flash Lite</strong>
+                <span>5W2H 질문 · 대안 설계 (MAX 65,536)</span>
+              </div>
+              <div class="arch-node">
+                <small>EXPORT</small>
+                <strong>Notion API 연동</strong>
+                <span>확정 회의록 · 실행 과제 외부 공유</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>FRONTEND</small>
+            <ul>
+              <li>Next.js (App Router)</li><li>TypeScript</li><li>Tailwind CSS</li><li>단일 Notice Popup 패턴</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>BACKEND &amp; DB</small>
+            <ul>
+              <li>Supabase PostgreSQL</li><li>Row Level Security (RLS)</li><li>Supabase Auth (PKCE)</li><li>Vercel Production 배포</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>AI &amp; EXPORT</small>
+            <ul>
+              <li>Gemini 3.5 Flash Lite</li><li>5W2H 구조화 응답 검증</li><li>Notion API 내보내기</li><li>음성 전사 후 원본 삭제</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>QUALITY</small>
+            <ul>
+              <li><code>src/lib/*.test.mjs</code> 단위 테스트</li><li><code>!deletedAt</code> 파생 로직 분리</li><li>운영 ROLLBACK 상태 검증</li><li>별도 리더십 앱 분리 유지</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 01 · AUTH</small>
+            <h4>PKCE 쿠키 분리와 RLS 매핑</h4>
+            <p>로컬 <code>localhost</code>·<code>127.0.0.1</code> 혼용으로 인한 PKCE 쿠키 분리를 통일하고, <code>users.auth_user_id</code> NULL 여부를 RLS 점검 1순위로 표준화했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 02 · STATE</small>
+            <h4>휴지통 항목 집계 누락 재발 차단</h4>
+            <p>컴포넌트마다 흩어졌던 <code>!deletedAt</code> 필터를 테스트 가능한 <code>src/lib/</code> 순수 모듈로 추출해 목록·카드·집계 일관성을 확보했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 03 · AI OUTPUT</small>
+            <h4>대안 설계 중간 잘림(MAX_TOKENS) 해소</h4>
+            <p>긴 안건 대화에서 대안 JSON이 끊기던 문제를 최대 출력 65,536 토큰 설정과 응답 구조 검증기로 해결해 운영 배포했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 배포 · 실사용</span>
+            <h3>운영 배포 및 실계정 검증 단계</h3>
+            <p>Vercel 운영 환경과 Supabase DB·Gemini 생성이 정상 가동 중입니다. 고객 실계정 기준 회의록·공유 권한 세부 시나리오 점검을 이어가고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>저장소 비공개 유지</h3>
+            <p>멀티 회사 RLS 정책과 조직 운영 로직이 포함되어 있어 현재 GitHub 비공개 저장소로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">운영 배포 · 실계정 검증</span>
+            <h3>조직 계정 검증 단계</h3>
+            <p>승인된 조직 계정으로 회의 흐름을 검증했습니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="bbosun-erp.html"><span aria-hidden="true">←</span> 이전: 뽀순ERP</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="ai-career-curation.html">다음: AI 진로 큐레이션 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 02</span></p>
+      <p>언로이 (eolloe) 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

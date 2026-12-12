@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="pdf_image_extractor 상세페이지. PyMuPDF와 Tkinter GUI로 PDF 내 이미지를 일괄 추출하고 원하는 페이지만 원본 덮어쓰기 없이 새 PDF로 저장하는 Windows 설치형 도구입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>pdf_image_extractor 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">pdf_image_extractor</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 06 · PDF IMAGE &amp; PAGE TOOL</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 단일 설치본</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">pdf_image_extractor</h1>
+        <p class="detail-subtitle">PDF 문서 속 원본 이미지를 한 번에 폴더로 추출하고, <code>1,3,5-8</code>처럼 지정한 페이지만 원본 덮어쓰기 없이 새 PDF로 분리 저장하는 로컬 GUI 도구입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“외부 클라우드 PDF 사이트에 민감한 문서를 올리지 않고, 내 PC에서 이미지 추출과 페이지 분리를 처리합니다.”</h3>
+          <p>Python + PyMuPDF + Tkinter GUI로 구축하고 <strong>Inno Setup 기반 Windows x64 단일 설치파일(33.8MB)</strong>까지 빌드해 별도 Python 환경 없이 즉시 사용할 수 있습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>오프라인 PDF 이미지 · 페이지 도구</strong>
+            <span>이미지 일괄 추출 + 선택 페이지 분리</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>1인 개발 · 안전장치 · 설치본 빌드</strong>
+            <span>PyMuPDF · Tkinter · Inno Setup</span>
+          </div>
+          <div class="meta-cell">
+            <small>SAFETY</small>
+            <strong>100% 오프라인 · 원본 덮어쓰기 차단</strong>
+            <span>타임스탬프 새 폴더 자동 출력</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>완성 · 33.8MB 설치본 검증 완료</strong>
+            <span>로컬 실행형 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">PDF에서 그림 몇 장과 페이지만 뽑으려 해도<br>보안 때문에 온라인 변환 사이트를 쓸 수 없었습니다.</h2>
+          </div>
+          <p class="section-desc">교안·제안서·계약 자료를 외부 서버에 올리지 않고 빠르게 분해하기 위해 만들었습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">DATA LEAKAGE</span>
+            </div>
+            <h3>외부 무료 PDF 사이트 업로드의 보안 위험</h3>
+            <p>강의 원고나 내부 제안서를 온라인 PDF 분리 사이트에 올리는 순간 보안 경계가 무너집니다.</p>
+            <ul>
+              <li>민감 문서의 외부 서버 잔류 우려</li><li>유료 PDF 편집기 구독 비용 부담</li><li>캡처로 이미지를 따면 해상도 급락</li>
+            </ul>
+            <p class="audience">해법: 100% 오프라인 PyMuPDF 원본 이미지 추출</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">PAGE SPLITTING</span>
+            </div>
+            <h3>필요한 페이지만 골라 묶는 반복 작업</h3>
+            <p>수십 쪽 문서에서 특정 구간(<code>1,3,5-8</code>)만 따로 떼어내 전달할 때마다 인쇄-PDF 저장을 수동 반복해야 했습니다.</p>
+            <ul>
+              <li>불연속 페이지 조합 추출 번거로움</li><li>실수로 원본 파일에 덮어쓸 위험</li><li>결과 파일 정리 폴더가 매번 어지러움</li>
+            </ul>
+            <p class="audience">해법: 범위 문자열 파싱 + 원본 덮어쓰기 차단 + 타임스탬프 폴더</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">NON-DEV SETUP</span>
+            </div>
+            <h3>설치 과정이 복잡하면 쓰지 않게 되는 도구</h3>
+            <p>파이썬 명령어로만 실행되면 급한 실무 순간에 손이 가지 않습니다.</p>
+            <ul>
+              <li>실행창·GUI 혼선</li><li>다른 PC 이동 시 PyMuPDF 재설치 부담</li><li>바로가기 경로 유실</li>
+            </ul>
+            <p class="audience">해법: Inno Setup 33.8MB 단일 설치파일 + 바탕화면 바로가기</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">단순 이미지 추출기에서<br>페이지 분리·Inno Setup 설치본까지.</h2>
+          </div>
+          <p class="section-desc">이미지 일괄 추출로 시작해 실무 요청이 잦던 선택 페이지 PDF 저장을 덧붙이고, 33.8MB 경량 설치본으로 다듬었습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>PDF 선택 (오프라인)</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">이미지 일괄 추출</span>
+            <span class="flow-arrow">→</span>
+            <span>선택 페이지 (1,3,5-8) 분리</span>
+            <span class="flow-arrow">→</span>
+            <span>바탕화면 안전 저장</span>
+          </div>
+          <span class="flow-caption">완성 · 33.8MB Windows x64 설치본 검증 완료</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 추출기</p>
+            <h3>PyMuPDF 원본 이미지 일괄 추출</h3>
+            <p>PDF 내부 임베드 이미지를 해상도 손실 없이 바탕화면 타임스탬프 새 폴더로 일괄 저장하는 GUI를 구현했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 기능 확장</p>
+            <h3>선택 페이지 PDF 분리 + 덮어쓰기 차단</h3>
+            <p><code>3</code>, <code>1,3,5-8</code> 형식의 페이지 범위 입력으로 새 PDF를 저장하되 원본 파일 덮어쓰기는 코드로 차단했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 설치본</p>
+            <h3>Inno Setup 단일 설치파일 패키징</h3>
+            <p>Python과 PyMuPDF를 번들링해 무인 설치·실행·제거 검증을 통과한 Windows x64 설치파일을 완성했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 경량 재빌드</p>
+            <h3>33.8MB 최신 설치본 재검증</h3>
+            <p>초기 61MB에서 33.8MB로 경량화된 최신 설치본을 재빌드하고 독립 실행 및 창 응답을 최종 확인했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">UTILITY DESIGN · 작은 도구의 완성도</span>
+          <h3>“파일을 다루는 도구는 기능 하나를 더 넣기보다 ‘원본 덮어쓰기를 막는 저장 방식’가 먼저입니다.”</h3>
+          <p>추출 이미지는 항상 타임스탬프가 붙은 새 폴더에 만들고, 페이지 분리 시 원본 경로와 같으면 저장을 차단해 실무 중 파일 손실 가능성을 없앴습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">오프라인 PDF 작업에 가장 자주 쓰는<br>네 가지 기능을 가볍게 담았습니다.</h2>
+          </div>
+          <p class="section-desc">인터넷 연결 없이 즉시 켜지고 결과를 예측할 수 있습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">RAW IMAGE EXTRACT</span>
+            </div>
+            <h3>원본 해상도 이미지 일괄 추출</h3>
+            <p>PyMuPDF로 PDF 안의 모든 이미지를 캡처 손실 없이 꺼내 바탕화면 <code>PDF이미지추출_원본이름_시각</code> 폴더에 저장합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">PAGE RANGE SPLIT</span>
+            </div>
+            <h3>선택 페이지(<code>1,3,5-8</code>) 새 PDF 저장</h3>
+            <p>단일 페이지와 구간 범위를 조합해 원하는 페이지만 새 PDF 1개로 묶어 내보냅니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">OVERWRITE GUARD</span>
+            </div>
+            <h3>원본 파일 덮어쓰기 원천 차단</h3>
+            <p>출력 파일명이 원본 PDF와 동일할 경우 저장을 막아 실수로 원본 문서를 훼손하는 사고를 예방합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">33.8MB INSTALLER</span>
+            </div>
+            <h3>Python 불필요 Inno Setup 단일 설치본</h3>
+            <p>33.8MB Windows x64 설치파일 하나로 다른 PC에서도 바로 설치하고 바탕화면 바로가기로 실행합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">파일 고르기, 범위 입력, 저장까지<br>한 창에서 바로 끝납니다.</h2>
+          </div>
+          <p class="section-desc">Tkinter 데스크탑 GUI와 안전 출력 구조를 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 이미지 일괄 추출</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PDF IMAGE EXTRACTOR</span><span style="color:#165424;font-weight:700;">100% OFFLINE</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">출력 폴더 자동 생성</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>PDF이미지추출_제안서_20261127/</span></div></div>
+            </div>
+            <p class="mockup-caption">원본 해상도 그대로 폴더에 정렬해 교안·상세페이지 소재로 바로 씁니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 선택 페이지 분리 저장</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PAGE SPLIT</span><span style="color:#7a1220;font-weight:700;">원본 보호 ON</span></div><div style="background:#fff;border:1px solid #e4e5e1;border-radius:8px;padding:9px;font-size:11px;">페이지 입력: <strong>1, 3, 5-8</strong> → 새 PDF 1개 저장<br><span style="color:#a3283c;font-size:10px;">원본 경로 동일 시 덮어쓰기 자동 차단</span></div>
+            </div>
+            <p class="mockup-caption">불연속 페이지도 쉼표와 하이픈으로 한 번에 뽑아냅니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 33.8MB 설치본 패키징</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>INNO SETUP x64</span><span style="color:#1d4e89;font-weight:700;">33.8 MB</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• Python · PyMuPDF 내장<br>• 무인 설치 · 창 응답 · 제거 검증 완료</div>
+            </div>
+            <p class="mockup-caption">별도 런타임 설치 없이 어느 Windows PC에서도 즉시 가동됩니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">PyMuPDF 엔진과 경량 Tkinter GUI,<br>Inno Setup 배포의 깔끔한 조합입니다.</h2>
+          </div>
+          <p class="section-desc">외부 네트워크 요청 0건의 완전 오프라인 아키텍처입니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="pdf_image_extractor 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUT</small>
+                <strong>로컬 PDF 파일 + 범위 식</strong>
+                <span>예: 3 또는 1,3,5-8</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>OFFLINE GUI</small>
+                <strong>Tkinter (app.py) + PyMuPDF 엔진</strong>
+                <span>이미지 추출 · 페이지 재조립 · 덮어쓰기 차단</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>OUTPUT &amp; BUILD</small>
+                <strong>새 폴더/PDF + Inno Setup exe</strong>
+                <span>33.8MB 단일 설치파일 · 바탕화면 바로가기</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>CORE</small>
+            <ul>
+              <li>Python 3</li><li>PyMuPDF (fitz)</li><li>Tkinter 데스크탑 GUI</li><li><code>tray.py</code> 서브프로세스 실행</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SAFETY</small>
+            <ul>
+              <li>완전 오프라인 로컬 처리</li><li>원본 PDF 덮어쓰기 차단</li><li>타임스탬프 출력 폴더 생성</li><li>입력 범위 파싱 검증</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>PACKAGING</small>
+            <ul>
+              <li>PyInstaller + Inno Setup</li><li><code>build_installer.ps1</code></li><li>33.8MB 경량 Windows x64</li><li>바탕화면 바로가기 자동 생성</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>STATUS</small>
+            <ul>
+              <li>할 일 잔여 없음(완료)</li><li>무인 설치·제거 검증 통과</li><li>독립 창 응답 확인</li><li>실무 상시 활용 중</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · UX</small>
+            <h4>원본 덮어쓰기 사고 사전 차단</h4>
+            <p>페이지 분리 저장 시 대상 경로가 원본과 같으면 즉시 경고하고 차단해 문서 유실을 막았습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · SIZE</small>
+            <h4>설치본 61MB → 33.8MB 경량화</h4>
+            <p>빌드 구성을 정리해 최신 재배포 설치본 용량을 절반 가까이 줄이면서도 독립 실행 응답을 유지했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · CLARITY</small>
+            <h4>트레이→GUI 창 실행 구조 문서화</h4>
+            <p>웹서버로 오인하지 않도록 <code>tray.py</code>가 Tkinter GUI 창을 띄우는 정상 동작 구조를 정본 문서에 명확히 정리했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 단일 설치본</span>
+            <h3>완성 · 33.8MB 설치본 운영 중</h3>
+            <p>이미지 추출과 선택 페이지 분리 기능, Inno Setup 단일 설치본 검증까지 완료해 실무에 상시 사용 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 실무 배포용 유틸리티로 비공개 관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">Windows x64 오프라인 앱</span>
+            <h3>오프라인 단일 설치본 완료</h3>
+            <p>네트워크 없이 로컬에서 동작하는 문서 처리 도구입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-yt-dl.html"><span aria-hidden="true">←</span> 이전: yt-dl</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-slide-master.html">다음: slide-master <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 06</span></p>
+      <p>pdf_image_extractor 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

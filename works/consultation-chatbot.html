@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="교육·코칭 상담챗봇 상세페이지. 단일 지식베이스 근거 응답과 코드 레벨 금액 노출 차단 가드(회귀 테스트 9건 통과), 상담 리드 저장 API를 구현했습니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>교육·코칭 상담챗봇 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">교육·코칭 상담챗봇</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 05 · INQUIRY GUARD CHATBOT</span>
+          <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>1차 완성 · 미배포</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">교육·코칭 상담챗봇</h1>
+        <p class="detail-subtitle">교육·코칭 문의를 AI가 1차 응대하고 연락처를 접수하되, 대외 비공개 코칭 금액은 코드 레벨 가드로 원천 차단하는 상담 도우미입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“프롬프트 지시만 믿지 않고, 한글 금액 패턴을 잡아내는 코드 방어선으로 비공개 정책을 지킵니다.”</h3>
+          <p>단일 근거 문서(<code>knowledge.md</code>) 기반 응대 API, <strong>한글 단어 경계 함정을 해결한 금액 차단 가드(회귀 테스트 9건 통과)</strong>, 그리고 상담 신청 저장 API까지 1차 구현을 마친 상태입니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>고객 문의 응대 · 리드 접수 챗봇</strong>
+            <span>1차 응대 + 담당 코치 연결</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>기획 · UI · 서버리스 API · 가드 테스트</strong>
+            <span>JS 서버리스 함수 · 회귀 테스트 구축</span>
+          </div>
+          <div class="meta-cell">
+            <small>SAFETY GUARD</small>
+            <strong><code>leaksCoachingPrice()</code> 코드 방어</strong>
+            <span><code>guard.test.js</code> 9건 전수 통과</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>1차 구현 완료 · 미배포</strong>
+            <span>로컬 미리보기 가능 · 키·배포 위치 대기</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">고객 문의를 AI에 맡길 때 가장 위험한 것은<br>‘말하지 말아야 할 것’을 말해 버리는 일입니다.</h2>
+          </div>
+          <p class="section-desc">강의·코칭 문의를 24시간 응대하면서도 사업 정책과 사실 정확성을 지키기 위해 세 가지 과제를 먼저 풀었습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">PROMPT BYPASS</span>
+            </div>
+            <h3>프롬프트 지시만으로 막히지 않는 정보 유출</h3>
+            <p>“코칭 금액은 말하지 마라”고 시스템 프롬프트에 적어도, 유도 질문을 받으면 LLM이 지식 문서 속 숫자를 그대로 출력하는 사고가 일어납니다.</p>
+            <ul>
+              <li>비공개 코칭 3종(비즈니스·라이프·가업승계) 금액 보호 필요</li><li>모델 응답이 그대로 고객 화면에 노출될 위험</li><li>한글 조사(“280만원입니다”)에서 일반 정규식 누락</li>
+            </ul>
+            <p class="audience">해법: 서버 응답 직전 <code>leaksCoachingPrice()</code> 코드 가드</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">SOURCE DRIFT</span>
+            </div>
+            <h3>흩어진 안내 문구와 FAQ 불일치</h3>
+            <p>블로그·제안서·메신저마다 소개 내용이 조금씩 달라지면 고객 혼선이 커지고, 수정할 때마다 코드를 다시 고쳐야 합니다.</p>
+            <ul>
+              <li>답변 근거를 코드에 하드코딩하면 수정 지연</li><li>실제 서비스 범위 밖 내용을 AI가 임의 약속할 위험</li><li>지식 갱신 시 재배포 없이 반영할 구조 필요</li>
+            </ul>
+            <p class="audience">해법: 단일 <code>knowledge.md</code> + <code>KNOWLEDGE_URL</code> 5분 캐시 주입</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">DEAD-END CHAT</span>
+            </div>
+            <h3>대화만 하고 사라지는 상담 문의</h3>
+            <p>AI가 답을 해줘도 고객 연락처와 희망 주제가 담당 코치에게 넘어오지 않으면 실제 교육·코칭 상담으로 이어지지 않습니다.</p>
+            <ul>
+              <li>대화에서 상담 신청으로 전환할 가벼운 폼 필요</li><li>DB 미연결 단계에서도 문의 유실 방지 필요</li><li>서버 없이 화면을 먼저 검수할 수 있어야 함</li>
+            </ul>
+            <p class="audience">해법: <code>api/lead.js</code>(Supabase/로그 폴백) + 무서버 미리보기 모드</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">UI·API·지식베이스·금액 가드까지<br>1차 골격을 먼저 검증했습니다.</h2>
+          </div>
+          <p class="section-desc">외부 공개 전에 가장 치명적인 정책 사고(비공개 가격 유출)부터 테스트 코드로 고정하고, 실제 배포 전 검수 항목을 정리해 두었습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>고객 질문 입력</span>
+            <span class="flow-arrow">→</span>
+            <span>knowledge.md 근거 조회</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">leaksCoachingPrice() 가드</span>
+            <span class="flow-arrow">→</span>
+            <span>상담 신청 저장 (api/lead)</span>
+          </div>
+          <span class="flow-caption">1차 구현·가드 테스트 통과 · 배포 전 검수 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 구조</p>
+            <h3>가벼운 4파일 서버리스 아키텍처</h3>
+            <p><code>index.html</code>, <code>api/chat.js</code>, <code>api/lead.js</code>, <code>knowledge.md</code> 4개 핵심 파일로 유지보수 복잡도를 낮췄습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 방어</p>
+            <h3>한글 정규식 버그 발견 및 가드 고정</h3>
+            <p>JS 정규식의 <code>\b</code>가 한글에 동작하지 않아 ‘280만원입니다’가 통과되는 결함을 실제 발견해 제거하고 회귀 테스트 9건으로 고정했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 미리보기</p>
+            <h3>무서버 로컬 미리보기 모드 지원</h3>
+            <p>API 키나 서버 없이 <code>index.html</code>만 열어도 화면과 상담 신청 흐름을 검토할 수 있게 미리보기 모드를 넣었습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 대기</p>
+            <h3>지식 검수와 배포 위치 결정</h3>
+            <p><code>knowledge.md</code> 사실 검수, 코칭 가격 공개 여부 결정, 임베드 위치(홈페이지/링크/노션) 확정 후 Vercel 배포 예정입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">ENGINEERING LESSON · 한글 LLM 가드 교훈</span>
+          <h3>“비공개 정책은 프롬프트가 아니라 결정적 코드와 회귀 테스트로 지킵니다.”</h3>
+          <p>실제 테스트에서 영문 기준 <code>\b</code> 단어 경계가 한글 금액 표현을 놓치는 현상을 잡아낸 뒤, <strong><code>api/chat.js</code> 수정 시 <code>node guard.test.js</code> 실행</strong>을 필수 규칙으로 못 박았습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">고객 응대부터 리드 수집, 정책 방어까지<br>네 가지 핵심 모듈로 구성했습니다.</h2>
+          </div>
+          <p class="section-desc">복잡한 프레임워크 없이 Vercel 서버리스 함수로 빠르고 투명하게 동작하도록 설계했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">SINGLE KNOWLEDGE</span>
+            </div>
+            <h3>단일 근거 문서(<code>knowledge.md</code>) 주입</h3>
+            <p>챗봇 답변의 유일한 근거를 마크다운 1파일로 관리합니다. <code>KNOWLEDGE_URL</code> 우선(5분 캐시) 및 <code>KNOWLEDGE_TEXT</code> 폴백을 지원합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">PRICE GUARD</span>
+            </div>
+            <h3>비공개 금액 노출 차단 가드</h3>
+            <p>비즈니스·라이프·가업승계 코칭 금액이 AI 응답에 섞여 나오면 <code>leaksCoachingPrice()</code>가 송출 직전에 차단하고 상담 안내 문구로 대체합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">LEAD CAPTURE</span>
+            </div>
+            <h3>상담 신청 저장 API (<code>api/lead.js</code>)</h3>
+            <p>Supabase 연결 시 <code>leads</code> 테이블에 저장하고, 미연결 시험 환경에서도 서버 로그로 안전하게 기록되도록 이중 경로를 두었습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">ZERO-SERVER PREVIEW</span>
+            </div>
+            <h3>무서버 UI 미리보기 모드</h3>
+            <p>외부 API 키 없이 로컬에서 <code>index.html</code>만 열어 대화 흐름과 상담 폼 UI를 즉시 점검할 수 있습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">부담 없이 묻고, 정책을 지키며,<br>담당 코치에게 바로 연결됩니다.</h2>
+          </div>
+          <p class="section-desc">로컬 미리보기 UI와 코드 가드 동작 흐름을 비식별 예시로 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 고객 문의 대화 화면</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>교육·코칭 상담</span><span style="color:#165424;font-weight:700;">1차 안내</span></div>
+                <div style="background:#fff;border:1px solid #e4e5e1;border-radius:8px;padding:8px 10px;font-size:11.5px;margin-bottom:8px;"><strong>고객</strong>: 기업 임직원 대상 AI 특강은 어떤 주제로 가능한가요?</div>
+                <div class="ui-ai-box" style="margin-top:0;"><strong>AI 상담 도우미 (knowledge.md 근거)</strong>생성형 AI 활용, POSTG 프롬프트 설계, R-DATA 데이터 분석, AX 다회차 교육을 대상에 맞춰 구성합니다.</div>
+            </div>
+            <p class="mockup-caption">지식베이스 근거 범위 안에서만 안내하며, 불확실한 내용은 담당 코치 확인으로 넘깁니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 코드 레벨 금액 차단 가드</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>guard.test.js</span><span style="color:#165424;font-weight:700;">9 / 9 PASS</span></div>
+                <div class="ui-suggest-card" style="margin-top:0;border-left-color:#a3283c;"><small>BLOCKED · 비공개 코칭 금액 감지</small><p>한글 조사 결합 패턴까지 검출해 원문 응답을 차단하고 “맞춤 견적은 상담 신청으로 안내드립니다”로 안전 치환.</p></div>
+            </div>
+            <p class="mockup-caption">프롬프트 우회 질문이 들어와도 서버리스 응답 직전 코드 가드가 최종 방어합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 상담 신청 리드 전달</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>POST /api/lead</span><span style="font-size:10px;color:#555;">Supabase leads</span></div>
+                <div class="ui-group ui-group--education"><p class="ui-group-label">접수 항목</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>희망 분야: 기업 AI·AX 교육</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>연락처·희망 일정 → 코치 알림 예정</span></div></div>
+            </div>
+            <p class="mockup-caption">상담 신청이 접수되면 DB에 기록하고 후속으로 카카오톡 알림 연동을 계획하고 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">최소 의존성 서버리스 구조로<br>빠른 수정과 검증을 우선했습니다.</h2>
+          </div>
+          <p class="section-desc">Vanilla JS 화면 + Vercel Functions + 회귀 테스트 스위트로 누구나 코드를 열어 정책을 확인할 수 있게 만들었습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="교육·코칭 상담챗봇 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>CLIENT UI</small>
+                <strong>index.html (정적 웹)</strong>
+                <span>대화창 · 상담 신청 폼 · 미리보기 모드</span>
+              </div>
+              <div class="arch-node">
+                <small>KNOWLEDGE</small>
+                <strong>knowledge.md</strong>
+                <span>단일 근거 문서 (URL 5분 캐시)</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>SERVERLESS API</small>
+                <strong>api/chat.js + leaksCoachingPrice() 가드</strong>
+                <span>Gemini 중계 · 비공개 금액 정규식 차단 · guard.test.js 9건</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>LEAD STORAGE</small>
+                <strong>api/lead.js → Supabase leads</strong>
+                <span>상담 신청 저장 (미연결 시 로그 폴백)</span>
+              </div>
+              <div class="arch-node">
+                <small>NEXT HOOK</small>
+                <strong>카카오 알림 연동 (예정)</strong>
+                <span>신규 문의 접수 즉시 담당 코치 알림</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>FRONTEND</small>
+            <ul>
+              <li>HTML5 · CSS · Vanilla JS</li><li>무서버 미리보기 모드</li><li>모바일·웹 임베드 대응</li><li>상담 신청 전환 UI</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SERVERLESS API</small>
+            <ul>
+              <li>Node.js (Vercel Functions)</li><li><code>api/chat.js</code> (Gemini 중계)</li><li><code>api/lead.js</code> (리드 접수)</li><li>5분 메모리 캐시 주입</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SAFETY &amp; TEST</small>
+            <ul>
+              <li><code>leaksCoachingPrice()</code> 가드</li><li><code>guard.test.js</code> 회귀 9건</li><li>한글 조사 경계 패턴 검증</li><li>단일 <code>knowledge.md</code> 근거</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>REMAINING</small>
+            <ul>
+              <li><code>knowledge.md</code> 최종 검수</li><li>Gemini API 키 발급·실응답 검증</li><li>Vercel 배포 및 임베드 위치 확정</li><li>Supabase <code>leads</code> 테이블 생성</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>BUG FIX 01 · REGEX</small>
+            <h4>한글에서 무력화되는 <code>\b</code> 경계 제거</h4>
+            <p>JS 정규식의 <code>\b</code>가 한글 문자를 단어로 인식하지 못해 비공개 금액이 새던 문제를 발견하고, 한글 안전 패턴과 테스트 9건으로 영구 고정했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>DESIGN 02 · DECOUPLING</small>
+            <h4>지식베이스와 코드 분리</h4>
+            <p>안내 문구가 바뀔 때마다 재배포하지 않도록 <code>KNOWLEDGE_URL</code> 원격 주입 + 5분 캐시 구조를 채택했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>HONEST STATUS 03 · VERIFICATION</small>
+            <h4>미리보기와 실모델 응답 구분 기록</h4>
+            <p>API 키 미연결 상태에서 보이는 화면은 미리보기 고정 문구임을 명시하고, 실배포 전 실제 Gemini 응답 품질 검증을 필수 관문으로 남겼습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>1차 완성 · 미배포</span>
+            <h3>1차 구현·가드 테스트 완료 (미배포)</h3>
+            <p>화면·API·지식베이스·금액 차단 가드 9건 테스트를 완료했습니다. 실제 Gemini API 키 연결과 지식 검수, 배포 위치 결정 뒤 운영 배포할 예정입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬 보관 · 비공개 전환 예정</h3>
+            <p>내부 가격 정책과 FAQ 초안이 포함되어 있어 초기화 후 GitHub 비공개 저장소로 관리할 계획입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--poc">미배포 · 로컬 미리보기</span>
+            <h3>외부 배포 전 검수 단계</h3>
+            <p>지식베이스 검수와 코칭 가격 공개 여부 결정 후 공식 문의 채널에 연결할 예정입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="ai-autobiography.html"><span aria-hidden="true">←</span> 이전: AI 자서전 생성기</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="dream-in-rppg.html">다음: DREAM-in / rPPG <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 05</span></p>
+      <p>교육·코칭 상담챗봇 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

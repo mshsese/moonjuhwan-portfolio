@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AI 진로 큐레이션 상세페이지. 아이와 부모의 강점 인식을 파랑·빨강·노랑 &#x27;두 개의 시선&#x27;으로 비교해 코칭 대화로 연결하는 실운용 웹 서비스입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>AI 진로 큐레이션 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">AI 진로 큐레이션</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 03 · COACHING WEB APP</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 실운용</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">AI 진로 큐레이션</h1>
+        <p class="detail-subtitle">아이 스스로 본 강점과 부모가 바라본 강점의 차이를 ‘두 개의 시선’으로 시각화해, 가정과 코칭 현장의 깊은 대화를 열어 주는 웹 서비스입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“아이의 강점 검사처럼 보이지만, 결국 부모가 아이를 새롭게 바라보게 돕는 코칭 도구입니다.”</h3>
+          <p>학생(파랑), 부모(빨강), 일치(노랑) 세 가지 색으로 인식 차이를 한눈에 보여 주는 <strong>두 개의 시선 큐레이션 화면</strong>을 통해, 결과표에서 끝나지 않고 코치와의 실제 대화로 자연스럽게 이어집니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>부모 · 진로 코칭 웹 서비스</strong>
+            <span>자기 이해 · 다차원 강점 추정</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>코칭 구조 설계 · 풀스택 개발</strong>
+            <span>세션 링크 흐름 · 시각화 · Vercel 배포</span>
+          </div>
+          <div class="meta-cell">
+            <small>USER FLOW</small>
+            <strong>학생 → 부모 → 두 개의 시선</strong>
+            <span>세션 코드(/s/[code]) 기반 비대면 연결</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>MVP 완성 · 실운용 배포</strong>
+            <span>GitHub 비공개 · 공개 웹 접속 가능</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">진로 검사 결과지는 많은데,<br>정작 부모와 아이의 대화가 열리지 않습니다.</h2>
+          </div>
+          <p class="section-desc">부모·진로 코칭 현장에서 단방향 검사지가 가진 한계를 해결하기 위해 설계했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">ONE-WAY REPORT</span>
+            </div>
+            <h3>일방적 유형 분류의 한계</h3>
+            <p>점수나 유형 이름만 적힌 결과표는 읽고 나면 서랍에 들어가고, 부모가 아이를 대하는 시선의 변화로 이어지지 않습니다.</p>
+            <ul>
+              <li>검사가 ‘라벨 붙이기’로 끝남</li><li>아이의 자기 인식과 부모 기대의 간극 누락</li><li>현장 코치가 대화를 열 단서가 부족함</li>
+            </ul>
+            <p class="audience">해법: 학생·부모 이중 응답을 겹쳐 보는 ‘두 개의 시선’</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">TONE &amp; ACCURACY</span>
+            </div>
+            <h3>과장된 자동 진단 표현의 위험</h3>
+            <p>AI가 단정적으로 “당신은 ○○형입니다”라고 규정하거나 검증되지 않은 지표를 자동 산출처럼 표기하면 코칭 신뢰가 무너집니다.</p>
+            <ul>
+              <li>특정 상용 검사명 오인 표기 위험</li><li>기계적이고 차가운 AI 보고서 문체</li><li>선택 수 과다로 핵심 강점이 흐려짐</li>
+            </ul>
+            <p class="audience">해법: 영역당 최대 2개 선택 · ‘다차원 강점 추정값’ 표기 · 코칭 문체 보존</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">COACHING BRIDGE</span>
+            </div>
+            <h3>진단에서 코칭 연결까지의 단절</h3>
+            <p>집에서 검사를 마친 뒤 코칭 세션으로 이어지는 흐름이 매끄럽지 않으면 좋은 통찰도 그 자리에서 사라집니다.</p>
+            <ul>
+              <li>학생과 부모 응답을 수동 대조하는 번거로움</li><li>세션 결과를 코칭 상담으로 연결할 접점 부재</li><li>모바일 환경에서 부모가 편하게 참여하기 어려움</li>
+            </ul>
+            <p class="audience">해법: 단일 세션 코드 기반 3단계 웹 흐름과 큐레이션 CTA</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">단순 강점 체크리스트에서<br>‘두 개의 시선’ 코칭 서비스로.</h2>
+          </div>
+          <p class="section-desc">코칭 현장의 질문 순서를 그대로 웹 주소 3단계로 옮기고, GitHub 푸시 기반 자동 배포로 실운용에 올렸습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>/student (아이 강점검사)</span>
+            <span class="flow-arrow">→</span>
+            <span>/parent (부모 시선 검사)</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">/curation (두 개의 시선)</span>
+            <span class="flow-arrow">→</span>
+            <span>코치 상담 · 성장 대화</span>
+          </div>
+          <span class="flow-caption">MVP 완성 · Vercel 실운용 중</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 설계</p>
+            <h3>코칭 관점의 3단계 동선</h3>
+            <p>집에서 아이가 먼저 답하고, 부모가 ‘내가 본 아이’로 답한 뒤 두 결과를 겹쳐 보는 세션 코드 구조를 설계했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 원칙 고정</p>
+            <h3>강점 선택·표기 기준 확립</h3>
+            <p>각 질문 영역당 최대 2개 선택으로 변별력을 높이고, 단정적 표현 대신 ‘다차원 강점 추정값’과 고유 AI 코칭 문체를 고정했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 배포</p>
+            <h3>MVP 완성 및 Vercel 실운용</h3>
+            <p>GitHub main 푸시와 Vercel 자동 배포를 연결해 실제 코칭 세션에서 바로 URL을 전달해 쓸 수 있게 배포했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 다음 과제</p>
+            <h3>모바일 쿠폰 · 유료 CTA 고도화</h3>
+            <p>모바일 PNG 쿠폰 확인, 관리자 세션 탐색, 유료 코칭 연결 CTA와 강점 진단 리뉴얼 설계안을 후속 과제로 정리했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">COACHING UX PRINCIPLE · 설계 기준</span>
+          <h3>“정답을 알려주는 AI보다, 부모와 아이가 서로의 차이를 발견하게 돕는 시각화가 훨씬 강력합니다.”</h3>
+          <p>파랑(아이)·빨강(부모)·노랑(일치) 세 색이 겹치는 순간 나오는 <strong>‘아하 모먼트’</strong>를 화면 중심에 두어, 기술이 코칭 대화를 대체하지 않고 증폭하도록 설계했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">비대면 검사부터 현장 코칭까지<br>네 가지 핵심 흐름으로 구성했습니다.</h2>
+          </div>
+          <p class="section-desc">코치와 부모가 별도 설명서 없이도 바로 대화를 시작할 수 있도록 단순하고 선명하게 설계했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">SESSION CODE</span>
+            </div>
+            <h3>세션 코드 기반 3단계 연결</h3>
+            <p>하나의 코드(<code>/s/[code]</code>)로 <code>/student</code>, <code>/parent</code>, <code>/curation</code> 화면이 자동 연결되어 별도 회원가입 없이도 아이와 부모 응답이 정확히 매칭됩니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">TWO PERSPECTIVES</span>
+            </div>
+            <h3>‘두 개의 시선’ 3색 비교 시각화</h3>
+            <p>아이가 선택한 강점은 파랑, 부모가 본 강점은 빨강, 둘 다 선택한 일치 강점은 노랑으로 표시해 인식의 교집합과 사각지대를 즉시 드러냅니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">CURATED AI VOICE</span>
+            </div>
+            <h3>코칭 문체를 보존한 다차원 강점 추정</h3>
+            <p>영역당 최대 2개 선택 규칙으로 핵심을 좁히고, 코칭에 사용하는 질문 문체를 유지해 결과지가 곧 대화 가이드가 됩니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">AUTO DEPLOY</span>
+            </div>
+            <h3>GitHub → Vercel 자동 배포 파이프라인</h3>
+            <p>로컬 한글 사용자명 환경의 CLI 제약을 피하기 위해 GitHub push 기반 Vercel 자동 배포 파이프라인으로 안정적인 운영 갱신을 유지합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">파랑 · 빨강 · 노랑 세 가지 색으로<br>서로의 시선을 마주 봅니다.</h2>
+          </div>
+          <p class="section-desc">실제 서비스의 3단계 코칭 흐름을 비식별 예시로 재구성한 화면 구조입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · /student (아이 강점검사)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>STUDENT VIEW</span><span style="color:#1d4e89;font-weight:700;">영역당 최대 2개</span></div>
+                <div class="ui-group"><p class="ui-group-label">Q3 · 새로운 일을 시작할 때 나의 모습</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>직접 부딪히며 아이디어를 떠올린다</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>친구의 반응을 보며 방향을 조율한다</span></div><div class="ui-task"><span class="ui-chk"></span><span>계획표를 끝까지 세운 뒤 움직인다</span></div></div>
+            </div>
+            <p class="mockup-caption">아이가 집에서 부담 없이 자신의 강점 키워드를 영역당 최대 2개씩 고릅니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · /parent (부모가 본 아이)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PARENT VIEW</span><span style="color:#a3283c;font-weight:700;">내가 본 아이</span></div>
+                <div class="ui-group ui-group--ps"><p class="ui-group-label">같은 질문 · 부모 시선 응답</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>직접 부딪히며 아이디어를 떠올린다</span></div><div class="ui-task"><span class="ui-chk"></span><span>친구의 반응을 보며 방향을 조율한다</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>계획표를 끝까지 세운 뒤 움직인다</span></div></div>
+            </div>
+            <p class="mockup-caption">부모도 같은 문항에 답한 뒤 결과지를 확인하고 바로 큐레이션 단계로 이동합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · /curation (두 개의 시선)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>TWO PERSPECTIVES</span><span style="font-size:10px;color:#555;">다차원 강점 추정값</span></div>
+                <div style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;">
+                  <span style="background:#facc15;color:#141415;padding:3px 8px;border-radius:4px;font-size:10.5px;font-weight:700;">일치: 실행·발상</span>
+                  <span style="background:#1d4e89;color:#fff;padding:3px 8px;border-radius:4px;font-size:10.5px;font-weight:600;">아이만 선택: 공감·조율</span>
+                  <span style="background:#a3283c;color:#fff;padding:3px 8px;border-radius:4px;font-size:10.5px;font-weight:600;">부모 기대: 계획성</span>
+                </div>
+                <div class="ui-ai-box" style="margin-top:0;"><strong>코칭 대화 질문</strong>“아이가 스스로 강점으로 느끼는 ‘공감·조율’이 집에서는 어떤 장면으로 드러났을까요?”</div>
+            </div>
+            <p class="mockup-caption">일치와 차이를 한 화면에서 보며 코치가 부모와 맞춤형 진로 대화를 진행합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">가벼운 웹 링크 하나로<br>가정과 코칭 현장을 연결했습니다.</h2>
+          </div>
+          <p class="section-desc">별도 앱 설치 없이 모바일과 PC 브라우저에서 즉시 참여할 수 있는 Next.js + Vercel 웹 구조로 구축했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="AI 진로 큐레이션 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUT A</small>
+                <strong>학생 응답 (/student)</strong>
+                <span>영역당 최대 2개 강점 선택</span>
+              </div>
+              <div class="arch-node">
+                <small>INPUT B</small>
+                <strong>부모 응답 (/parent)</strong>
+                <span>같은 세션 코드로 부모 시선 입력</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>SESSION ENGINE</small>
+                <strong>Next.js App + 세션 매칭 · AI 큐레이션</strong>
+                <span>다차원 강점 추정값 산출 · 파랑/빨강/노랑 교차 비교</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>VISUAL OUTPUT</small>
+                <strong>두 개의 시선 (/curation)</strong>
+                <span>코칭 대화 가이드 · 결과지</span>
+              </div>
+              <div class="arch-node">
+                <small>DEPLOY</small>
+                <strong>Vercel Production</strong>
+                <span>GitHub push 기반 자동 배포</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>FRONTEND</small>
+            <ul>
+              <li>Next.js · React</li><li>동적 세션 라우팅 (/s/[code])</li><li>반응형 모바일·PC 화면</li><li>3색 시선 비교 UI</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>AI &amp; LOGIC</small>
+            <ul>
+              <li>다차원 강점 추정 로직</li><li>영역당 최대 2개 선택 제약</li><li>코칭 전용 AI 문체 가이드</li><li>결과지·쿠폰 생성 흐름</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DEPLOY &amp; OPS</small>
+            <ul>
+              <li>Vercel 프로덕션 운영</li><li>GitHub main 자동 배포</li><li>비로그인 세션 코드 접근</li><li>모바일 실기기 점검 진행</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>ROADMAP</small>
+            <ul>
+              <li>쿠폰 PNG 모바일 검증</li><li>관리자 파일명 세션 검색</li><li>유료 코칭 CTA 고도화</li><li>강점 진단 v2 리뉴얼 설계</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>DESIGN DECISION 01 · TERMINOLOGY</small>
+            <h4>단정적 자동 산출 표현 배제</h4>
+            <p>특정 상용 진단의 자동 산출처럼 오해될 문구를 금지하고 ‘다차원 강점 추정값’으로 명명해 코칭 도구의 윤리적 정확성을 지켰습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>DESIGN DECISION 02 · CONSTRAINT</small>
+            <h4>영역당 최대 2개 선택 제약</h4>
+            <p>전체 합산 방식 대신 질문 영역당 최대 2개로 선택을 제한해, 학생과 부모 양쪽의 우선순위 차이가 선명하게 드러나도록 설계했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 03 · DEPLOY</small>
+            <h4>한글 경로 CLI 오류 우회 자동 배포</h4>
+            <p>Windows 한글 사용자명 환경에서 발생하는 Vercel CLI 오류를 피하기 위해 GitHub 저장소 연동 자동 배포 흐름으로 일원화했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 실운용</span>
+            <h3>MVP 완성 및 실운용 중</h3>
+            <p>실제 배포 주소에서 운영 중입니다. 모바일 쿠폰 다운로드 육안 점검, 유료 코칭 CTA, 강점 진단 리뉴얼 설계안을 순차 검토하고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>저장소 비공개 유지</h3>
+            <p>문항 구성과 AI 코칭 프롬프트 문체 자산을 보호하기 위해 현재 GitHub 비공개 저장소로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">MVP 실운용 중</span>
+            <h3>코칭 세션용 웹 서비스</h3>
+            <p>브라우저에서 바로 서비스 첫 화면을 확인할 수 있습니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="eolloe.html"><span aria-hidden="true">←</span> 이전: 언로이 (eolloe)</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="ai-autobiography.html">다음: AI 자서전 생성기 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 03</span></p>
+      <p>AI 진로 큐레이션 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

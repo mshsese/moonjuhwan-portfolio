@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="헤르메스·Herdr 상세페이지. Docker 컨테이너 격리 기반 Hermes Agent·텔레그램 연동과 Herdr 분할 터미널에서 총괄·PM·비서 AI 세션을 협업 운영하는 워크스페이스 도구입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>헤르메스 · Herdr 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">헤르메스 · Herdr</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 12 · MULTI-AGENT WORKSPACE OPS</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · Docker + Herdr</span>
+          <span class="pill pill--private">로컬 인프라 · 비공개</span>
+        </div>
+
+        <h1 id="project-title">헤르메스 · Herdr</h1>
+        <p class="detail-subtitle">Docker 컨테이너로 안전하게 격리한 원격 에이전트(Hermes)와, 한 화면을 분할해 여러 AI(Claude·Codex·Gemini)를 총괄·PM·비서로 동시 지휘하는 터미널 워크스페이스(Herdr) 운영 환경입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“AI 에이전트에게 자유를 주되, Docker 격리와 분할 터미널 지시·보고 규격으로 통제력을 지킵니다.”</h3>
+          <p>Windows 호스트 폴더를 마운트하지 않는 <strong>Docker 격리형 Hermes Agent + 텔레그램 연동</strong>을 구축했고, 일상 실무는 <strong>Herdr 분할 칸과 한글 호출 함수(<code>클총괄·코총괄·안총괄 / 클피엠·코피엠·안피엠</code>)</strong>로 멀티 모델 협업을 실전 가동 중입니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>멀티 에이전트 터미널 · 격리 운영 인프라</strong>
+            <span>Herdr 분할 워크스페이스 + Docker Hermes</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>인프라 구축 · 보안 격리 · 실행기 스크립트</strong>
+            <span>Docker · PowerShell <code>lb.ps1</code> · <code>LbCall</code></span>
+          </div>
+          <div class="meta-cell">
+            <small>SAFETY</small>
+            <strong>Docker 격리 · 호스트 미마운트 원칙</strong>
+            <span>API rate limit → 포함 요금제 경로 전환</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>Herdr 매일 실사용 / Hermes 모델 전환 대기</strong>
+            <span>개인 운영 인프라 · 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">AI 도구가 여러 개로 늘어나면서<br>창 관리의 혼선과 권한 보안 위험이 동시에 커졌습니다.</h2>
+          </div>
+          <p class="section-desc">로컬 보안 격리와 멀티 모델 협업 효율을 함께 잡기 위해 두 축의 인프라를 정비했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">HOST EXPOSURE</span>
+            </div>
+            <h3>로컬 직접 설치 에이전트의 전체 PC 접근 위험</h3>
+            <p>자율 에이전트를 호스트 OS에 바로 깔면 실수 한 번으로 개인 문서나 시스템 파일 전체가 노출될 수 있습니다.</p>
+            <ul>
+              <li>로컬 백엔드 선택 시 PC 전체 파일 접근 위험</li><li>외부 메신저 연동 시 오명령 피해 범위 확대</li><li>API 과금 폭주 및 TPM rate limit 차단</li>
+            </ul>
+            <p class="audience">해법: Docker 컨테이너 격리 + Windows 작업 폴더 기본 미마운트</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">MULTI-WINDOW CHAOS</span>
+            </div>
+            <h3>흩어진 터미널 창과 문맥 단절</h3>
+            <p>Claude, Codex, Gemini를 따로 띄우면 어느 창이 무슨 프로젝트 PM인지 헷갈리고 지시·보고를 손으로 복붙해야 했습니다.</p>
+            <ul>
+              <li>도구마다 다른 실행 명령과 모델 옵션</li><li>프로젝트 간 창 전환 및 호칭 혼선</li><li>두 대의 PC에서 시작 동기화 누락</li>
+            </ul>
+            <p class="audience">해법: Herdr 분할 워크스페이스 + 한글 호출(<code>안피엠</code> 등) + <code>LbCall</code></p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">SYNC COLLISION</span>
+            </div>
+            <h3>여러 세션이 동시에 허브를 건드릴 위험</h3>
+            <p>총괄과 PM 칸이 동시에 Git 동기화나 공통 일지를 고치면 충돌이 발생합니다.</p>
+            <ul>
+              <li>PM 칸의 공통 문서 동시 수정 충돌</li><li>도구별 샌드박스 명령 승인 팝업 반복</li><li>마감 시 미전송 커밋 누락</li>
+            </ul>
+            <p class="audience">해법: 동기화는 총괄 칸 전담 · PM은 프로젝트 폴더 한정 · 종료 자동 점검</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">Docker 격리 에이전트 검증에서<br>3대 AI 모델 Herdr 분할 팀 실전 가동까지.</h2>
+          </div>
+          <p class="section-desc">안전한 컨테이너 실험(Hermes)과 매일 쓰는 멀티 터미널 지휘소(Herdr)를 단계적으로 완성했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>한글 명령 실행 (lb.ps1)</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">Herdr 분할 칸 배치</span>
+            <span class="flow-arrow">→</span>
+            <span>총괄 → PM 지시·보고</span>
+            <span class="flow-arrow">→</span>
+            <span>Docker 격리 Hermes 원격</span>
+          </div>
+          <span class="flow-caption">Herdr 실전 가동 중 · Hermes Codex 전환 마무리 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 격리 실험</p>
+            <h3>Docker Hermes + 텔레그램 봇 연동</h3>
+            <p><code>hermes:latest</code> 이미지를 빌드해 <code>hmagent</code> 컨테이너를 띄우고 호스트 폴더 미마운트 원칙으로 텔레그램 연동을 완료했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 비용 교정</p>
+            <h3>TPM 제한 진단 → Codex Provider 전환 결정</h3>
+            <p>일반 API 경로의 TPM rate limit을 확인하고 포함 사용량 기반 Provider로 전환하는 방향을 확정했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · Herdr 통합</p>
+            <h3>3대 AI(Claude·Codex·Gemini) Herdr 통일</h3>
+            <p><code>lb.ps1</code> 실행기와 <code>LbCall</code>로 문총괄 오른쪽에 PM 칸을 자동 분할·호출하는 구조를 실전 검증했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 한글 호출</p>
+            <h3>한글 명령·비서 호칭 정착</h3>
+            <p>PowerShell에서 <code>클총괄·코총괄·안총괄</code>, <code>클피엠·코피엠·안피엠</code>, <code>클비서·코비서·안비서</code>로 즉시 호출하는 최신 체계를 완성했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">AGENT OPS PRINCIPLE · 안전한 자율성</span>
+          <h3>“강력한 자율 에이전트는 컨테이너로 묶어 두고, 실무 멀티 세션은 분할 칸과 역할 경계로 지휘합니다.”</h3>
+          <p>실제로 지금 이 포트폴리오 제작 역시 Herdr 워크스페이스 안에서 문총괄의 지시를 받아 안PM-1이 전담 실행하고 보고하는 바로 그 체계 위에서 돌아가고 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">멀티 에이전트를 안전하고 빠르게 부리는<br>네 가지 운영 인프라 기능입니다.</h2>
+          </div>
+          <p class="section-desc">보안 격리와 일상 지휘 편의성을 명확히 나눴습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">HERDR WORKSPACE</span>
+            </div>
+            <h3>3대 AI 모델 Herdr 분할 칸 오케스트레이션</h3>
+            <p>하나의 Herdr 탭 안에서 문총괄과 여러 PM(Claude·Codex·Gemini)을 분할 배치하고 <code>LbCall</code>로 지시와 보고를 주고받습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">KOREAN LAUNCHER</span>
+            </div>
+            <h3>한글 명령 실행기 (<code>lb.ps1</code>)</h3>
+            <p><code>클총괄</code>·<code>코총괄</code>·<code>안총괄</code>, <code>안피엠</code> 등 직관적인 한글 호출로 역할 지침 주입과 두 PC 시작 동기화를 자동 처리합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">DOCKER SANDBOX</span>
+            </div>
+            <h3>Docker 격리형 Hermes Agent</h3>
+            <p>컨테이너 내부 작업공간(<code>/opt/data/HMagent</code>)만 허용하고 Windows 호스트 작업 폴더는 기본 미마운트로 격리했습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">TELEGRAM BRIDGE</span>
+            </div>
+            <h3>모바일 텔레그램 원격 인터페이스</h3>
+            <p>Docker 컨테이너 안의 Hermes와 텔레그램 봇을 연결해 PC 밖에서도 격리된 에이전트 작업을 실험할 수 있습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">총괄 칸에서 지시하고, 분할된 PM 칸이 실행해<br>보고함으로 결과를 모읍니다.</h2>
+          </div>
+          <p class="section-desc">실제 멀티 에이전트 운영 화면과 Docker 격리 구조를 비식별 다이어그램으로 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · Herdr 분할 워크스페이스</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>HERDR · LB TAB</span><span style="color:#165424;font-weight:700;">LIVE OPS</span></div><div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:10.5px;"><div style="background:#fff;border:1px solid #7a1220;border-radius:6px;padding:7px;"><strong>문총괄</strong><br>동기화 · 지시 · 일지</div><div style="background:#fff;border:1px solid #1d4e89;border-radius:6px;padding:7px;"><strong>안PM-1 / 코PM-2</strong><br>단일 프로젝트 전담</div></div>
+            </div>
+            <p class="mockup-caption">문총괄 칸 오른쪽으로 PM 칸이 자동 분할되어 문맥을 섞지 않고 병렬 실행합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 한글 호출 &amp; 역할 주입</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>lb.ps1 · LbCall</span><span style="color:#7a1220;font-weight:700;">3 MODELS</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 총괄: 클총괄 · 코총괄 · 안총괄<br>• PM: 클피엠 · 코피엠 · 안피엠<br>• 비서: 클비서 · 코비서 · 안비서</div>
+            </div>
+            <p class="mockup-caption">PowerShell에서 한글 한 단어로 역할 지침과 시작 점검을 자동 로드합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · Docker Hermes 보안 격리</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DOCKER · hmagent</span><span style="color:#1d4e89;font-weight:700;">ISOLATED</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>호스트 미마운트 원칙</strong>컨테이너 /opt/data/HMagent 한정 · 텔레그램 연동</div>
+            </div>
+            <p class="mockup-caption">자율 원격 에이전트는 호스트 파일시스템과 물리적으로 분리합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">터미널 분할 지휘소(Herdr)와<br>컨테이너 샌드박스(Docker)의 이중 인프라입니다.</h2>
+          </div>
+          <p class="section-desc">PowerShell, Herdr, Docker(Ubuntu), 텔레그램 봇 API로 구성했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="헤르메스 · Herdr 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>LAUNCHER</small>
+                <strong>공통 lb.ps1 · LbCall</strong>
+                <span>한글 호출 · 역할 주입 · Git 동기화</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>ORCHESTRATION</small>
+                <strong>Herdr 멀티 터미널 워크스페이스</strong>
+                <span>Claude · Codex · Gemini 동시 분할 협업</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>ISOLATED AGENT</small>
+                <strong>Docker Hermes + 텔레그램</strong>
+                <span>컨테이너 격리 · 호스트 미마운트</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>HERDR OPS</small>
+            <ul>
+              <li>Herdr 분할 터미널</li><li><code>lb.ps1</code> · <code>LbCall</code> 실행기</li><li>Claude · Codex · Gemini 통합</li><li>역할별 자동 지침 주입</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DOCKER HERMES</small>
+            <ul>
+              <li>Docker (Ubuntu) <code>hmagent</code></li><li><code>hermes:latest</code> 이미지 빌드</li><li>텔레그램 봇 원격 연동</li><li><code>/opt/data/HMagent</code> 격리</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SECURITY</small>
+            <ul>
+              <li>Windows 호스트 기본 미마운트</li><li>봇 핸들·계정 ID 대외 비공개</li><li>총괄·PM 기록 권한 분리</li><li>종료 시 미전송 커밋 점검</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT</small>
+            <ul>
+              <li>Hermes OpenAI Codex provider 전환</li><li>PowerShell 단축 명령 <code>hm</code> 확정</li><li>회사 PC Herdr 환경 대조</li><li>텔레그램 홈 채널 실작업 시험</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · RATE LIMIT</small>
+            <h4>API TPM 제한 진단 → 포함 요금제 Provider 전환</h4>
+            <p>Docker Hermes에서 일반 API 경로가 TPM 제한에 막히는 현상을 확인하고 Codex Provider 전환 계획을 세웠습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · NAMING</small>
+            <h4>호칭 중복 해소 (대리 → 비서 개칭)</h4>
+            <p>다른 트랙 칸 제목과의 혼선을 없애기 위해 보조 역할을 ‘비서’로 통일하고 한글 호출 명령을 정비했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · PS 5.1</small>
+            <h4>PowerShell 5.1 별칭 결함 → 명시적 함수 해결</h4>
+            <p>Windows PowerShell 5.1에서 별칭 인자 전달이 깨지던 결함을 명시적 함수 정의로 교체해 전 호출 경로를 안정화했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · Docker + Herdr</span>
+            <h3>Herdr 실전 상시 가동 / Hermes 전환 마무리 대기</h3>
+            <p>Herdr 기반 3대 AI 멀티 에이전트 워크스페이스는 매일 실무에 가동 중이며, Docker Hermes는 provider 전환과 단축 명령 정리가 남아 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">로컬 인프라 · 비공개</span>
+            <h3>로컬 인프라 · 비공개</h3>
+            <p>개인 개발 환경 스크립트와 Docker 구성을 비공개 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">개인 멀티 에이전트 인프라</span>
+            <h3>로컬 터미널·컨테이너 운영</h3>
+            <p>강의 및 AX 워크숍에서 멀티 에이전트 실무 운영 사례로 시연할 수 있습니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-remotion-video.html"><span aria-hidden="true">←</span> 이전: Remotion 영상 엔진</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="sys-agent-team.html">다음: AI 에이전트 협업 시스템 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 12</span></p>
+      <p>헤르메스 · Herdr 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

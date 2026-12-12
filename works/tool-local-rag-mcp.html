@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="로컬 RAG · MCP 상세페이지. 인터넷이 차단된 오프라인 사내 PC에서 Ollama, Gemma3, nomic-embed-text, ChromaDB로 규정·법률 문서를 AI 검색하기 위한 아키텍처 설계 프로젝트입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>로컬 RAG · MCP 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">로컬 RAG · MCP</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 09 · OFFLINE LOCAL RAG DESIGN</span>
+          <span class="pill pill--poc"><i class="pill-dot" aria-hidden="true"></i>설계 · 설치 준비 중</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">로컬 RAG · MCP</h1>
+        <p class="detail-subtitle">외부 인터넷이 차단된 폐쇄망 PC에서도 사내 법률·규정 문서(PDF·DOCX·TXT)를 안전하게 AI 검색할 수 있도록 설계한 오프라인 로컬 RAG 아키텍처입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“클라우드 AI를 쓸 수 없는 오프라인 환경에서는, USB로 옮겨 실행하는 로컬 RAG가 현실적인 해답입니다.”</h3>
+          <p><code>Ollama + Gemma3 + nomic-embed-text + ChromaDB + LangChain</code> 스택과 <strong>USB 오프라인 이관 절차</strong>를 설계했으며, Gemma의 툴콜링 한계를 고려해 <strong>MCP보다 RAG를 1단계로 우선 배치</strong>하는 기술 판단을 내렸습니다. (현재 설치 직전 설계 단계)</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>오프라인 로컬 RAG · 규정 검색 설계</strong>
+            <span>PDF · DOCX · TXT 폐쇄망 AI 검색</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>아키텍처 설계 · 스택 선정 · 이관 계획</strong>
+            <span>RAG 우선 · MCP 2단계 분리 판단</span>
+          </div>
+          <div class="meta-cell">
+            <small>PLANNED STACK</small>
+            <strong>Ollama · Gemma3 · ChromaDB</strong>
+            <span>nomic-embed-text · LangChain</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>설계 완료 · STEP 1 설치 직전</strong>
+            <span>미구현 상태 정직 표기 · 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">보안 규정상 인터넷이 막힌 PC에서는<br>클라우드 AI로 내부 규정을 찾을 수 없었습니다.</h2>
+          </div>
+          <p class="section-desc">외부로 한 줄도 나가지 않는 사내 문서 검색 환경을 구축하기 위해 사전 기술 검토를 진행했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">AIR-GAPPED PC</span>
+            </div>
+            <h3>인터넷 차단 환경의 클라우드 AI 불가</h3>
+            <p>내부 규정·법률 문서는 외부 API로 전송할 수 없으며, 대상 업무 PC 자체가 오프라인 환경입니다.</p>
+            <ul>
+              <li>클라우드 LLM API 호출 원천 불가</li><li>패키지·모델을 온라인으로 직접 설치 불가</li><li>내부 문서 유출 위험 제로화 필수</li>
+            </ul>
+            <p class="audience">해법: 온라인 PC에서 구축 검증 → USB 오프라인 패키지 이관</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">MODEL TOOLING LIMIT</span>
+            </div>
+            <h3>경량 로컬 모델의 MCP 툴콜링 한계</h3>
+            <p>처음에는 MCP 연동까지 한 번에 구상했으나, 경량 로컬 모델(Gemma3)은 복잡한 툴콜링 안정성이 떨어지는 특성이 있습니다.</p>
+            <ul>
+              <li>툴콜링 실패 시 검색 자체가 멈추는 위험</li><li>오프라인 환경에서 MCP 서버 유지보수 부담</li><li>문서 질의응답에는 단순·결정적 RAG가 유리</li>
+            </ul>
+            <p class="audience">해법: 1단계 로컬 RAG 집중 완성 → MCP 연동은 2단계로 분리</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">DOCUMENT FORMATS</span>
+            </div>
+            <h3>여러 형식으로 흩어진 규정·수첩 문서</h3>
+            <p>PDF, DOCX, TXT가 섞여 있어 일반 파일 검색으로는 조항의 맥락과 예외 조건을 찾기 어렵습니다.</p>
+            <ul>
+              <li>키워드가 조금만 달라도 검색 누락</li><li>긴 규정집에서 관련 조항 대조 시간 과다</li><li>임베딩 모델까지 완전 오프라인 동작 필요</li>
+            </ul>
+            <p class="audience">해법: <code>nomic-embed-text</code> 로컬 임베딩 + ChromaDB 벡터 저장</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">구현을 서두르기 전에<br>폐쇄망 제약과 모델 특성부터 짚었습니다.</h2>
+          </div>
+          <p class="section-desc">현재는 Ollama 설치 직전(STEP 1)의 설계 단계이며, 실행 순서를 7단계 체크리스트로 정리해 두었습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>온라인 PC 모델·패키지 확보</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">01_문서넣기 (ChromaDB)</span>
+            <span class="flow-arrow">→</span>
+            <span>02_질문하기 (Gemma3 RAG)</span>
+            <span class="flow-arrow">→</span>
+            <span>USB 오프라인 이관</span>
+          </div>
+          <span class="flow-caption">아키텍처 설계 완료 · 설치·구현 대기 중</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 환경 진단</p>
+            <h3>이중 PC(온라인/오프라인) 제약 정리</h3>
+            <p>개발 PC(Python 3.14.3 확인)와 인터넷 차단 대상 PC의 조건을 구분해 USB 이관 전략을 세웠습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 스택 선정</p>
+            <h3>Ollama + Gemma3 + ChromaDB 확정</h3>
+            <p>로컬 LLM(<code>gemma3</code>), 로컬 임베딩(<code>nomic-embed-text</code>), 로컬 벡터 DB(ChromaDB) 조합을 선정했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 기술 판단</p>
+            <h3>RAG 우선 · MCP 후순위 분리</h3>
+            <p>Gemma의 툴콜링 약점을 고려해 무리한 MCP 결합을 미루고, 결정적 문서 검색(RAG)을 먼저 완성하기로 판단했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 대기</p>
+            <h3>7단계 구축 실행 대기 (미착수)</h3>
+            <p>Ollama 설치, 모델 pull, <code>01_문서넣기.py</code>·<code>02_질문하기.py</code> 구현 및 오프라인 이관이 다음 실행 단계입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">HONEST STATUS · 설계 단계 투명 표기</span>
+          <h3>“아직 코드가 없는 설계 단계도 숨기지 않고, 왜 MCP보다 RAG를 먼저 택했는지 판단 근거를 남깁니다.”</h3>
+          <p>포트폴리오에서 미완 프로젝트를 완성된 것처럼 꾸미지 않습니다. 제약 조건 분석과 현실적 기술 선택(RAG 우선·USB 이관) 자체가 엔지니어링 설계 역량입니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">폐쇄망 규정 검색을 위해 설계한<br>네 가지 핵심 구성 요소입니다.</h2>
+          </div>
+          <p class="section-desc">외부 통신 없이 로컬 디스크만으로 완결되는 단순한 2스크립트 구조를 목표합니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">PLANNED · INGEST</span>
+            </div>
+            <h3>문서 색인 파이프라인 (<code>01_문서넣기.py</code>)</h3>
+            <p>PDF·DOCX·TXT 규정 문서를 청크로 나누고 로컬 <code>nomic-embed-text</code>로 임베딩해 ChromaDB에 영구 저장하는 설계입니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">PLANNED · QUERY</span>
+            </div>
+            <h3>로컬 질의응답 (<code>02_질문하기.py</code>)</h3>
+            <p>질문과 유사한 규정 조항을 ChromaDB에서 검색해 Ollama <code>gemma3</code> 컨텍스트로 전달하는 오프라인 QA 흐름입니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">PLANNED · TRANSFER</span>
+            </div>
+            <h3>USB 오프라인 이관 패키지</h3>
+            <p>온라인 PC에서 모델 가중치와 Python 휠 패키지를 묶어 인터넷 없는 사내 PC로 안전하게 옮기는 이관 절차입니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">PHASE 2 · MCP</span>
+            </div>
+            <h3>2단계 MCP 연동 검토</h3>
+            <p>로컬 RAG 검색 품질이 검증된 뒤, 툴콜링 지원 모델 환경에서 MCP 서버 인터페이스로 확장할 계획입니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">온라인 PC에서 검증하고,<br>USB로 오프라인 PC에 이식하는 흐름입니다.</h2>
+          </div>
+          <p class="section-desc">설계 단계의 3구간 아키텍처 블루프린트입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 온라인 PC 구축 (STEP 1~5)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DEV PC · READY</span><span style="color:#5B5046;font-weight:700;">설치 직전</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• Python 3.14.3 확인 완료<br>• 예정: Ollama 설치 → <code>gemma3</code> + <code>nomic-embed-text</code></div>
+            </div>
+            <p class="mockup-caption">온라인 환경에서 모델 다운로드와 색인·질의 스크립트를 먼저 검증합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 로컬 RAG 2스크립트 (설계)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>RAG FLOW</span><span style="color:#7a1220;font-weight:700;">100% LOCAL</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>01_문서넣기 → ChromaDB → 02_질문하기</strong>규정 PDF/DOCX/TXT 청킹·임베딩·근거 검색</div>
+            </div>
+            <p class="mockup-caption">복잡한 툴콜링 대신 예측 가능한 RAG 검색 흐름을 우선합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · USB 오프라인 이관 (STEP 6~7)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>AIR-GAPPED PC</span><span style="color:#1d4e89;font-weight:700;">외부 전송 0</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 모델·패키지 오프라인 이식<br>• 법률·규정 문서 전체 투입 및 검증</div>
+            </div>
+            <p class="mockup-caption">외부 인터넷 연결 없이 사내 PC 안에서 완결 구동합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">외부 API 의존성을 0으로 낮춘<br>완전 로컬 RAG 스택 설계입니다.</h2>
+          </div>
+          <p class="section-desc">Ollama + ChromaDB + LangChain 조합으로 폐쇄망 이관성을 우선했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="로컬 RAG · MCP 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>DOCUMENTS</small>
+                <strong>사내 규정 · 법률 문서</strong>
+                <span>PDF · DOCX · TXT 로컬 파일</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>LOCAL RAG ENGINE (설계)</small>
+                <strong>LangChain + nomic-embed-text + ChromaDB</strong>
+                <span>완전 오프라인 벡터 색인 및 유사 조항 검색</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>LOCAL LLM</small>
+                <strong>Ollama (Gemma3)</strong>
+                <span>외부 전송 없는 근거 기반 답변 생성</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>LLM &amp; EMBED</small>
+            <ul>
+              <li>Ollama 로컬 런타임</li><li>Gemma3 모델</li><li><code>nomic-embed-text</code></li><li>100% 오프라인 추론</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>VECTOR &amp; PIPE</small>
+            <ul>
+              <li>ChromaDB 로컬 벡터 DB</li><li>LangChain 문서 로더</li><li><code>01_문서넣기.py</code> (예정)</li><li><code>02_질문하기.py</code> (예정)</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DECISION</small>
+            <ul>
+              <li>RAG 1단계 우선 확정</li><li>MCP 연동은 2단계 분리</li><li>Gemma 툴콜링 한계 반영</li><li>USB 오프라인 패키지 이관</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>STATUS</small>
+            <ul>
+              <li>현재 STEP 1 설치 직전</li><li>Python 3.14.3 확인 완료</li><li>Ollama 미설치(정직 표기)</li><li>구현 착수 시 실테스트 진행</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>DECISION 01 · RAG VS MCP</small>
+            <h4>툴콜링 약점을 고려한 RAG 선행 결정</h4>
+            <p>경량 로컬 모델에서 MCP 툴콜링이 불안정할 수 있음을 사전 판단해, 안정적인 벡터 검색 RAG를 먼저 완성하기로 범위를 좁혔습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>DESIGN 02 · AIR-GAP</small>
+            <h4>온라인 검증 → USB 이관 2단계 전략</h4>
+            <p>폐쇄망에서 직접 디버깅하기 어려운 현실을 고려해 개발 PC 테스트 후 오프라인 패키지로 옮기는 7단계 절차를 세웠습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>ETHICS 03 · HONESTY</small>
+            <h4>미구현 상태의 투명한 상태 배지 표기</h4>
+            <p>설계·준비 단계임을 ‘설계 · 설치 준비 중’ 배지로 명확히 밝혀 과장 없는 기술 기록을 유지합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--poc"><i class="pill-dot" aria-hidden="true"></i>설계 · 설치 준비 중</span>
+            <h3>아키텍처 설계 완료 · 설치 직전</h3>
+            <p>개발 PC Python 환경 확인과 7단계 구축·오프라인 이관 설계를 마쳤으며, Ollama 설치 및 스크립트 구현이 예정되어 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬 설계 문서 보관</h3>
+            <p>설계 및 구축 계획 단계로 내부 비공개 관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--poc">오프라인 설계 단계</span>
+            <h3>외부 배포 대상 아님 (폐쇄망용)</h3>
+            <p>인터넷 차단 PC 이관을 목적으로 설계한 오프라인 로컬 프로젝트입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-ai-detail-page.html"><span aria-hidden="true">←</span> 이전: AI 상세페이지 제작</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-api-nexus.html">다음: API Nexus (API 탐험대) <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 09</span></p>
+      <p>로컬 RAG · MCP 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

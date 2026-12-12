@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="yt-dl 상세페이지. PyQt5 트레이와 Flask 웹 UI, 내장 ffmpeg/ffprobe·yt-dlp를 하나의 Windows x64 설치파일(223.6MB)로 묶은 로컬 유튜브 다운로더입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>yt-dl 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">yt-dl</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 05 · LOCAL MEDIA DOWNLOADER</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 단일 설치본</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">yt-dl</h1>
+        <p class="detail-subtitle">강의 레퍼런스 영상과 오디오를 원하는 화질로 안전하게 내려받도록 PyQt5 트레이, Flask 웹 UI, yt-dlp, ffmpeg를 단일 Windows 설치본으로 묶은 로컬 앱입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“저장할 권한이 있는 참고 영상을 정리할 수 있도록 ffmpeg를 포함한 로컬 트레이 앱을 만들었습니다.”</h3>
+          <p>별도 Python이나 PATH 설정 없이 <strong>더블클릭 한 번으로 설치되는 Windows x64 단일 설치파일(약 223.6MB)</strong>을 구축해, 무인 설치·웹 화면 HTTP 200·제거 검증까지 통과했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>로컬 미디어 다운로더 트레이 앱</strong>
+            <span>화질 선택 · 바탕화면 자동 저장</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>1인 개발 · Windows x64 설치본 빌드</strong>
+            <span>PyQt5 트레이 · Flask :5001 · 번들링</span>
+          </div>
+          <div class="meta-cell">
+            <small>BUNDLE</small>
+            <strong>yt-dlp + ffmpeg + ffprobe 내장</strong>
+            <span>약 223.6MB · Python 미설치 PC 호환</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>개발·재빌드 완료 · 실사용 중</strong>
+            <span>로컬 설치형 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">강의 준비용 참고 영상을 받을 때마다<br>불안한 외부 사이트와 복잡한 CLI 옵션을 오갔습니다.</h2>
+          </div>
+          <p class="section-desc">비전공자도 다른 PC에서 바로 설치해 쓸 수 있는 깨끗한 로컬 도구가 필요했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">UNSAFE SITES</span>
+            </div>
+            <h3>광고·리디렉션이 넘치는 온라인 다운로더</h3>
+            <p>외부 무료 다운로드 사이트는 팝업 광고와 화질 저하, 보안 위험이 커 업무 PC에서 쓰기 어렵습니다.</p>
+            <ul>
+              <li>고화질 영상·오디오 병합 실패 빈발</li><li>업무 PC 보안 정책과 충돌하는 외부 사이트</li><li>반복적인 링크 붙여넣기·팝업 닫기</li>
+            </ul>
+            <p class="audience">해법: <code>yt-dlp + ffmpeg</code> 기반 깨끗한 로컬 웹 UI</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">CLI BARRIER</span>
+            </div>
+            <h3>명령줄과 PATH 설정의 진입 장벽</h3>
+            <p><code>yt-dlp</code>와 <code>ffmpeg</code>를 매번 터미널 옵션으로 치거나 다른 PC에 PATH를 잡는 일은 번거롭습니다.</p>
+            <ul>
+              <li>화질 코드 조회 및 병합 옵션 암기 부담</li><li>새 PC 이동 시 Python·ffmpeg 재설치 필요</li><li>WindowsApps 파이썬 스텁 중복 실행 시 포트 충돌</li>
+            </ul>
+            <p class="audience">해법: 내장 바이너리 탐색 + 단일 설치파일 + 전용 실행 런처</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">PACKAGING</span>
+            </div>
+            <h3>설치·제거가 깔끔하지 않은 스크립트</h3>
+            <p>폴더째 복사해 쓰는 스크립트는 바탕화면 바로가기나 로그 경로가 PC마다 쉽게 깨집니다.</p>
+            <ul>
+              <li>절대경로 하드코딩으로 폴더 이동 시 실행 실패</li><li>사용자별 로그 경로 미분리 시 권한 오류</li><li>제거 시 잔여 파일 정리 어려움</li>
+            </ul>
+            <p class="audience">해법: 사용자별 로그 경로 + PowerShell 자동 설치본 빌드 검증</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">로컬 트레이 스크립트에서<br>ffmpeg 내장 223MB 단일 설치파일까지.</h2>
+          </div>
+          <p class="section-desc">폴더 재분류 과정에서 발견한 Windows 파이썬 스텁 포트 충돌을 해결하고, 다른 PC 배포용 설치본까지 완성했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>트레이 아이콘 구동</span>
+            <span class="flow-arrow">→</span>
+            <span>localhost:5001 화질 선택</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">내장 yt-dlp · ffmpeg 병합</span>
+            <span class="flow-arrow">→</span>
+            <span>바탕화면 결과 저장</span>
+          </div>
+          <span class="flow-caption">실사용 운영 중 · Windows x64 설치본 검증 완료</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 앱 구축</p>
+            <h3>PyQt5 트레이 + Flask(:5001) 웹앱</h3>
+            <p>터미널 없이 트레이 아이콘으로 로컬 웹 UI를 띄워 화질을 고르고 바탕화면에 저장하는 구조를 만들었습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 안정화</p>
+            <h3>포트 5001 충돌 원인 규명 및 재분류</h3>
+            <p><code>pythonw.exe</code> 직접 실행 시 WindowsApps 스텁 중복으로 트레이가 죽는 문제를 <code>start_windows.cmd</code> 표준 실행으로 해결했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 배포화</p>
+            <h3>내장 ffmpeg 탐색 + 단일 설치본 빌드</h3>
+            <p>PATH 의존을 없애고 Flask·yt-dlp·PyQt5·ffmpeg·ffprobe를 한 번에 묶는 <code>build_installer.ps1</code>을 완성했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 재검증</p>
+            <h3>최신 소스 재빌드 및 HTTP 200 확인</h3>
+            <p>223.6MB 설치본 재빌드, 별도 검증 포트 웹 화면 HTTP 200, 번들 구성·무인 설치·제거 검증을 마쳤습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">PACKAGING LESSON · Windows 배포 노하우</span>
+          <h3>“다른 PC에서도 한 번에 켜지려면, ffmpeg 탐색과 사용자별 로그 경로를 설치본 안에 끝까지 닫아 둡니다.”</h3>
+          <p>PATH 환경변수에 기대지 않고 설치 디렉터리 내장 <code>ffmpeg/ffprobe</code>를 자동 탐색하게 설계해, Python이 전혀 없는 Windows PC에서도 더블클릭 설치로 바로 실행됩니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">설치부터 저장까지 군더더기를 뺀<br>네 가지 핵심 기능입니다.</h2>
+          </div>
+          <p class="section-desc">로컬 실행의 안전함과 설치본의 편의성을 함께 갖췄습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">TRAY + WEB UI</span>
+            </div>
+            <h3>PyQt5 트레이 아이콘 + Flask 로컬 웹</h3>
+            <p>백그라운드 트레이에서 <code>localhost:5001</code> 웹 화면을 띄워 브라우저에서 편하게 URL과 화질을 선택합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">BUNDLED FFMPEG</span>
+            </div>
+            <h3>내장 yt-dlp · ffmpeg · ffprobe 자동 병합</h3>
+            <p>고화질 영상과 오디오 스트림을 외부 PATH 설정 없이 내장 <code>ffmpeg</code>로 자동 병합해 저장합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">ONE-CLICK INSTALL</span>
+            </div>
+            <h3>Windows x64 단일 설치파일 (223.6MB)</h3>
+            <p>별도 Python 설치 없이 더블클릭으로 설치되며 바탕화면 바로가기 생성과 깔끔한 제거를 지원합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">SAFE LAUNCH</span>
+            </div>
+            <h3>포트 충돌 방지 전용 런처</h3>
+            <p><code>start_windows.cmd</code> / <code>실행.vbs</code> 진입점으로 WindowsApps 별칭 중복 실행에 따른 포트 5001 충돌을 차단합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">URL 붙여넣기, 화질 선택, 저장 완료까지<br>세 단계로 끝납니다.</h2>
+          </div>
+          <p class="section-desc">로컬 트레이 웹앱의 실행과 배포 구조를 요약했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 트레이 실행 (start_windows.cmd)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>YT-DL TRAY</span><span style="color:#165424;font-weight:700;">localhost:5001</span></div><div style="font-size:11px;color:#444;line-height:1.7;">• 단일 인터프리터 실행 (포트 충돌 방지)<br>• 사용자별 로그 경로 자동 분리</div>
+            </div>
+            <p class="mockup-caption">바탕화면 바로가기로 검은 콘솔 창 없이 트레이 앱을 시작합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 화질 선택 &amp; 병합 다운로드</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DOWNLOAD UI</span><span style="color:#7a1220;font-weight:700;">yt-dlp + ffmpeg</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">선택 옵션</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>1080p MP4 (영상+오디오 자동 병합)</span></div><div class="ui-task"><span class="ui-chk"></span><span>오디오 전용 (강의 참고용)</span></div></div>
+            </div>
+            <p class="mockup-caption">원하는 화질을 선택하면 바탕화면 폴더에 깔끔하게 저장됩니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 단일 설치파일 검증</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>INSTALLER BUILD</span><span style="color:#1d4e89;font-weight:700;">223.6 MB x64</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 웹 화면 HTTP 200 통과<br>• 무인 설치 · 번들 포함 · 제거 검증 완료</div>
+            </div>
+            <p class="mockup-caption">Python·ffmpeg가 없는 다른 Windows PC에서도 바로 설치됩니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">트레이 GUI, Flask 서버, 미디어 바이너리를<br>하나의 설치 패키지로 묶었습니다.</h2>
+          </div>
+          <p class="section-desc">Python + PyQt5 + Flask + yt-dlp + ffmpeg + PowerShell 인스톨러 파이프라인입니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="yt-dl 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>LAUNCH</small>
+                <strong>PyQt5 트레이 (tray.py)</strong>
+                <span>start_windows.cmd · 포트 5001 관리</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>LOCAL SERVER</small>
+                <strong>Flask 웹 UI + yt-dlp + 내장 ffmpeg/ffprobe</strong>
+                <span>화질 목록 조회 · 스트림 병합 · 바탕화면 출력</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>DISTRIBUTION</small>
+                <strong>Windows x64 단일 설치본</strong>
+                <span>223.6MB · 무인 설치·제거 검증</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>APP CORE</small>
+            <ul>
+              <li>Python · PyQt5 트레이</li><li>Flask 로컬 서버 (:5001)</li><li>HTML/JS 화질 선택 화면</li><li>사용자별 로그 경로</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>MEDIA ENGINE</small>
+            <ul>
+              <li>yt-dlp 최신 엔진</li><li>내장 ffmpeg / ffprobe</li><li>PATH 비의존 바이너리 탐색</li><li>바탕화면 자동 저장</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>INSTALLER</small>
+            <ul>
+              <li><code>build_installer.ps1</code></li><li>Windows x64 단일 exe</li><li>바탕화면 바로가기 생성</li><li>무인 설치·제거 검증</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>STATUS</small>
+            <ul>
+              <li>할 일 잔여 없음(완료)</li><li>웹 HTTP 200 검증 통과</li><li>실다운로드 외 번들 검증 완료</li><li>로컬 상시 실사용</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · PORT 5001</small>
+            <h4>WindowsApps 파이썬 별칭 중복 실행 해소</h4>
+            <p>직접 <code>pythonw.exe</code> 실행 시 스텁이 프로세스를 두 번 띄워 포트 5001이 충돌하던 문제를 전용 런처 규격으로 차단했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · PORTABLE FFMPEG</small>
+            <h4>외부 PATH 의존 제거</h4>
+            <p>실행 파일 기준 내장 <code>ffmpeg/ffprobe</code> 탐색 로직을 추가해 환경변수 설정 없이도 고화질 병합이 동작하게 했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · CLEAN REORG</small>
+            <h4>폴더 재분류 후 바로가기 일괄 복구</h4>
+            <p>실사용 도구를 아카이브에서 <code>04_운영_도구</code>로 승격하며 바탕화면 바로가기와 설치 스크립트를 동기화했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 단일 설치본</span>
+            <h3>개발·단일 설치본 재빌드 완료</h3>
+            <p>추가 미완료 작업 없이 안정 운영 중이며, 필요 시 새 버전 yt-dlp 반영 재빌드만 수행합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 실무 및 강의 준비용 로컬 유틸리티로 비공개 관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">Windows x64 로컬 앱</span>
+            <h3>단일 설치파일 배포 구조 완료</h3>
+            <p>오프라인·로컬 환경에서 독립 실행되는 데스크탑 도구입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-yt-wiki.html"><span aria-hidden="true">←</span> 이전: yt-wiki</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-pdf-extractor.html">다음: pdf_image_extractor <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 05</span></p>
+      <p>yt-dl 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

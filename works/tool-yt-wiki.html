@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="yt-wiki 상세페이지. 유튜브 자막·로컬 faster-whisper 전사, 2패스 핵심 장면 이미지 추출, 멀티 AI 모델 판독·집필, 옵시디언·Notion 자동 저장 및 토큰 추적까지 갖춘 지식화 도구입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>yt-wiki 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">yt-wiki</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 04 · VIDEO-TO-WIKI ENGINE</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 고도화 완료</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">yt-wiki</h1>
+        <p class="detail-subtitle">유튜브 영상을 자막·로컬 무료 전사하고, 필요 시 핵심 화면 3~6컷을 JPG로 뽑아 AI가 위키 노트와 관점 정리 초안으로 엮은 뒤 옵시디언과 Notion에 자동 적재하는 지식화 엔진입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“영상을 보고 흘려보내지 않고, 핵심 장면 이미지와 관계 필드가 살아 있는 내 위키 노트로 축적합니다.”</h3>
+          <p><strong>2패스 장면 이미지 보관(재다운로드 없음)</strong>, <strong>원자적 작업 상태 복원</strong>, <strong>실제 AI 토큰 사용량 추적</strong>, 그리고 그래프 DB 이관까지 대비한 <code>feeds_from/promotes_to</code> 스키마를 구현해 매일 실사용 중입니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>유튜브 지식화 · 위키/Notion 웹앱</strong>
+            <span>요약 · 화면 판독 · 장면 보관 · 관점 정리</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>1인 설계 · 풀스택 · 신뢰성 보강</strong>
+            <span>Flask · Codex CLI 멀티 모델 · 회귀 테스트</span>
+          </div>
+          <div class="meta-cell">
+            <small>AI PIPELINE</small>
+            <strong>로컬 Whisper + 화면 판독 + 위키 작성</strong>
+            <span>토큰 사용량 실시간 기록 · 무료 전사</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>실사용 운영 중 (트레이 :5000)</strong>
+            <span>GitHub 비공개 · 로컬 웹앱</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">유튜브에 좋은 자료는 넘치지만,<br>말만 요약하면 도표와 핵심 화면이 통째로 빠집니다.</h2>
+          </div>
+          <p class="section-desc">단순 자막 요약기의 한계를 넘어, 실제 강의와 집필의 근거로 다시 꺼내 쓸 수 있는 지식 파이프라인을 만들었습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">TEXT-ONLY BLINDNESS</span>
+            </div>
+            <h3>자막만으로는 읽히지 않는 슬라이드와 도표</h3>
+            <p>강연·테크 영상의 핵심은 화면 속 표와 다이어그램에 있는데, 자막 텍스트만 요약하면 가장 중요한 시각 근거가 사라집니다.</p>
+            <ul>
+              <li>화면을 매번 수동 캡처해 노트에 붙이는 수고</li><li>모든 영상을 프레임 분석하면 토큰 비용 과다</li><li>영상을 두 번 다운로드하는 네트워크 낭비</li>
+            </ul>
+            <p class="audience">해법: 수동 토글 ‘화면까지 보기’ + 2패스(전체 훑기→선별 3~6컷 재추출)</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">LONG-JOB FRAGILITY</span>
+            </div>
+            <h3>긴 영상 처리 중 새로고침·타임아웃 먹통</h3>
+            <p>40~60분짜리 영상을 처리하다가 브라우저를 새로고침하거나 네트워크가 잠깐 흔들리면 초안 전체가 날아가는 문제가 잦았습니다.</p>
+            <ul>
+              <li>진행 상태가 메모리에만 있어 새로고침 시 소실</li><li>초안 실패가 완료로 잘못 표시되는 상태 오류</li><li>긴 글 처리 중 프로세스 좀비 잔류</li>
+            </ul>
+            <p class="audience">해법: <code>job_states/*.json</code> 원자적 저장·복원 + 10분 타임아웃 자식 종료</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">ORPHAN NOTES</span>
+            </div>
+            <h3>쌓이기만 하고 연결되지 않는 요약 노트</h3>
+            <p>요약본이 폴더에만 쌓이면 나중에 내 생각글(논고)이나 다른 노트와 연결해 재활용하기 어렵습니다.</p>
+            <ul>
+              <li>어느 영상에서 온 생각인지 출처 고리 단절</li><li>외부 CDN 마크다운 렌더러 장애 시 화면 깨짐</li><li>작업별 AI 토큰 비용이 블랙박스</li>
+            </ul>
+            <p class="audience">해법: <code>feeds_from/promotes_to</code> 정본 필드 + 로컬 marked + 토큰 집계</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">단순 자막 요약기에서<br>화면 판독·장면 보관·원자적 복원 엔진으로.</h2>
+          </div>
+          <p class="section-desc">실사용 과정에서 118번대까지 영상을 누적 처리하며, 시각 판독과 먹통 방지 신뢰성을 단계적으로 완성했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>자막 / 로컬 Whisper</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">2패스 화면 판독 · 3~6컷 JPG</span>
+            <span class="flow-arrow">→</span>
+            <span>위키 노트 · 관점 정리</span>
+            <span class="flow-arrow">→</span>
+            <span>98_wiki · Notion 이미지 게시</span>
+          </div>
+          <span class="flow-caption">실사용 운영 중 · 신뢰성 회귀 테스트 통과</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 기반</p>
+            <h3>Flask + 자막/Whisper + Notion 연동</h3>
+            <p>자막 우선·로컬 <code>faster-whisper</code> 무료 폴백(<code>--no-whisper</code> 유료 API 차단)과 Notion 자동 업로드 기본 파이프라인을 구축했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 시각 확장</p>
+            <h3>‘화면까지 보기’ & 2패스 장면 JPG 보관</h3>
+            <p>키프레임 1차 스캔으로 핵심 시각만 고른 뒤 로컬 영상에서 1280px 3~6컷을 추출해 옵시디언(<code>![[파일명]]</code>)과 Notion 이미지 블록에 삽입했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 멀티 모델</p>
+            <h3>Codex CLI 전환 & 토큰 사용량 추적</h3>
+            <p>화면 판독과 위키 작성 모델을 역할 분리하고, 모든 호출을 <code>--json</code>으로 기록해 input/output/cached 토큰을 UI 표에 투명하게 표시했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 신뢰성</p>
+            <h3>원자적 상태 저장 · 먹통 방지 보강</h3>
+            <p>작업 상태 JSON 원자적 저장, ‘작업 다시 열기’, Notion 타임아웃(10s/30s), 로컬 <code>marked.min.js</code> 교체를 마치고 회귀 테스트를 통과했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">RELIABILITY LESSON · 실사용 신뢰성 원칙</span>
+          <h3>“AI가 장면을 선택하고 글을 쓰되, 파일 복사·경로 검증·상태 저장은 Python이 결정적으로 처리합니다.”</h3>
+          <p>AI 호출에는 읽기 전용 권한만 부여하고 파일명 생성·임시 폴더 정리·원자적 JSON 저장은 Python 코드가 담당하도록 분리해, 긴 작업에서도 15,000자 초안과 12장 이미지를 안정 복구했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">영상 시청을 자산으로 바꾸는<br>여섯 가지 핵심 기능입니다.</h2>
+          </div>
+          <p class="section-desc">무료 전사부터 시각 근거 보존, 생각글 확장까지 지식 워크플로우 전체를 아우릅니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">FREE TRANSCRIPT</span>
+            </div>
+            <h3>자막 우선 + 로컬 faster-whisper 폴백</h3>
+            <p><code>youtube_transcript_api</code>로 자막을 먼저 가져오고, 없으면 로컬 <code>faster-whisper</code>로 무료 전사합니다. 유료 Whisper API 호출은 플래그로 원천 차단합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">2-PASS VISION</span>
+            </div>
+            <h3>2패스 화면 판독 & 핵심 장면 3~6컷 저장</h3>
+            <p>1패스 키프레임 스캔으로 인상 깊은 타임스탬프만 선별한 뒤, 받아 둔 로컬 영상에서 1280px JPG를 재추출해 재다운로드 없이 본문 위치에 삽입합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">MULTI-MODEL</span>
+            </div>
+            <h3>화면 판독 · 위키 작성 역할 분리 + 토큰 추적</h3>
+            <p>시각 판독 모델과 위키·관점 정리 모델을 분리 호출하며, 작업별·호출별 실제 토큰 사용량을 UI와 로그에 실시간 기록합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">ATOMIC RECOVERY</span>
+            </div>
+            <h3>먹통 방지 원자적 저장 & 작업 다시 열기</h3>
+            <p>초안과 진행 상태를 <code>web/job_states/*.json</code>에 원자적으로 기록해 새로고침해도 복원되며, 일시 오류 재시도와 타임아웃 자식 종료를 지원합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">05</span>
+              <span class="feature-tag">THESIS TAB</span>
+            </div>
+            <h3>98_wiki 기반 ‘관점 정리’ 생각글 작성</h3>
+            <p>축적된 위키 문서를 선택해 큰 검토 화면에서 내 관점의 생각글 초안을 생성하며, 그래프 DB 대비 <code>feeds_from</code> 관계 필드를 자동 기록합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">06</span>
+              <span class="feature-tag">NOTION &amp; OBSIDIAN</span>
+            </div>
+            <h3>옵시디언 임베드 & Notion 이미지 블록 게시</h3>
+            <p>로컬 위키에는 <code>![[파일명]]</code>과 <code>[MM:SS]</code> 캡션으로, Notion에는 실제 이미지 블록으로 변환해 이중 지식 창고를 동기화합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">자막 요약, 장면 이미지 검토, 관점 정리를<br>한 로컬 웹 작업대에 통합했습니다.</h2>
+          </div>
+          <p class="section-desc">실제 포트 5000 트레이 웹앱의 핵심 화면 흐름 3가지를 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 영상 입력 &amp; 화면까지 보기 토글</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>YT-WIKI (:5000)</span><span style="color:#165424;font-weight:700;">로컬 트레이 가동</span></div><div style="background:#fff;border:1px solid #e4e5e1;border-radius:8px;padding:9px;font-size:11px;margin-bottom:8px;">YouTube URL 붙여넣기 · [✓] 화면까지 보기 (2패스 1280px)</div><div style="font-size:10.5px;color:#555;">자막 우선 → faster-whisper 폴백 · 작업 상태 자동 복원</div>
+            </div>
+            <p class="mockup-caption">필요한 영상에만 시각 판독 토글을 켜서 토큰 비용과 정보 밀도를 조절합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 장면 이미지 인라인 검토 &amp; 토큰 로그</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DRAFT REVIEW</span><span style="color:#7a1220;font-weight:700;">93,111 tokens 기록</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">본문 + 장면 컷 삽입</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>[04:12] 핵심 프레임워크 도표 JPG (1280px)</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>로컬 marked.min.js 오프라인 렌더</span></div></div>
+            </div>
+            <p class="mockup-caption">초안과 장면 이미지를 웹에서 검토한 뒤 Notion 이미지 블록으로 게시합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 관점 정리 (생각글) &amp; 관계 필드</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>관점 정리 탭</span><span style="color:#1d4e89;font-weight:700;">feeds_from 자동</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>그래프 DB 대비 메타데이터</strong><code>feeds_from</code>: 자동 채움 · <code>promotes_to</code>: 승격 시 사람 직접 입력</div>
+            </div>
+            <p class="mockup-caption">요약 노트에서 끝나지 않고 자신의 관점 글로 승격할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">로컬 Python 파이프라인과 멀티 모델 CLI를<br>안정적 상태 머신 위에 올렸습니다.</h2>
+          </div>
+          <p class="section-desc">Flask, yt-dlp, ffmpeg, faster-whisper, Codex CLI, Notion REST API를 로컬 트레이 앱으로 통합했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="yt-wiki 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>EXTRACTION</small>
+                <strong>yt-dlp.exe · ffmpeg · Whisper</strong>
+                <span>자막 · 무료 전사 · 2패스 프레임 추출</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>WEB &amp; STATE (:5000)</small>
+                <strong>Flask + 원자적 job_states + 멀티 모델 CLI</strong>
+                <span>화면 판독 · 위키 작성 · 토큰 파싱 · 타임아웃 제어</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>KNOWLEDGE BASE</small>
+                <strong>98_wiki (Obsidian) + Notion</strong>
+                <span>장면 JPG · 관계 필드 · 이미지 블록 업로드</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>WEB &amp; UI</small>
+            <ul>
+              <li>Python Flask · Vanilla JS</li><li>로컬 <code>marked.min.js</code> (CDN 제거)</li><li>트레이 아이콘 (<code>web/tray.py</code>)</li><li>원자적 <code>job_states</code> 복원</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>MEDIA &amp; STT</small>
+            <ul>
+              <li><code>youtube_transcript_api</code></li><li>로컬 <code>faster-whisper</code> (무료)</li><li><code>yt-dlp.exe</code> + ffmpeg 2패스</li><li>1280px JPG 3~6컷 보관</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>AI &amp; TRACKING</small>
+            <ul>
+              <li>Codex CLI 멀티 모델 역할 분리</li><li><code>--json</code> 실토큰 파싱·표시</li><li>10분 타임아웃 + 자식 종료</li><li><code>test_reliability.py</code> 5건 통과</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>KNOWLEDGE</small>
+            <ul>
+              <li>Obsidian <code>![[파일명]]</code> 임베드</li><li>Notion REST API 이미지 블록</li><li><code>feeds_from / promotes_to</code></li><li>관점 정리(생각글) 탭 내장</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · WINDOWS</small>
+            <h4><code>yt-dlp.cmd</code> WinError 2 및 cp949 패치</h4>
+            <p>래퍼 대신 <code>yt-dlp.exe</code> 실물 경로를 호출하고 UTF-8 stdout 패치를 적용해 Windows 환경 프레임 추출 오류를 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · STABILITY</small>
+            <h4>원자적 상태 저장과 실패 상태 오표기 제거</h4>
+            <p>초안 작성 실패를 완료로 표시하던 버그를 수정하고, 작업 상태를 JSON 파일에 원자적으로 기록해 새로고침 복구와 회귀 테스트를 통과했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · COST</small>
+            <h4>2패스 추출과 <code>--no-whisper</code> 무료 고정</h4>
+            <p>1패스 로컬 다운로드를 재사용하고 <code>--no-whisper</code>를 고정해 불필요한 유료 전사·중복 다운로드 비용을 원천 차단했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 고도화 완료</span>
+            <h3>실사용 고도화 운영 중</h3>
+            <p>시각 판독·장면 보관·토큰 추적·원자적 복원까지 운영 중이며, 다음 정상 저장 시 Notion 이미지 실계정 최종 확인과 위키 린트 예외 등록을 이어갑니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 지식 파이프라인과 Notion 연동 설정을 포함해 비공개 관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">로컬 트레이 웹앱 (:5000)</span>
+            <h3>개인 지식 작업대 상시 가동</h3>
+            <p>바탕화면 바로가기로 즉시 띄워 사용하는 로컬 지식화 도구입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-video-pipeline.html"><span aria-hidden="true">←</span> 이전: 영상생성자동화</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-yt-dl.html">다음: yt-dl <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 04</span></p>
+      <p>yt-wiki 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

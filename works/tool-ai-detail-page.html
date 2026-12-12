@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AI 상세페이지 제작 상세페이지. 사실검증표 선행 원칙, 상품 정보 YAML, HTML 조립, Playwright 섹션별 모바일 PNG 자동 출력을 묶은 공용 제작 작업대입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>AI 상세페이지 제작 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">AI 상세페이지 제작</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 08 · E-COMMERCE DETAIL WORKBENCH</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 실전 출력 완료</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">AI 상세페이지 제작</h1>
+        <p class="detail-subtitle">상품 자료를 사실검증표로 먼저 정리한 뒤, 설득 구조와 AI 이미지를 모바일 HTML로 조립하고 마켓 등록용 섹션별 PNG로 자동 출력하는 공용 상세페이지 작업대입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“디자인보다 사실 검증을 먼저 세워, 과장 광고 없이 마켓 규격에 맞는 모바일 상세페이지를 빠르게 뽑아냅니다.”</h3>
+          <p><code>new-project.ps1</code> 폴더 초기화, <strong>미제공 수치·인증·후기 생성 금지 규칙</strong>, <strong><code>export-sections.mjs</code> Playwright 섹션별 PNG 자동 분할</strong>, 그리고 <code>상세페이지 제작</code> 스킬까지 하나의 공용 작업대로 구축했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>모바일 상품 상세페이지 제작 파이프라인</strong>
+            <span>사실검증 · 스토리보드 · HTML · PNG 출력</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>공용 작업대 · 출력 스크립트 · 스킬 설계</strong>
+            <span><code>상세페이지 제작</code> · Playwright</span>
+          </div>
+          <div class="meta-cell">
+            <small>CORE RULE</small>
+            <strong>근거 없는 수치·인증·후기 생성 금지</strong>
+            <span>미확인 항목은 내부 검토</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>운영 중 · 상품·전자책 시안 출력 검증</strong>
+            <span>로컬 공용 작업대 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">AI로 상세페이지를 만들면 빠르긴 하지만,<br>없는 스펙을 지어내거나 출력 규격이 들쭉날쭉했습니다.</h2>
+          </div>
+          <p class="section-desc">판매 페이지에서 가장 중요한 ‘사실 정확성’과 ‘모바일 가독성’을 동시에 지키기 위해 작업대를 표준화했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">FABRICATED CLAIMS</span>
+            </div>
+            <h3>AI가 멋대로 넣는 허위 수치와 후기</h3>
+            <p>프롬프트만 던지면 AI가 확인되지 않은 인증 마크, 가짜 구매 후기, 과장된 성능 수치를 임의로 채워 넣어 법적·신뢰 위험이 생깁니다.</p>
+            <ul>
+              <li>제공하지 않은 구성품·보증 조건 생성</li><li>타 판매자 문구·그래픽 모방 위험</li><li>사람의 최종 승인 단계 누락</li>
+            </ul>
+            <p class="audience">해법: <code>사실검증표.md</code> 선행 + 미확인 항목 공개 문구에서 제외</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">FULL-PAGE REWORK</span>
+            </div>
+            <h3>한 번에 길게 만든 뒤 통째로 갈아엎는 낭비</h3>
+            <p>10개 섹션을 끝까지 다 디자인한 뒤에야 톤앤매너가 안 맞다는 걸 알면 수정 비용이 커집니다.</p>
+            <ul>
+              <li>히어로·핵심 차별점 방향 합의 전 과제작</li><li>시안 비교(밝은/어두운/브랜드 톤) 파일 혼선</li><li>원본 실물 사진과 생성 이미지 뒤섞임</li>
+            </ul>
+            <p class="audience">해법: 히어로+차별점 1~2개 선검증 + 6단계 폴더 표준화</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">MANUAL SLICING</span>
+            </div>
+            <h3>마켓 등록용 섹션별 PNG 수동 자르기</h3>
+            <p>HTML로 상세페이지를 만들어도 스마트스토어·크몽에 올리려면 모바일 폭에 맞춰 섹션별로 잘라 PNG로 뽑아야 합니다.</p>
+            <ul>
+              <li>브라우저 확대/축소에 따른 해상도 오차</li><li>섹션 경계가 어색하게 잘리는 문제</li><li>시안별 출력 폴더 덮어쓰기 위험</li>
+            </ul>
+            <p class="audience">해법: <code>export-sections.mjs</code> Playwright 섹션별 자동 PNG 출력</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">공용 작업대 표준화와 스킬 구축에서<br>실물 상품·전자책 시안 출력 검증까지.</h2>
+          </div>
+          <p class="section-desc">6단계 폴더 규칙과 사실검증표를 먼저 세우고, 실물 하드웨어(Logitech G304 X Superlight 3종 톤)와 전자책 크몽 상세페이지 출력까지 실전 검증했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>01~03 상품자료·실물사진</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">04 사실검증표·스토리보드</span>
+            <span class="flow-arrow">→</span>
+            <span>05 HTML 조립 · 톤 비교</span>
+            <span class="flow-arrow">→</span>
+            <span>06 Playwright 섹션 PNG</span>
+          </div>
+          <span class="flow-caption">운영 중 · 모바일 출력 검사 통과</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 표준화</p>
+            <h3>6단계 상품 폴더 & 자동 생성기</h3>
+            <p><code>new-project.ps1</code>로 <code>01_상품자료</code>부터 <code>06_출력</code>까지 표준 구조를 생성하고 <code>상품정보.yaml</code>을 진입점으로 삼았습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 규칙</p>
+            <h3>사실 우선·허위 금지 스킬 정립</h3>
+            <p><code>상세페이지 제작</code> 스킬에 사실검증표 선행, 타 판매자 복제 금지, 최종 사람 승인 원칙을 명시했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 3톤 시안</p>
+            <h3>하드웨어 상품 3종 톤 모바일 검증</h3>
+            <p>Logitech G304 X Superlight 실물 사진 6장으로 밝은·어두운·네온 3종 2섹션 시안을 만들고 모두 모바일 출력 검사를 통과했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 실전 납품</p>
+            <h3>전자책 마켓 등록용 섹션 PNG 묶음 출력</h3>
+            <p>실제 전자책 상품의 권별 모바일 상세페이지 HTML과 등록용 PNG ZIP 묶음 출력까지 워크플로우를 검증했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">COMMERCE INTEGRITY · 제작 철학</span>
+          <h3>“판매 논리와 사실 검증이 디자인보다 먼저이며, 근거가 확인된 문구만 시안에 사용합니다.”</h3>
+          <p>AI 상세페이지 제작의 진짜 경쟁력은 화려한 그래픽이 아니라 <strong>사실 근거를 지키면서도 3가지 톤 시안을 빠르게 비교하고 섹션별 PNG로 즉시 출력하는 재현성</strong>입니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">기획·검증·조립·출력을 하나로 묶은<br>네 가지 핵심 기능입니다.</h2>
+          </div>
+          <p class="section-desc">어떤 상품이 들어와도 같은 품질 기준으로 빠르게 시안을 비교할 수 있습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">FACT TABLE FIRST</span>
+            </div>
+            <h3>사실검증표 & 스토리보드 선행 구조</h3>
+            <p><code>04_기획/사실검증표.md</code>에서 사양·권리·근거를 먼저 점검하고, 미제공 수치·인증·후기는 절대 생성하지 않습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">PROJECT SCAFFOLD</span>
+            </div>
+            <h3>원클릭 상품 작업대 생성 (<code>new-project.ps1</code>)</h3>
+            <p>새 상품마다 <code>01_상품자료</code>~<code>06_출력</code> 6단계 폴더와 <code>상품정보.yaml</code> 템플릿을 즉시 생성합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">MULTI-TONE COMPARE</span>
+            </div>
+            <h3>2섹션 선검증 및 다중 톤 시안 비교</h3>
+            <p>전체 제작 전 히어로와 핵심 차별점만으로 밝은/어두운/브랜드 톤 시안을 분리 출력해 방향을 먼저 확정합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">SECTION PNG EXPORT</span>
+            </div>
+            <h3>Playwright 섹션별 모바일 PNG 자동 출력</h3>
+            <p><code>90_scripts/export-sections.mjs</code>가 HTML 각 섹션을 마켓 등록용 모바일 PNG 파일로 오차 없이 자동 저장합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">사실 검증에서 마켓 등록용 PNG 묶음까지<br>표준 작업대로 이어집니다.</h2>
+          </div>
+          <p class="section-desc">공용 작업대의 3단계 핵심 산출물 흐름입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 04_기획/사실검증표.md</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>FACT CHECK</span><span style="color:#a3283c;font-weight:700;">허위 생성 금지</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">항목별 근거 대조</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>실물 사진 6장 확보 · 확인됨</span></div><div class="ui-task"><span class="ui-chk"></span><span>공식 구성품 상세 · 공개 문구에서 제외</span></div></div>
+            </div>
+            <p class="mockup-caption">근거를 확인한 항목만 판매 문구에 사용합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 05_제작 (3종 톤 시안 비교)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>2-SECTION PILOT</span><span style="color:#7a1220;font-weight:700;">3 TONES</span></div><div style="display:flex;gap:6px;font-size:10.5px;"><span style="background:#fff;border:1px solid #ccc;padding:4px 8px;border-radius:4px;">밝은 톤</span><span style="background:#141415;color:#fff;padding:4px 8px;border-radius:4px;">어두운 톤</span><span style="background:#0F0F0F;color:#CBF400;padding:4px 8px;border-radius:4px;">네온 톤</span></div><div style="font-size:10.5px;color:#555;margin-top:8px;">세 번째 인수로 출력 폴더 분리 비교</div>
+            </div>
+            <p class="mockup-caption">전체 제작 전에 2개 섹션으로 톤앤매너를 먼저 합의합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 06_출력 (export-sections.mjs)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PLAYWRIGHT EXPORT</span><span style="color:#165424;font-weight:700;">모바일 PNG 통과</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>자동 섹션 분할 완료</strong>section-01-hero.png · section-02-point.png ... → ZIP 등록 묶음</div>
+            </div>
+            <p class="mockup-caption">HTML 시안을 마켓 업로드용 섹션별 PNG로 자동 렌더링합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">표준 폴더 규격, HTML 조립,<br>Playwright 자동 출력의 조합입니다.</h2>
+          </div>
+          <p class="section-desc">Node.js + Playwright Chromium + PowerShell 스캐폴딩 + 전용 스킬로 운영합니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="AI 상세페이지 제작 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUT</small>
+                <strong>상품정보.yaml · 실물사진</strong>
+                <span>new-project.ps1 6단계 폴더</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>BUILD &amp; VERIFY</small>
+                <strong>사실검증표 + HTML 조립 + 상세페이지 제작</strong>
+                <span>2섹션 선검증 · 다중 톤 시안 비교</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>EXPORT</small>
+                <strong>export-sections.mjs (Playwright)</strong>
+                <span>섹션별 모바일 PNG · 등록용 ZIP</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>WORKFLOW</small>
+            <ul>
+              <li><code>new-project.ps1</code> 초기화</li><li><code>상품정보.yaml</code> 표준 입력</li><li><code>사실검증표.md</code> · <code>스토리보드.md</code></li><li><code>상세페이지 제작</code> 스킬</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>PRODUCTION</small>
+            <ul>
+              <li>모바일 최적화 HTML/CSS 조립</li><li>실물 사진 + AI 이미지 결합</li><li>밝은/어두운/네온 3톤 비교</li><li>선택 시 Figma 경로 지원</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>EXPORT</small>
+            <ul>
+              <li>Node.js + Playwright Chromium</li><li><code>export-sections.mjs</code> 분할 출력</li><li>출력 폴더 분리 인수 지원</li><li>마켓 등록용 ZIP 패키징</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>GOVERNANCE</small>
+            <ul>
+              <li>미제공 수치·인증 생성 금지</li><li>미확인 항목 내부 검토</li><li>타 판매자 문구·그래픽 복제 금지</li><li>최종 업로드 사람 승인 필수</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · COMPARE</small>
+            <h4>세 번째 출력 폴더 인수로 시안 덮어쓰기 방지</h4>
+            <p>여러 톤 시안을 비교할 때 출력 PNG가 덮어써지던 불편을 HTML과 출력 폴더 분리 인수로 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · DEPENDENCY</small>
+            <h4>Playwright 공용 의존성 누락 우회 출력</h4>
+            <p>공용 설치본의 일부 파일 누락을 진단하고 정상 사본으로 전환해 모바일 섹션 PNG 출력을 무사히 마쳤습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>RULE 03 · ACCURACY</small>
+            <h4>디자인 선행 금지 · 사실검증표 의무화</h4>
+            <p>모든 상품 프로젝트에서 사실검증표를 먼저 통과하도록 작업대 진입 순서와 스킬 규칙을 일원화했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 실전 출력 완료</span>
+            <h3>공용 작업대 구축 및 실전 출력 완료</h3>
+            <p>하드웨어 상품 3종 톤 시안과 전자책 마켓용 상세페이지 출력까지 검증했으며, 새 상품이 들어올 때마다 바로 재사용합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>상품 자료와 제작 작업대를 로컬 비공개 환경에서 운영합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">로컬 제작 작업대</span>
+            <h3>스킬 연동 즉시 제작 가능</h3>
+            <p>상세페이지 기획·제작 요청 시 바로 구동되는 공용 워크벤치입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-slide-master.html"><span aria-hidden="true">←</span> 이전: slide-master</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-local-rag-mcp.html">다음: 로컬 RAG · MCP <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 08</span></p>
+      <p>AI 상세페이지 제작 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="중견 건설사 ERP(익명) 상세페이지. 기업 AI 강의 데모와 현장 자체 커스터마이징을 겨냥해 나라장터 LIVE 공고, 프로젝트 칸반, 입찰 연동, 마스킹 기능을 구현한 ERP MVP입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>중견 건설사 ERP (익명) 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">중견 건설사 ERP (익명)</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 09 · ANONYMIZED ENTERPRISE ERP</span>
+          <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>시험 배포 · 익명</span>
+          <span class="pill pill--private">GitHub · 비공개 · 고객사 익명</span>
+        </div>
+
+        <h1 id="project-title">중견 건설사 ERP (익명)</h1>
+        <p class="detail-subtitle">중견 건설사의 프로젝트 진행, 나라장터 실시간 입찰 공고 분석, 자동 할 일 생성을 웹 하나로 통합한 기업 맞춤형 ERP MVP입니다. (고객사 정보 비식별 처리)</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“강의에서 개념만 설명하지 않고, 건설업의 입찰과 프로젝트 관리 흐름을 구현한 ERP MVP를 시연합니다.”</h3>
+          <p>Next.js App Router, TypeScript, Supabase, Vercel 기반으로 <strong>나라장터 LIVE 공고 연동</strong>, <strong>프로젝트 필터·칸반</strong>, <strong>입찰 등록→상세 이동 및 자동 할 일 생성</strong>, 그리고 <strong>민감 정보 마스킹</strong>까지 구현해 시험 배포했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>중견 건설사 맞춤형 ERP MVP</strong>
+            <span>프로젝트 · 입찰 공고 · 업무 자동화</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>업종 분석 · UI · 풀스택 MVP 개발</strong>
+            <span>강의 데모 선 구축 + 자체 확장 설계</span>
+          </div>
+          <div class="meta-cell">
+            <small>KEY FEATURES</small>
+            <strong>나라장터 LIVE · 칸반 · 마스킹</strong>
+            <span>입찰 등록 시 후속 할 일 자동 생성</span>
+          </div>
+          <div class="meta-cell">
+            <small>PRIVACY</small>
+            <strong>고객사명 · 배포 URL 익명화</strong>
+            <span>전사 도입 완료·매출 효과 단정 금지</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">건설 현장의 입찰과 프로젝트 관리는<br>엑셀과 메신저 사이에 흩어져 있었습니다.</h2>
+          </div>
+          <p class="section-desc">기업 AI·AX 교육에서 입찰과 프로젝트 관리를 시연할 수 있도록 업무 흐름을 반영했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">BID MONITORING</span>
+            </div>
+            <h3>수작업에 의존하는 공공 입찰 탐색</h3>
+            <p>나라장터 공고를 매일 수동으로 검색해 엑셀에 옮겨 적다 보면 마감 일정이나 핵심 조건을 놓치기 쉽습니다.</p>
+            <ul>
+              <li>공고 조회와 내부 검토 프로젝트가 별도 파일로 분리</li><li>입찰 등록 뒤 챙겨야 할 준비 업무가 수동 입력</li><li>실시간 공고 현황을 한 화면에서 보기 어려움</li>
+            </ul>
+            <p class="audience">해법: 나라장터 LIVE 공고 연동 + 입찰 등록 시 할 일 자동 생성</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">VISIBILITY GAP</span>
+            </div>
+            <h3>진행 단계가 한눈에 보이지 않는 현장 관리</h3>
+            <p>다수의 건설·설계 프로젝트를 표 형태로만 관리하면 어느 단계에서 병목이 생기는지 관리자와 실무자가 같은 그림을 보기 어렵습니다.</p>
+            <ul>
+              <li>상태별 필터와 시각적 칸반 보드 부재</li><li>시연·외부 공유 시 계약 금액 등 민감 정보 노출 우려</li><li>기존 ERP는 무겁고 커스터마이징 비용이 높음</li>
+            </ul>
+            <p class="audience">해법: 모던 ERP UI(필터·칸반) + 원클릭 민감 정보 마스킹</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">TRAINING TRANSFER</span>
+            </div>
+            <h3>교육 이후 현업으로 이어지지 않는 데모</h3>
+            <p>강의 시간에 범용 예제만 다루면 교육이 끝난 뒤 회사 실무 시스템으로 연결되지 못하고 멈춥니다.</p>
+            <ul>
+              <li>업종 맥락과 동떨어진 일반 예제 앱의 한계</li><li>강의 후 사내에서 직접 확장하기 어려운 코드 구조</li><li>실운영 전 시험 배포·검증 단계 구분 필요</li>
+            </ul>
+            <p class="audience">해법: 업종 맞춤 MVP 선 구축 → 강의 후 자체 커스터마이징 구조</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">AI 강의 데모용 MVP에서<br>실제 업종 워크플로우 검증판으로.</h2>
+          </div>
+          <p class="section-desc">짧은 집중 스프린트로 핵심 UI·나라장터 LIVE·칸반·마스킹을 시험 배포하고, 운영 저장 검증과 2차 확장 항목을 정리했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>나라장터 LIVE 공고 조회</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">입찰 등록 · 상세 이동</span>
+            <span class="flow-arrow">→</span>
+            <span>프로젝트 칸반 · 자동 할 일</span>
+            <span class="flow-arrow">→</span>
+            <span>마스킹 시연 · 사내 확장</span>
+          </div>
+          <span class="flow-caption">시험 배포 완료 · 운영 CRUD 검증 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 설계</p>
+            <h3>건설사 핵심 3축 업무 정의</h3>
+            <p>프로젝트 진행 현황, 나라장터 입찰 분석, 후속 할 일 자동화를 1차 MVP 핵심 범위로 확정했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 구현</p>
+            <h3>나라장터 LIVE + 입찰·할 일 연계</h3>
+            <p>실시간 공고(<code>source: live</code>)를 불러와 입찰 등록 시 상세 화면 이동과 후속 할 일 자동 생성까지 연결했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · UI 개편</p>
+            <h3>모던 블루 ERP UI & 마스킹 적용</h3>
+            <p>생산성 SaaS 레퍼런스 기반 필터·칸반 UI와 발표·공유용 민감 정보 마스킹 토글을 전면 적용했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 시험 배포</p>
+            <h3>Vercel 시험 배포 · 후속 과제 정리</h3>
+            <p>한글 호스트명 CLI 우회 스크립트로 시험 배포를 마쳤고, 실제 DB 영구 CRUD 확인과 2차(슬랙·캘린더) 과제를 정의했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">HONEST BOUNDARY · 고객사 익명 및 범위 명시</span>
+          <h3>“시험 배포된 MVP 사례로서, 고객사 실명과 미확인 도입 성과는 일절 표기하지 않습니다.”</h3>
+          <p>외부 포트폴리오 기준에 따라 고객사 상호와 실제 URL은 익명화했으며, <strong>전사 도입 완료나 매출 효과처럼 확인되지 않은 결과는 단정하지 않고 실제 구현·시험 배포 사실만 기록</strong>합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">건설사 실무와 교육 시연에 꼭 필요한<br>네 가지 핵심 기능을 구현했습니다.</h2>
+          </div>
+          <p class="section-desc">실시간 공고 데이터와 프로젝트 보드, 보안 마스킹을 하나의 웹 인터페이스에 담았습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">LIVE BIDDING</span>
+            </div>
+            <h3>나라장터 LIVE 공고 실시간 연동</h3>
+            <p>공공 입찰 공고 데이터를 <code>source: live</code> 경로로 조회해 ERP 안에서 조건별로 탐색하고 바로 입찰 관리로 넘깁니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">KANBAN &amp; FILTER</span>
+            </div>
+            <h3>프로젝트 다중 필터 & 칸반 보드</h3>
+            <p>진행 단계별 칸반 뷰와 조건 필터를 제공해 여러 현장·프로젝트 상태를 한 화면에서 파악할 수 있습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">AUTO TASK</span>
+            </div>
+            <h3>입찰 등록 → 상세 이동 · 할 일 자동 생성</h3>
+            <p>공고를 입찰 대상으로 등록하면 상세 화면으로 자연스럽게 이어지며, 후속으로 챙겨야 할 준비 할 일이 자동 생성됩니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">DEMO MASKING</span>
+            </div>
+            <h3>민감 정보 원클릭 마스킹</h3>
+            <p>금액·거래처 등 민감한 필드를 한 번에 가리는 마스킹 기능을 내장해 내부 회의나 교육 시연 시 안전하게 화면을 공유합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">복잡한 입찰과 현장 일정을<br>명쾌한 ERP 보드로 정리했습니다.</h2>
+          </div>
+          <p class="section-desc">고객사 정보를 완전히 배제한 비식별 샘플 데이터로 재구성한 화면 구조입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 나라장터 LIVE 공고 탐색</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>BID MONITOR</span><span style="color:#165424;font-weight:700;">SOURCE: LIVE</span></div>
+                <div class="ui-group"><p class="ui-group-label">실시간 공고 예시 (비식별)</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>공공 청사 리모델링 전기·설비 공사</span></div><div style="font-size:10.5px;color:#666;padding-left:21px;">마감 D-5 · 예산 [마스킹됨] · 입찰 등록 →</div></div>
+            </div>
+            <p class="mockup-caption">실시간 공고를 필터링해 바로 내부 입찰 프로젝트로 전환합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 프로젝트 칸반 &amp; 마스킹</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PROJECT KANBAN</span><span style="color:#1d4e89;font-weight:700;">마스킹 ON</span></div>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;font-size:10.5px;">
+                  <div style="background:#fff;border:1px solid #e4e5e1;border-radius:6px;padding:7px;"><strong>검토 중 (2)</strong><div style="margin-top:4px;color:#555;">A 현장 입찰<br>금액: ***원</div></div>
+                  <div style="background:#fff;border:1px solid #e4e5e1;border-radius:6px;padding:7px;"><strong>진행 중 (3)</strong><div style="margin-top:4px;color:#555;">B 시설 공정<br>공정률 65%</div></div>
+                </div>
+            </div>
+            <p class="mockup-caption">마스킹 토글로 시연 중 민감 수치와 거래처 정보를 안전하게 가립니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 자동 생성 할 일 연동</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>AUTO TASKS</span><span style="font-size:10px;color:#7a1220;font-weight:700;">입찰 등록 트리거</span></div>
+                <div class="ui-group ui-group--education"><p class="ui-group-label">자동 생성된 준비 업무</p><div class="ui-task"><span class="ui-chk"></span><span>현장 설명회 일정 확인</span></div><div class="ui-task"><span class="ui-chk"></span><span>제출 서류·실적 증명 점검</span></div></div>
+            </div>
+            <p class="mockup-caption">입찰 1건 등록 시 필수 후속 할 일이 자동으로 생성되어 누락을 줄입니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">교육 후 사내에서 이어 확장할 수 있는<br>표준 Next.js + Supabase 스택입니다.</h2>
+          </div>
+          <p class="section-desc">특수한 상용 솔루션 대신 범용 웹 스택을 채택해 커스터마이징 장벽을 낮췄습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="중견 건설사 ERP (익명) 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>EXTERNAL API</small>
+                <strong>나라장터 LIVE 공고</strong>
+                <span>실시간 공공 입찰 데이터 조회</span>
+              </div>
+              <div class="arch-node">
+                <small>WEB UI</small>
+                <strong>Next.js App Router + TS</strong>
+                <span>칸반 · 필터 · 마스킹 토글</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>DATA &amp; WORKFLOW</small>
+                <strong>Supabase PostgreSQL + 자동 할 일 트리거</strong>
+                <span>입찰 등록 → 프로젝트 상세 + 후속 할 일 생성</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>HOSTING</small>
+                <strong>Vercel 시험 배포</strong>
+                <span>안전 호스트명 우회 스크립트 적용</span>
+              </div>
+              <div class="arch-node">
+                <small>PHASE 2 (PLAN)</small>
+                <strong>슬랙 · 캘린더 확장</strong>
+                <span>할 일 DB 고도화 · 사내 커스터마이징</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>FRONTEND</small>
+            <ul>
+              <li>Next.js (App Router)</li><li>TypeScript</li><li>모던 ERP 칸반·필터 UI</li><li>민감 정보 마스킹 기능</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>BACKEND &amp; API</small>
+            <ul>
+              <li>Supabase PostgreSQL</li><li>나라장터 LIVE 공고 연동</li><li>입찰→할 일 자동 생성</li><li>Production CRUD 검증 예정</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DEPLOYMENT</small>
+            <ul>
+              <li>Vercel 시험 배포 완료</li><li><code>vercel-safe-hostname.mjs</code> 우회</li><li>강의 시연용 MVP 구성</li><li>고객사 실명·URL 비공개</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT PHASE</small>
+            <ul>
+              <li>Production CRUD 영구 저장 검증</li><li>프로젝트 카드 상세 패널 연결</li><li>할 일 화면 칸반 패턴 통일</li><li>슬랙·캘린더 2차 확장 검토</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 01 · DEPLOY</small>
+            <h4>한글 호스트명 Vercel CLI 배포 오류 우회</h4>
+            <p>Windows 한글 PC 이름 때문에 배포 CLI가 중단되던 문제를 <code>vercel-safe-hostname.mjs</code> 래퍼로 해결해 안정적인 시험 배포를 완료했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>UX 02 · PRIVACY</small>
+            <h4>발표·교육 시연용 원클릭 마스킹 내장</h4>
+            <p>실제 업종 구조를 보여 주면서도 민감 금액·거래처 정보를 보호할 수 있도록 UI 레벨 마스킹 기능을 기본 탑재했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>SCOPE 03 · TRANSPARENCY</small>
+            <h4>MVP 시험 배포와 전사 도입의 명확한 구분</h4>
+            <p>실제 DB 영구 저장 확인과 2차 연동이 남아 있음을 숨기지 않고 현재 단계를 ‘시험 배포(익명)’로 정직하게 표기합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>시험 배포 · 익명</span>
+            <h3>시험 배포 완료 (MVP 1차)</h3>
+            <p>핵심 UI, 나라장터 LIVE 공고, 칸반, 자동 할 일 생성, 마스킹 기능의 시험 배포를 마쳤습니다. 실제 운영 DB 영구 저장 검증과 2차 연동(슬랙·캘린더)이 후속 과제입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개 · 고객사 익명</span>
+            <h3>비공개 · 고객사 익명 유지</h3>
+            <p>고객사 업종 맞춤 구조와 비식별 원칙에 따라 저장소와 실제 배포 주소는 모두 비공개로 유지합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--dev">시험 배포 · 고객사 익명</span>
+            <h3>외부 URL 비공개 (시연 문의)</h3>
+            <p>익명화 기준에 따라 고객사 실명과 접속 URL을 노출하지 않으며, 유사 업종 AX 교육·도구 기획 협의 시 비식별 시연이 가능합니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="perspective-shifter.html"><span aria-hidden="true">←</span> 이전: 관점전환기 (Flip Your View)</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-capture-annotator.html">다음: capture-annotator <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 09</span></p>
+      <p>중견 건설사 ERP (익명) 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

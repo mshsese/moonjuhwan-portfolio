@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="영상생성자동화 상세페이지. 촬영과 수동 편집 없이 대본과 HTML 장면만으로 Edge TTS, 자막, 프레임 캡처, ffmpeg 합성까지 끝내는 자동 영상 제작 라인입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>영상생성자동화 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">영상생성자동화</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 03 · HTML-TO-VIDEO PIPELINE</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 가로/세로 검증</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">영상생성자동화</h1>
+        <p class="detail-subtitle">카메라 촬영이나 수동 타임라인 편집 없이 대본과 HTML 장면 설계만으로 가로 강의 영상과 9:16 세로 쇼츠 MP4를 자동 렌더링하는 파이프라인입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“웹으로 장면을 설계하면 TTS, 자막, 프레임 캡처, ffmpeg 합성까지 한 번에 MP4가 나옵니다.”</h3>
+          <p><code>영상 렌더링 파이프라인</code> 가로 제작 라인(파일럿 2편 실측 완료)에 <strong>참고 영상 구조 분해(REA-Video)</strong>와 <strong>1080×1920 세로 쇼츠 시험(10.64초)</strong>까지 결합하고, 6경로 단일 진입 스킬(<code>영상 제작</code>)로 체계화했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>대본·HTML 기반 영상 자동 생성</strong>
+            <span>가로 정보형 · 세로 9:16 쇼츠 · 분해</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>파이프라인 구축 · 스킬 통합 · 파일럿 제작</strong>
+            <span>Playwright · Edge TTS · ffmpeg · REA-Video</span>
+          </div>
+          <div class="meta-cell">
+            <small>PILOT OUTPUTS</small>
+            <strong>가로 파일럿 2편 + 세로 쇼츠 1편</strong>
+            <span>25.7초 · 41.7초 · 10.6초 실측 렌더</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>운영 가능 · 채널 주제 확정 대기</strong>
+            <span>로컬 렌더 파이프라인 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">좋은 강의 대본이 있어도<br>촬영과 영상 편집 병목에서 콘텐츠가 멈췄습니다.</h2>
+          </div>
+          <p class="section-desc">강사와 1인 크리에이터가 편집 툴에 매몰되지 않고 대본과 구조에 집중할 수 있게 제작 라인을 코드화했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">EDITING BOTTLENECK</span>
+            </div>
+            <h3>1분 영상에 몇 시간이 드는 수동 편집</h3>
+            <p>자막 타이밍을 맞추고 도표를 애니메이션으로 배치하는 반복 작업 때문에 꾸준한 영상 발행이 어려웠습니다.</p>
+            <ul>
+              <li>대본 수정 한 줄마다 타임라인 전체 재조정</li><li>가로·세로 비율마다 레이아웃을 새로 제작</li><li>브랜드 톤(색상·자막 두께) 유지의 어려움</li>
+            </ul>
+            <p class="audience">해법: HTML 장면 뼈대 + cue 기반 자동 프레임 캡처 및 ffmpeg 합성</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">RENDER PITFALLS</span>
+            </div>
+            <h3>한글 자막·CDN·셸 환경의 까다로운 함정</h3>
+            <p>자동 렌더 환경에서는 자막 폰트가 실처럼 얇아지거나 PowerShell 리다이렉션 때문에 성공한 ffmpeg가 오류로 오인됩니다.</p>
+            <ul>
+              <li><code>Noto Sans KR</code> + libass 조합 시 Thin 굵기 선택</li><li>HTML CDN 폰트 지연으로 프레임 캡처 누락</li><li>Git Bash 한글 경로 깨짐 · <code>2>&1</code> 오탐</li>
+            </ul>
+            <p class="audience">해법: 로컬 폰트 전용 + <code>Malgun Gothic Bold</code> + PowerShell 규격 고정</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">BLACK-BOX BENCHMARK</span>
+            </div>
+            <h3>감으로만 따라 하던 인기 쇼츠 구조</h3>
+            <p>잘 되는 쇼츠를 눈대중으로만 흉내 내면 장면 전환 리듬과 시각 모션 비율을 정확히 재현하기 어렵습니다.</p>
+            <ul>
+              <li>참고 영상의 실제 컷 길이와 모션 유형 파악 불가</li><li>3D 제작인지 코드 렌더인지 오판 위험</li><li>목적별(강의·쇼츠·혼합) 제작 경로 혼재</li>
+            </ul>
+            <p class="audience">해법: REA-Video 33장면 분해 검증 + 6경로 단일 진입 스킬 개편</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">가로 파일럿 2편 실측에서<br>참고 영상 분해와 9:16 세로 쇼츠까지.</h2>
+          </div>
+          <p class="section-desc">가로 정보형 파이프라인을 안정화한 뒤, 실제 165초 참고 쇼츠를 33장면 분해해 10초 반복 틀 세로 쇼츠까지 검증했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>참고 분해 (REA-Video)</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">대본 · HTML 장면 설계</span>
+            <span class="flow-arrow">→</span>
+            <span>Edge TTS · 자막 생성</span>
+            <span class="flow-arrow">→</span>
+            <span>Playwright 캡처 · ffmpeg MP4</span>
+          </div>
+          <span class="flow-caption">가로·세로 렌더 검증 완료 · 실주제 제작 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 가로 라인</p>
+            <h3>영상 렌더링 파이프라인 구축 및 파일럿 2편</h3>
+            <p>취업독설 라임 테마(25.72초)와 전인륜학 골드 테마(41.76초) 가로 파일럿 2편을 실측 렌더링했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 혼합 경로</p>
+            <h3>CapCut·화면녹화 혼합 기준 통합</h3>
+            <p>HTML 자동 렌더만으로 부족한 화면 시연형은 자료화면·화면녹화 혼합 경로로 분리해 선택지를 넓혔습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 분해·쇼츠</p>
+            <h3>REA-Video 분해 → 9:16 세로 쇼츠 시험</h3>
+            <p>참고 영상의 자동 판정(3D 68%)을 33장면 직접 검수로 ‘코드 렌더 100%’로 바로잡고, 1080×1920·25fps·10.64초 시험 쇼츠를 제작했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 스킬 통합</p>
+            <h3>영상 제작 6경로 단일 입구화</h3>
+            <p>분해·가로·세로·3D만화·AI생성·혼합 6개 경로를 단일 입구 스킬과 6개 레퍼런스로 정비하고 렌더 환경(edge-tts·Chromium)을 복구했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">RENDERING DISCIPLINE · 실측에서 얻은 규칙</span>
+          <h3>“자동 영상 HTML에는 CDN을 쓰지 않고, 자막은 Malgun Gothic Bold로 고정해야 깨지지 않습니다.”</h3>
+          <p>PowerShell 전용 실행, <code>2>&1</code> 금지, 로컬 폰트 전용, 카드 세로 늘림 금지 등 실전에서 부딪힌 5가지 렌더링 규칙을 트러블슈팅 정본에 고정했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">대본 한 편을 완성 MP4로 바꾸는<br>네 가지 핵심 기능입니다.</h2>
+          </div>
+          <p class="section-desc">재현 가능한 코드 기반 렌더링과 체계적인 사전 분해 워크플로우를 결합했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">HTML TO MP4</span>
+            </div>
+            <h3>대본 → HTML → TTS → ffmpeg 일괄 렌더</h3>
+            <p>HTML 뼈대(<code>starter.html</code>)에 대본과 장면을 채우면 Edge TTS 음성, 자막, Playwright 프레임 캡처, ffmpeg 합성을 자동으로 처리합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">VERTICAL SHORTS</span>
+            </div>
+            <h3>1080×1920 세로 쇼츠 모션 뼈대</h3>
+            <p><code>.flip</code>, <code>.count</code>, <code>.wipe-stripe</code> 코드 모션을 담은 9:16 세로 뼈대로 10초 단위 리듬 쇼츠를 빠르게 찍어냅니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">REA-VIDEO</span>
+            </div>
+            <h3>참고 영상 장면별 정밀 분해</h3>
+            <p>전용 가상환경의 <code>rea-video</code>로 참고 영상을 분해해 <code>report.html</code>과 AI용 <code>VIDEO.md</code>를 뽑고 실제 컷 구조를 대조합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">6-PATH ROUTER</span>
+            </div>
+            <h3>목적별 6경로 단일 스킬 (<code>영상 제작</code>)</h3>
+            <p>정보형·강의형·세로 쇼츠·화면녹화 혼합·AI 변형 등 영상 목적에 따라 최적 제작 경로를 선택해 일관된 품질로 진행합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">참고 분해부터 가로·세로 렌더까지<br>코드로 통제하는 영상 제작 흐름입니다.</h2>
+          </div>
+          <p class="section-desc">실제 검증한 파이프라인 3단계를 비식별 요약으로 시각화했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 참고 영상 분해 (REA-Video)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>report.html · VIDEO.md</span><span style="color:#7a1220;font-weight:700;">33장면 검수</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 자동 판정 검증 → 코드 렌더 재현 가능 확인<br>• 10초 반복 구조 · 컷 리듬 추출 완료</div>
+            </div>
+            <p class="mockup-caption">자동 판정을 맹신하지 않고 33장면을 직접 대조해 재현 전략을 확정합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 가로 파일럿 2편 실측</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>16:9 LANDSCAPE</span><span style="color:#165424;font-weight:700;">PILOT READY</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">테마별 파일럿</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>취업독설 라임 (25.72초)</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>전인륜학 골드 (41.76초)</span></div></div>
+            </div>
+            <p class="mockup-caption">주제 축별로 색상 테마를 분리해 채널 정체성을 유지합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 세로 쇼츠 뼈대 (9:16)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>1080×1920 · 25fps</span><span style="color:#1d4e89;font-weight:700;">10.64초 실측</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>모션 프리셋 내장</strong>.flip · .count · .wipe-stripe + Malgun Gothic Bold 자막</div>
+            </div>
+            <p class="mockup-caption">시험 쇼츠 뼈대를 기반으로 코치 확정 주제를 바로 제작할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">웹 렌더링 엔진과 ffmpeg를 결합한<br>영상 렌더링 구조입니다.</h2>
+          </div>
+          <p class="section-desc">Playwright Chromium, Edge TTS, ffmpeg, REA-Video를 PowerShell 파이프라인으로 엮었습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="영상생성자동화 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>ANALYSIS</small>
+                <strong>REA-Video (참고 분해)</strong>
+                <span>report.html · VIDEO.md 구조 추출</span>
+              </div>
+              <div class="arch-node">
+                <small>AUTHORING</small>
+                <strong>대본 + 로컬 HTML 뼈대</strong>
+                <span>CDN 배제 · 16:9 및 9:16 템플릿</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>RENDER PIPELINE</small>
+                <strong>영상 렌더링 파이프라인 (Playwright + Edge TTS + ffmpeg)</strong>
+                <span>프레임 캡처 · libass 자막 · 오디오/영상 합성</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>OUTPUT</small>
+                <strong>완성 MP4 (가로 · 쇼츠)</strong>
+                <span>파일럿 2편 · 세로 쇼츠 실측 완료</span>
+              </div>
+              <div class="arch-node">
+                <small>SKILL ENTRY</small>
+                <strong>영상 제작 (6경로)</strong>
+                <span>분해·HTML·쇼츠·혼합 단일 입구</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>RENDER CORE</small>
+            <ul>
+              <li>Playwright Chromium 캡처</li><li>Edge TTS 7.3.1 음성 합성</li><li>ffmpeg · libass 자막 합성</li><li>PowerShell 전용 실행 규격</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>TEMPLATES</small>
+            <ul>
+              <li>가로 <code>starter.html</code></li><li>세로 1080×1920 모션 뼈대</li><li>로컬 설치 폰트 전용</li><li><code>Malgun Gothic Bold</code> 자막</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>RESEARCH</small>
+            <ul>
+              <li>REA-Video 전용 <code>.venv</code></li><li>33장면 컷 리듬 검증</li><li><code>영상 제작</code> 6경로</li><li>CapCut·화면녹화 혼합 지원</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT STEPS</small>
+            <ul>
+              <li>대표 보고 자료 실측치 반영</li><li>실제 쇼츠 주제·내레이션 선택</li><li>세로 뼈대 정식 템플릿 승격</li><li>채널 주체·IP 공개 범위 확정</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · SUBTITLE</small>
+            <h4>자막 실선화(Thin) → Malgun Gothic Bold 고정</h4>
+            <p>libass가 Noto Sans KR의 Thin 웨이트를 선택해 자막이 안 보이던 문제를 <code>Malgun Gothic Bold</code> 고정으로 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · SHELL</small>
+            <h4>Git Bash 한글 깨짐 및 PowerShell <code>2>&1</code> 오탐 방지</h4>
+            <p>실행 환경을 PowerShell로 통일하고 stderr 리다이렉션(<code>2>&1</code>)을 금지해 ffmpeg 정상 종료 오인을 없앴습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · RECOVERY</small>
+            <h4>TTS 403 및 Chromium 크래시 복구</h4>
+            <p><code>edge-tts</code> 7.3.1 업그레이드와 Playwright Chromium 재설치로 최신 렌더 환경을 안정 복구했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 가로/세로 검증</span>
+            <h3>가로·세로 렌더 라인 운영 가능</h3>
+            <p>가로 파일럿 2편과 세로 시험 쇼츠 1편 실측을 마쳤으며, 대표 보고와 실제 쇼츠 주제 확정을 기다리고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>채널 기획안과 전용 렌더 파이프라인을 비공개로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">로컬 렌더 파이프라인</span>
+            <h3>내부 영상 제작 자동화 라인</h3>
+            <p>외부 웹 서비스가 아닌 로컬 MP4 생성 도구로, 강의·유튜브 제작에 즉시 투입 가능합니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-automation-suite.html"><span aria-hidden="true">←</span> 이전: 자동화프로그램</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-yt-wiki.html">다음: yt-wiki <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 03</span></p>
+      <p>영상생성자동화 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,509 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AI 자서전 생성기 상세페이지. 12걸음 인생 문답과 인생 수레바퀴 10훈, 1인칭 원고·삽화·음성 낭독·책장 감상까지 연결한 코칭 웹 서비스입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>AI 자서전 생성기 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">AI 자서전 생성기</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 04 · LIFE STORY COACHING APP</span>
+          <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>시험 운영 · 배포</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">AI 자서전 생성기</h1>
+        <p class="detail-subtitle">12걸음의 생애 인터뷰를 바탕으로 1인칭 자서전 원고, 맞춤 삽화, 음성 낭독, 그리고 인생 수레바퀴 한 장 요약까지 완성하는 참여형 코칭 서비스입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“삶을 돌아보는 12번의 질문이, 내 목소리 결을 닮은 한 권의 책과 인생 수레바퀴로 남습니다.”</h3>
+          <p>참가자가 직접 말한 사실만 원고에 담는 <strong>무추정(No-Hallucination) 원칙</strong>과 <strong>사진 비공개 저장·동의 분리</strong>, 그리고 디지털 사용이 어려운 참여자용 종이 워크시트 연계까지 함께 설계했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>생애 코칭 · AI 출판 웹앱</strong>
+            <span>12걸음 문답 · 삽화 · 음성 · PDF 요약</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>코칭 구조 · 풀스택 · 인프라 분리</strong>
+            <span>Vercel · Neon DB · Private Blob 구축</span>
+          </div>
+          <div class="meta-cell">
+            <small>MEDIA PIPELINE</small>
+            <strong>원고 · 삽화 · Edge TTS 나레이션</strong>
+            <span>1인칭 ‘했다’체 12장 + 책장 감상</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>독립 Vercel · Neon 운영 배포</strong>
+            <span>시험 참가자 검증 단계 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">자서전은 누구나 쓰고 싶지만,<br>첫 문장과 구조 앞에서 대부분 멈춥니다.</h2>
+          </div>
+          <p class="section-desc">성인·부모·시니어 대상 AI 자서전 코칭 현장에서 부딪힌 세 가지 장벽을 소프트웨어로 풀었습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">BLANK PAGE FEAR</span>
+            </div>
+            <h3>백지 앞에서 막히는 회고</h3>
+            <p>“인생을 써 보세요”라고 하면 어디서부터 말해야 할지 막막해집니다. 과거·현재·미래를 자연스럽게 건너는 질문 리듬이 필요합니다.</p>
+            <ul>
+              <li>질문이 너무 많으면 중도 이탈</li><li>답변을 정정해도 AI가 앞말을 무시하는 문제</li><li>건너뛰고 싶은 기억을 강요받는 불편함</li>
+            </ul>
+            <p class="audience">해법: 걸음당 2~4회 대화 · 정정 우선 반영 · 명시적 건너뛰기 존중</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">HALLUCINATION RISK</span>
+            </div>
+            <h3>AI가 지어내는 가짜 기억</h3>
+            <p>일반 챗봇은 빈칸을 그럴듯한 허구로 채워 넣어, 정작 본인의 자서전이 낯선 남의 이야기처럼 느껴지게 만듭니다.</p>
+            <ul>
+              <li>말하지 않은 나이·배경을 임의로 추정</li><li>초상 사진 동의 없이 삽화에 전송할 위험</li><li>1인칭 문체가 들쑥날쑥해지는 문제</li>
+            </ul>
+            <p class="audience">해법: 발화 사실 기반 1인칭 ‘했다’체 고정 + 사진 참고 별도 동의</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">COST &amp; PRIVACY</span>
+            </div>
+            <h3>다수 수강생 운영 시 비용·보안 경계</h3>
+            <p>강의 현장에서 10~15명이 동시에 원고와 삽화를 생성할 때 호출 폭주와 타인 파일 열람을 구조적으로 차단해야 합니다.</p>
+            <ul>
+              <li>참가자별 생성 한도 미설정 시 API 과금 폭주</li><li>타 프로젝트 DB 공유 시 스키마 충돌 위험</li><li>수레바퀴 진단 결과를 한 장으로 출력할 필요</li>
+            </ul>
+            <p class="audience">해법: 독립 Neon DB · Private Blob · 개인별 한도(질문 60·책 2·이미지 5)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">문답 시안에서<br>독립 Neon · Private Blob 강의용 운영판으로.</h2>
+          </div>
+          <p class="section-desc">로컬 시안과 Render 초안을 거쳐 Vercel + 독립 Neon PostgreSQL + Private Vercel Blob 구조로 정착시켰습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>10훈 수레바퀴 (/wheel)</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">12걸음 문답 (/story)</span>
+            <span class="flow-arrow">→</span>
+            <span>원고 · 삽화 · TTS 생성</span>
+            <span class="flow-arrow">→</span>
+            <span>책장 감상 · PDF 출력 (/book)</span>
+          </div>
+          <span class="flow-caption">독립 Vercel · Neon 운영 배포 완료</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 코칭 설계</p>
+            <h3>12걸음 구조와 10훈 수레바퀴</h3>
+            <p>과거(1~3)·현재(4~5)·미래(6~12) 12걸음과 10훈 인생 수레바퀴 한 장 PDF 요약 흐름을 설계했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 멀티미디어</p>
+            <h3>원고 · 삽화 · 음성 낭독 결합</h3>
+            <p>Gemini 문답/원고, 이미지 생성 모델 삽화, F3 Seraphina Edge TTS 나레이션과 자동 넘김 책 감상기를 연결했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 인프라 분리</p>
+            <h3>공유 DB 취소 → 독립 Neon 복구</h3>
+            <p>타 프로젝트 Supabase 공유를 철회하고 독립 Neon PostgreSQL(8개 테이블)과 Private Blob으로 깔끔하게 분리 복구했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 현장 정리</p>
+            <h3>고객 공개용 주소 정리 · 검증</h3>
+            <p>수강생 주소를 <code>/start</code>·<code>/wheel</code>·<code>/story</code>·<code>/book</code>으로 정돈하고 390px 모바일·오디오 Range(206)·권한 404를 검증했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">PRIVACY &amp; ETHICS · 생애 데이터 설계 기준</span>
+          <h3>“사진이 없어도 완성되고, 올린 사진은 명시적 동의가 있을 때만 비공개 경로로 참조합니다.”</h3>
+          <p>참가자의 개인 이야기와 사진이 외부에 노출되지 않도록 <strong>Private Vercel Blob과 사용자별 접근 차단(404)</strong>을 적용하고, 디지털 입력이 어려운 분은 별도 종이 문항지 워크플로우(<code>자서전 문항지</code>)로 보완합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">질문에서 한 권의 오디오북 감상까지<br>여섯 가지 핵심 기능을 담았습니다.</h2>
+          </div>
+          <p class="section-desc">수강생의 심리적 안전감과 강의 현장의 안정적 운영을 동시에 고려했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">12-STEP INTERVIEW</span>
+            </div>
+            <h3>과거·현재·미래 12걸음 적응형 문답</h3>
+            <p>걸음당 2~3회(최대 4회) 질문으로 맥락을 보충하며, 참여자의 답변 정정과 명시적 건너뛰기를 최우선으로 따릅니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">FAITHFUL DRAFTING</span>
+            </div>
+            <h3>발화 사실 기반 1인칭 ‘했다’체 자서전</h3>
+            <p>참가자가 실제로 답한 내용만 엮어 장당 약 230~250자 분량의 12장 자서전 원고를 생성합니다. 말하지 않은 신상이나 장면은 추정하지 않습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">ILLUSTRATION &amp; TTS</span>
+            </div>
+            <h3>맞춤 삽화와 F3 Seraphina 음성 낭독</h3>
+            <p>원고 장면에 어울리는 삽화 생성과 Edge TTS 나레이션, 배경음악·자동 넘김 책장 감상 기능을 하나의 웹 리더로 제공합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">LIFE WHEEL PDF</span>
+            </div>
+            <h3>인생 수레바퀴 10훈 한 장 PDF 요약</h3>
+            <p>10훈별 자기 점수를 시각화한 인쇄 전용 한 장 요약을 열어 브라우저 인쇄로 바로 PDF 소장이 가능합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">05</span>
+              <span class="feature-tag">CONSENT &amp; QUOTA</span>
+            </div>
+            <h3>사진 비공개 동의 & 개인 호출 한도</h3>
+            <p>사진 없이도 끝까지 진행할 수 있으며, 첨부 시 비공개 보관·삽화 참고 동의를 분리합니다. 개인 한도(질문 60·책 2·이미지 5)로 비용을 통제합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">06</span>
+              <span class="feature-tag">ISOLATED STORAGE</span>
+            </div>
+            <h3>독립 Neon DB & Private Blob 보안</h3>
+            <p>타 서비스와 DB를 섞지 않는 독립 Neon PostgreSQL과 Private Vercel Blob을 사용해 사용자별 미디어 접근을 엄격히 격리했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">수레바퀴 진단부터 책장 감상까지,<br>차분한 코칭 리듬을 화면에 담았습니다.</h2>
+          </div>
+          <p class="section-desc">수강생 진입 4단계(<code>/start</code> · <code>/wheel</code> · <code>/story</code> · <code>/book</code>)를 비식별 예시로 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · /wheel (인생 수레바퀴 10훈)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>LIFE WHEEL · 10훈</span><span style="color:#7a1220;font-weight:700;">1장 PDF 요약</span></div>
+                <div style="font-size:11px;line-height:1.8;color:#333;">
+                  • 자기 돌봄 · 8/10 &nbsp;&nbsp; • 가족·관계 · 7/10<br>
+                  • 일·성장 · 9/10 &nbsp;&nbsp;&nbsp;&nbsp; • 나눔·기여 · 7/10<br>
+                  • 배움·탐구 · 8/10 &nbsp;&nbsp; • 쉼·회복 · 6/10
+                </div>
+                <div class="ui-suggest-actions" style="margin-top:10px;"><span class="ui-mini-btn">한 장 PDF 인쇄</span><span class="ui-mini-btn ui-mini-btn--ghost">문답 시작</span></div>
+            </div>
+            <p class="mockup-caption">현재 삶의 균형을 10훈 축으로 돌아보고 브라우저 인쇄로 한 장 요약 PDF를 보관합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · /story (12걸음 적응형 문답)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>STEP 04 / 12 · 현재</span><span style="font-size:10px;color:#165424;font-weight:700;">사진 선택 첨부</span></div>
+                <div class="ui-ai-box" style="margin-top:0;"><strong>인터뷰 질문 (2/3)</strong>“그 선택을 내린 직후, 가장 먼저 바뀐 일상의 작은 장면은 무엇이었나요?”</div>
+                <div style="margin-top:9px;padding:8px 10px;background:#fff;border:1px solid #e4e5e1;border-radius:8px;font-size:11px;color:#555;">참가자 정정 반영 · 건너뛰기 가능 · 비공개 사진 동의 분리</div>
+            </div>
+            <p class="mockup-caption">답변을 고쳐 말하면 누적 맥락에 우선 반영하고, 부담되는 주제는 언제든 건너뜁니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · /book (책장 감상 &amp; 음성 낭독)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>MY AUTOBIOGRAPHY</span><span style="font-size:10px;color:#7a1220;font-weight:700;">TTS 낭독 · 자동넘김</span></div>
+                <div style="background:#fbf6ee;border:1px solid #ded3c5;border-radius:8px;padding:11px;font-family:var(--serif);font-size:12px;line-height:1.75;color:#241b16;">
+                  <strong style="display:block;font-size:11px;color:#7a1220;margin-bottom:4px;">제4장 · 질문이 방향이 되던 날</strong>
+                  “그날 이후 나는 정답을 서둘러 찾지 않기로 했다. 대신 내가 지나온 장면 하나를 차분히 적어 내려갔다.”
+                </div>
+            </div>
+            <p class="mockup-caption">1인칭 ‘했다’체 12장 원고와 삽화, F3 Seraphina 음성 낭독을 한 권의 책처럼 감상합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">강의실 동시 접속과 개인 프라이버시를<br>독립 클라우드 아키텍처로 지켰습니다.</h2>
+          </div>
+          <p class="section-desc">Vercel 배포 패키지 빌드, 독립 Neon DB, Private Blob, 단위 테스트 24건으로 운영 안정성을 검증했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="AI 자서전 생성기 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>PARTICIPANT UI</small>
+                <strong>모바일·PC 웹 (/start~book)</strong>
+                <span>390px 반응형 · PDF 인쇄 · Range 오디오</span>
+              </div>
+              <div class="arch-node">
+                <small>ACCESSIBILITY</small>
+                <strong>종이 문항지 병행 연계</strong>
+                <span>디지털 약자용 오프라인 입력 지원</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>APP &amp; STORAGE</small>
+                <strong>Vercel + 독립 Neon PostgreSQL + Private Blob</strong>
+                <span>public 8개 테이블 · 개인 한도 제어 · 사진 접근 격리(404)</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>TEXT &amp; IMAGE AI</small>
+                <strong>Gemini 3.5 + 3.1 Image</strong>
+                <span>12걸음 문답 · 1인칭 원고 · 맞춤 삽화</span>
+              </div>
+              <div class="arch-node">
+                <small>AUDIO ENGINE</small>
+                <strong>Edge TTS (F3 Seraphina)</strong>
+                <span>자동 낭독 · Range 206 스트리밍</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>WEB &amp; RELEASE</small>
+            <ul>
+              <li>Vercel Production 배포</li><li><code>build_vercel_release.py</code> 패키징</li><li>390px 모바일 반응형 검증</li><li>인쇄용 1장 수레바퀴 PDF</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DB &amp; STORAGE</small>
+            <ul>
+              <li>독립 Neon PostgreSQL (8테이블)</li><li>Private Vercel Blob 미디어 저장</li><li>사용자별 파일 접근 차단(404)</li><li>HTTP Range 206 오디오 재생</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>AI &amp; MEDIA</small>
+            <ul>
+              <li>Gemini 3.5 Flash Lite (문답·원고)</li><li>Gemini 3.1 Flash Lite Image (삽화)</li><li>Edge TTS F3 Seraphina (낭독)</li><li>개인 호출 한도(60/2/5) 가드</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>VERIFICATION</small>
+            <ul>
+              <li><code>test_cloud.py</code> 12건 통과</li><li><code>test_gemini.py</code> 12건 통과</li><li>실제 12장 생성 약 8.79초 실측</li><li>운영 <code>/health</code> 200 확인</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>ARCHITECTURE 01 · ISOLATION</small>
+            <h4>공유 DB 실험 철회 → 독립 Neon 복구</h4>
+            <p>타 앱 DB와 합쳤을 때의 운영 결합 위험을 판단해 수레바퀴 기록을 보존한 채 독립 Neon·Blob으로 깔끔히 복구했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>QUALITY 02 · AUDIO &amp; READER</small>
+            <h4>모바일 오디오 재생·자동 넘김 안정화</h4>
+            <p>Range 206 응답과 음성 재생 종료 이벤트를 검증해 페이지 자동 넘김과 완주 흐름을 운영 배포에 반영했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>SECURITY 03 · CONSENT &amp; QUOTA</small>
+            <h4>사진 동의 분리 및 실패 차감 한도</h4>
+            <p>초상 참고 동의를 저장과 분리하고, 실패 호출까지 개인 한도에 포함해 강의실 동시 사용 시 비용 폭주를 원천 차단했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>시험 운영 · 배포</span>
+            <h3>독립 운영 배포 · 시험 검증 진행 중</h3>
+            <p>운영 도메인 <code>/health</code>·<code>/login</code> 200 및 Neon DB 연결을 확인했습니다. Gemini 키 교체 최종 확인 후 시험 참가자 전체 흐름과 10~15명 동시 사용량을 실측할 예정입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>저장소 비공개 유지</h3>
+            <p>12걸음 코칭 프롬프트, 수레바퀴 10훈 설계, 미디어 처리 코드를 보호하기 위해 GitHub 비공개 저장소로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--dev">시험 운영 · 참가자 코드 필요</span>
+            <h3>강의 전용 시험 운영</h3>
+            <p>참여 코드를 사용하는 수강생 시험 운영 환경입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="ai-career-curation.html"><span aria-hidden="true">←</span> 이전: AI 진로 큐레이션</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="consultation-chatbot.html">다음: 교육·코칭 상담챗봇 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 04</span></p>
+      <p>AI 자서전 생성기 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

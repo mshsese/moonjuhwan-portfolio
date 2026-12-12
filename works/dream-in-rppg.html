@@ -1,0 +1,489 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="DREAM-in(rPPG) 상세페이지. 일반 웹캠으로 심박·HRV 추세를 비접촉 측정해 개인 기준선 대비 스트레스·번아웃 징후를 살피고 코칭 질문으로 잇는 연구 프로토타입입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>DREAM-in / rPPG 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>앱 · 서비스</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">DREAM-in / rPPG</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · CASE 06 · BIO-SIGNAL COACHING POC</span>
+          <span class="pill pill--poc"><i class="pill-dot" aria-hidden="true"></i>PoC 완료 · v1.0 명세 확정</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">DREAM-in / rPPG</h1>
+        <p class="detail-subtitle">일반 웹캠으로 얼굴의 미세한 혈류 변화를 비접촉 측정(rPPG)해 개인 기준선 대비 피로·스트레스 흐름을 살피고, 오늘의 코칭 질문으로 연결하는 연구형 PoC입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“비싼 웨어러블 없이 공용 PC 웹캠 앞에 잠깐 앉는 것만으로, 오늘의 컨디션과 코칭 질문을 마주합니다.”</h3>
+          <p>FastAPI 백엔드와 Vite 프론트엔드로 비접촉 측정 PoC를 구현하고, <strong>14일 롤링 z-score 개인 기준선</strong>·<strong>마음 날씨별 코칭 질문</strong>·<strong>공용 PC 20인 설치형 운영 명세(v1.0)</strong>까지 설계를 마쳤습니다. (비의료 웰니스·코칭 보조 연구용)</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>rPPG 생체신호 · 웰니스 코칭 PoC</strong>
+            <span>비접촉 심박·HRV 추세 + 코칭 질문</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>PoC 구현 · v1.0 다중 사용자 명세</strong>
+            <span>요구사항 인터뷰 · 알고리즘·권한 설계</span>
+          </div>
+          <div class="meta-cell">
+            <small>DEPLOYMENT MODEL</small>
+            <strong>공용 PC 1대 설치형 (20인 기준)</strong>
+            <span>FastAPI + Vite + PyInstaller 계획</span>
+          </div>
+          <div class="meta-cell">
+            <small>BOUNDARY</small>
+            <strong>비의료 · 웰니스 코칭 전용</strong>
+            <span>미인증 연구 PoC (진단·치료 목적 아님)</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">조직의 번아웃과 스트레스는<br>이미 한계를 넘긴 뒤에야 눈에 띕니다.</h2>
+          </div>
+          <p class="section-desc">소규모 팀에서 구성원의 컨디션을 부담 없이 돌아보고 코칭 대화로 연결할 방법을 실험했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">HARDWARE BARRIER</span>
+            </div>
+            <h3>웨어러블 보급의 비용과 이탈</h3>
+            <p>모든 구성원에게 스마트워치를 지급하고 매일 착용을 요구하면 비용도 크고 며칠 만에 측정이 끊깁니다.</p>
+            <ul>
+              <li>기기 구매·충전·동기화 부담</li><li>사생활 침해 우려로 개인 기기 연동 거부감</li><li>짧고 가벼운 체크인 경험 필요</li>
+            </ul>
+            <p class="audience">해법: 회사 입구 공용 PC 웹캠 1대로 비접촉 rPPG 체크인</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">ABSOLUTE SCORE TRAP</span>
+            </div>
+            <h3>절대 수치 비교의 오해</h3>
+            <p>사람마다 평소 심박수와 HRV 기본값이 크게 다릅니다. 획일적인 정상/비정상 점수는 오히려 불안을 키웁니다.</p>
+            <ul>
+              <li>개인차를 무시한 일괄 기준선의 오류</li><li>단발 측정 1회로 성급한 판단 위험</li><li>비의료 도구에서 진단처럼 보이면 안 됨</li>
+            </ul>
+            <p class="audience">해법: 14일 롤링 z-score 개인 기준선 + ‘마음 날씨’ 비유</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">NUMBER WITHOUT ACTION</span>
+            </div>
+            <h3>숫자만 보여주고 끝나는 측정</h3>
+            <p>스트레스 지수 숫자 하나를 봐도 당장 무엇을 돌아봐야 할지 모르면 행동 변화로 이어지지 않습니다.</p>
+            <ul>
+              <li>측정과 자기 성찰 사이의 단절</li><li>관리자·마스터에게 필요한 집계 시야 분리 필요</li><li>오프라인·사내 폴더 환경에 맞는 저장 방식 필요</li>
+            </ul>
+            <p class="audience">해법: 마음 날씨별 코칭 질문 랜덤 출제 + OneDrive 엑셀 기록 설계</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">단일 사용자 PoC 동작 확인에서<br>v1.0 설치형 다중 사용자 명세까지.</h2>
+          </div>
+          <p class="section-desc">먼저 웹캠 기반 측정이 실제로 도는지 PoC 코드로 증명하고, 이후 현장 운영 정책·법적 동의·권한 구조까지 v1.0 명세로 정리했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>이름 선택 체크인</span>
+            <span class="flow-arrow">→</span>
+            <span>웹캠 rPPG 신호 추출</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">14일 개인 기준선 비교</span>
+            <span class="flow-arrow">→</span>
+            <span>마음 날씨 코칭 질문</span>
+          </div>
+          <span class="flow-caption">PoC 완료 · v1.0 기술명세 및 구현 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · PoC</p>
+            <h3>FastAPI + Vite 비접촉 측정 구현</h3>
+            <p><code>rppg_service.py</code>와 <code>scoring_service.py</code>, React/Vite UI, 원클릭 실행 배치(<code>DREAM-in 실행.bat</code>)로 로컬 PoC를 완성했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 명세</p>
+            <h3>v1.0 다중 사용자 운영 명세 확정</h3>
+            <p>공용 PC 1대·직원 20명 규모를 전제로 이름 클릭 로그인, Admin/Master 대시보드, 개인정보 동의서 요구사항을 정리했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 알고리즘</p>
+            <h3>14일 롤링 z-score · 추세선 설계</h3>
+            <p>절대 점수 대신 본인 최근 14일 평균 대비 변화를 읽는 z-score와 장기 추세 알림 기준을 명세화했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 다음 단계</p>
+            <h3>기술명세서 v0.4와 확장 구현 계획</h3>
+            <p>대표 보고용 기술명세서 정리, 동의서 양식 확정 뒤 PyInstaller 단일 설치본 구현으로 넘어갈 예정입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">COMPLIANCE BOUNDARY · 비의료 원칙</span>
+          <h3>“미인증 웰니스 연구 도구로서 ‘의료·진단·치료’ 표현을 전면 금지하고 자기 돌아보기 질문에 집중합니다.”</h3>
+          <p>생체신호는 참고 추세일 뿐 판단의 주체가 아닙니다. 수치를 <strong>‘마음 날씨’</strong>로 부드럽게 번역해 구성원이 스스로 상태를 점검하고 코칭 대화를 여는 촉매로만 활용합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">PoC에서 검증한 측정 파이프라인과<br>v1.0에 확정된 운영 기능입니다.</h2>
+          </div>
+          <p class="section-desc">현재 구현된 PoC 범위와 v1.0 명세 확정 범위를 정직하게 구분해 담았습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">POC IMPLEMENTED</span>
+            </div>
+            <h3>웹캠 비접촉 심박·HRV 추출 (rPPG)</h3>
+            <p>FastAPI 백엔드(<code>rppg_service.py</code>)가 웹캠 영상에서 비접촉으로 심박수와 HRV 지표를 산출하고 로컬 프론트엔드(<code>localhost:5173</code>)에 표시합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">POC IMPLEMENTED</span>
+            </div>
+            <h3>원클릭 로컬 런처 & 스코어링</h3>
+            <p>PowerShell 런처와 배치 파일로 백엔드(uvicorn)와 Vite 개발 서버를 한 번에 띄워 현장에서 즉시 시연할 수 있습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">V1.0 SPEC</span>
+            </div>
+            <h3>14일 롤링 z-score 개인 기준선</h3>
+            <p>타인과의 비교 대신 개인의 최근 14일 데이터를 기준으로 변동 폭을 계산해, 나만의 컨디션 변화를 민감하게 포착하도록 설계했습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">V1.0 SPEC</span>
+            </div>
+            <h3>마음 날씨 코칭 질문 풀 & 역할 대시보드</h3>
+            <p>측정 추세에 맞춰 마음 날씨별 코칭 질문을 랜덤 제시하고, OneDrive 동기화 엑셀 저장과 Admin/Master 대시보드 권한을 분리 설계했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">짧은 체크인과 부드러운 질문으로<br>부담 없는 컨디션 점검을 설계했습니다.</h2>
+          </div>
+          <p class="section-desc">PoC 측정 화면과 v1.0 설계안의 핵심 인터랙션을 비식별 예시로 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 공용 PC 체크인 &amp; 웹캠 측정</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DREAM-in · CHECK-IN</span><span style="color:#165424;font-weight:700;">비접촉 측정</span></div>
+                <div style="background:#fff;border:1px solid #e4e5e1;border-radius:8px;padding:12px;text-align:center;margin-bottom:8px;">
+                  <div style="width:52px;height:52px;border-radius:50%;border:2px dashed #7a1220;margin:0 auto 6px;display:flex;align-items:center;justify-content:center;font-size:11px;color:#7a1220;">CAM</div>
+                  <div style="font-size:11.5px;font-weight:600;">얼굴 위치 안정 · 신호 수집 중</div>
+                </div>
+                <div style="font-size:10.5px;color:#666;">※ 비의료 웰니스 참고용 · 영상 원본 미저장</div>
+            </div>
+            <p class="mockup-caption">이름을 선택하고 웹캠을 잠시 바라보는 것만으로 비접촉 측정이 완료됩니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 14일 개인 기준선 &amp; 마음 날씨</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>PERSONAL BASELINE</span><span style="font-size:10px;color:#7a1220;font-weight:700;">14D Z-SCORE</span></div>
+                <div class="ui-group ui-group--education"><p class="ui-group-label">오늘의 마음 날씨: 구름 조금</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>내 14일 평균 대비 피로 신호 소폭 상승</span></div></div>
+                <div class="ui-ai-box" style="margin-top:8px;"><strong>오늘의 코칭 질문</strong>“오늘 하루 중 에너지를 가장 덜 쓰고도 끝낼 수 있는 일 한 가지는 무엇인가요?”</div>
+            </div>
+            <p class="mockup-caption">절대 점수가 아닌 나의 최근 14일 기준선과 비교해 코칭 질문을 건넵니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · v1.0 운영 기록 &amp; 대시보드 (설계)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>V1.0 SPEC · ADMIN</span><span style="font-size:10px;color:#555;">20인 설치형</span></div>
+                <div class="ui-suggest-card" style="margin-top:0;border-left-color:#1d4e89;"><small style="color:#1d4e89;">장기 추세선 관리 (설계안)</small><p>개별 영상 없이 요약 추세만 OneDrive 엑셀로 동기화하고, 장기 피로 추세 시 코칭 면담을 안내합니다.</p></div>
+            </div>
+            <p class="mockup-caption">상용화 완료가 아닌 PoC 완료 + v1.0 명세 확정 단계임을 투명하게 표기합니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">로컬 설치형 PC에서 안정적으로 도는<br>Python + React 구조를 검증했습니다.</h2>
+          </div>
+          <p class="section-desc">FastAPI 신호 처리 백엔드와 Vite 프론트엔드 PoC를 구축했고, 배포 단계에서는 PyInstaller 패키징을 계획했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="DREAM-in / rPPG 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>SENSOR INPUT</small>
+                <strong>공용 PC 웹캠</strong>
+                <span>비접촉 얼굴 혈류 신호 수집</span>
+              </div>
+              <div class="arch-node">
+                <small>FRONTEND</small>
+                <strong>React · Vite UI</strong>
+                <span>체크인 · 마음 날씨 · 코칭 질문</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>LOCAL BACKEND</small>
+                <strong>FastAPI + rppg_service + scoring_service</strong>
+                <span>심박·HRV 산출 · 14일 롤링 z-score 확장 대상</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>STORAGE (V1.0)</small>
+                <strong>OneDrive 동기화 엑셀</strong>
+                <span>사내 공용 PC 환경 맞춤 기록</span>
+              </div>
+              <div class="arch-node">
+                <small>PACKAGE (V1.0)</small>
+                <strong>PyInstaller 단일 실행본</strong>
+                <span>별도 개발환경 없이 현장 설치</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>BACKEND (POC)</small>
+            <ul>
+              <li>Python · FastAPI · uvicorn</li><li><code>rppg_service.py</code></li><li><code>scoring_service.py</code></li><li>로컬 API 서버 연동</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>FRONTEND (POC)</small>
+            <ul>
+              <li>Vite · React</li><li>로컬 <code>localhost:5173</code></li><li>원클릭 PowerShell 런처</li><li>배치 파일 실행 환경</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>V1.0 SPEC</small>
+            <ul>
+              <li>14일 롤링 z-score 기준선</li><li>마음 날씨 코칭 질문 풀</li><li>Admin · Master 권한 분리</li><li>법적 동의서 및 비의료 고지</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>KNOWN NOTES</small>
+            <ul>
+              <li>긴 한글 경로 Vite 빌드 제약 확인</li><li><code>subst</code> 짧은 드라이브 우회 검증</li><li>상용화 미완료(PoC 단계)</li><li>대표 보고용 v0.4 명세 예정</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>TROUBLESHOOTING 01 · BUILD</small>
+            <h4>긴 한글 경로에서의 Vite 빌드 오류 원인 분리</h4>
+            <p>새 경로 이동 후 599개 모듈 변환 직후 종료되던 현상을 <code>subst</code> 짧은 드라이브 매핑으로 대조 검증해, 코드 버그가 아닌 Windows 긴 한글 경로 호환 이슈임을 확인했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>ETHICS 02 · COMPLIANCE</small>
+            <h4>비의료 경계와 법적 동의 선행 설계</h4>
+            <p>구현을 서두르기 전 v1.0 명세에 비의료 고지, 개인정보 동의서, 영상 원본 미저장 원칙을 먼저 확정했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>DESIGN 03 · PERSONALIZATION</small>
+            <h4>개인 기준선(z-score) 채택</h4>
+            <p>획일적 점수표의 오탐을 줄이기 위해 14일 롤링 z-score와 장기 추세선을 결합하는 평가 모델로 방향을 잡았습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--poc"><i class="pill-dot" aria-hidden="true"></i>PoC 완료 · v1.0 명세 확정</span>
+            <h3>PoC 완료 · v1.0 구현 대기</h3>
+            <p>로컬 PoC 동작 검증과 v1.0 다중 사용자 명세까지 마쳤습니다. 상용화나 파일럿 운영 완료 단계는 아니며, 기술명세서 보고 후 구현 여부를 결정합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>저장소 비공개 유지</h3>
+            <p>신호 처리 PoC 코드와 v1.0 운영 명세 문서를 내부 프로젝트 폴더 및 비공개 저장소로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--poc">로컬 설치형 PoC</span>
+            <h3>외부 웹 주소 없음 (설치형 연구)</h3>
+            <p>공용 PC 로컬 설치형 모델로 설계되어 공개 웹 URL은 없으며, 연구·코칭 협업 논의 시 시연이 가능합니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="consultation-chatbot.html"><span aria-hidden="true">←</span> 이전: 교육·코칭 상담챗봇</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="operations-erp.html">다음: 회의·업무 운영 ERP <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Case 06</span></p>
+      <p>DREAM-in / rPPG 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

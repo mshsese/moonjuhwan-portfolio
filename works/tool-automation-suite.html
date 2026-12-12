@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="자동화프로그램 상세페이지. 티스토리 AI 학습 블로그 32편 자동 발행, ego-browser 메일 자동화, Flask 썸네일 생성기, 게이트 잠금형 모바일 원격 제어 실험을 묶은 운영 자동화 스위트입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>자동화프로그램 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">자동화프로그램</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 02 · CONTENT &amp; BROWSER AUTOMATION</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 · 부분 중단 관리</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">자동화프로그램</h1>
+        <p class="detail-subtitle">블로그 정기 발행, 메일 조회·전송, 썸네일 생성, 안전 게이트형 모바일 자동화까지 반복되는 콘텐츠·운영 업무를 스크립트로 표준화한 자동화 도구 묶음입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“외부 API가 닫혀도, 로그인 만료와 서식 깨짐을 방어하는 실전 자동화 루틴으로 운영 시간을 아낍니다.”</h3>
+          <p>티스토리 Open API 종료 이후에도 <strong>카카오 SSO 자동 재로그인과 블록 서식 발행(32편 누적)</strong>을 구축했고, 메일 엔진은 Playwright에서 <strong>ego-browser + 3중 전송 방어</strong>로 고도화했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>콘텐츠 발행 · 브라우저 자동화</strong>
+            <span>블로그 · 메일 · 썸네일 · 원격 게이트</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>자동화 설계 · 트러블슈팅 · 안전 게이트</strong>
+            <span>Playwright · ego-browser · Flask · Hook</span>
+          </div>
+          <div class="meta-cell">
+            <small>TRACK RECORD</small>
+            <strong>AI Learning Lab 32편 자동 발행</strong>
+            <span>메일 3중 방어 · ARTEMIS 게이트 잠금</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>메일·썸네일 가동 / 블로그 스케줄러 대기</strong>
+            <span>로컬 운영 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">콘텐츠와 운영 업무에서<br>붙여넣기, 서식 정리, 발송을 반복했습니다.</h2>
+          </div>
+          <p class="section-desc">API가 없거나 세션이 만료되는 까다로운 실무 환경에서 자동화가 조용히 실패하지 않도록 설계했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">API SHUTDOWN</span>
+            </div>
+            <h3>종료된 블로그 Open API와 세션 만료</h3>
+            <p>티스토리 Open API가 종료되어 브라우저 자동화가 필수였고, 세션 쿠키 소멸과 카카오 장기토큰 19일 수명이라는 현실 제약이 있었습니다.</p>
+            <ul>
+              <li>브라우저 종료 시 <code>TSSESSION</code> 즉시 소멸</li><li>에디터 표·소제목 서식 유실 빈발</li><li>만료된 줄 모르고 스케줄러가 실패 반복</li>
+            </ul>
+            <p class="audience">해법: 카카오 SSO 자동 재로그인 · 0단계 선점검 · 원클릭 로그인 복구 런처</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">ACCIDENTAL SEND</span>
+            </div>
+            <h3>메일·메신저 자동화의 오발송 위험</h3>
+            <p>자동 발송 도구는 수신자나 본문이 한 번만 어긋나도 돌이킬 수 없는 실수가 됩니다.</p>
+            <ul>
+              <li>브라우저 자동화 중 작성창 포커스 이탈</li><li>멀티 세션 공용 입력 파일 덮어쓰기 위험</li><li>모바일 원격 제어 도구의 무단 실행 위험</li>
+            </ul>
+            <p class="audience">해법: PRECHECK 3중 방어 + 보낸편지함 대조 + Hook 기반 게이트 잠금</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">MANUAL ASSETS</span>
+            </div>
+            <h3>매번 손으로 만드는 블로그 썸네일</h3>
+            <p>글을 발행할 때마다 제목 줄바꿈과 여백을 그래픽 툴에서 다시 맞추는 작업이 누적되었습니다.</p>
+            <ul>
+              <li>글마다 썸네일 톤이 달라짐</li><li>반복 텍스트 배치에 불필요한 시간 소요</li><li>로컬에서 가볍게 띄워 바로 뽑을 도구 필요</li>
+            </ul>
+            <p class="audience">해법: Flask + Pillow 로컬 썸네일 텍스트 생성기 구축</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">단발 스크립트에서<br>방어 장치와 복구 런처를 갖춘 운영 스위트로.</h2>
+          </div>
+          <p class="section-desc">블로그 발행 32편과 메일 엔진 전환, 모바일 원격 제어 게이트 검증을 거치며 ‘안전하게 멈추는 자동화’ 원칙을 세웠습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>콘텐츠·입력 JSON 준비</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">0단계 세션·PRECHECK 검증</span>
+            <span class="flow-arrow">→</span>
+            <span>ego-browser / Playwright 실행</span>
+            <span class="flow-arrow">→</span>
+            <span>결과 대조 · 로그 기록</span>
+          </div>
+          <span class="flow-caption">실사용 자동화 스위트 · 블로그 재가동은 사용자 결정 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 블로그</p>
+            <h3>티스토리 블록 서식 발행 (32편)</h3>
+            <p><code>19_send_tistory.js</code>에서 <code>table</code> 블록과 <code>setContent() → save() → fire('change')</code> 규칙을 확립해 32편을 발행했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 복구 체계</p>
+            <h3>로그인 만료 대응 복구 런처</h3>
+            <p>카카오 장기토큰 수명 한계를 인정하고, 0단계 선점검과 바탕화면 ‘로그인 복구’ 런처로 운영 절차를 단순화했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 게이트 잠금</p>
+            <h3>ARTEMIS 원격 제어 Hook 잠금</h3>
+            <p>모바일 원격 조작 도구는 위험도를 고려해 평소 Hook으로 전면 차단하고 명시적 명령 시에만 여는 안전 구조를 검증했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 엔진 전환</p>
+            <h3>메일 자동화 ego-browser 전환</h3>
+            <p>Playwright 메일 경로를 ego-browser 기반으로 전환하고 파일·텍스트 발송과 조회·첨부 다운로드까지 시험 통과했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">AUTOMATION ETHICS · 안전 자동화 원칙</span>
+          <h3>“강력한 자동화일수록 ‘실행 버튼’보다 ‘잠금 게이트와 발송 직전 대조’를 먼저 만듭니다.”</h3>
+          <p>모바일 원격 제어는 평소 차단 Hook으로 묶고, 메일은 발송 직전 수신자·제목 대조와 보낸편지함 확인을 거치며, 중단된 블로그 스케줄러 상태도 정직하게 추적합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">실무 반복 작업을 덜어내는<br>네 가지 핵심 자동화 모듈입니다.</h2>
+          </div>
+          <p class="section-desc">각 모듈의 실제 가동 상태와 안전 장치를 명확히 분리해 운영합니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">BLOG AUTO-POST</span>
+            </div>
+            <h3>티스토리 · 네이버 블로그 서식 자동 발행</h3>
+            <p>마크다운/JSON 블록을 에디터 표·소제목 서식 손실 없이 변환해 발행합니다. AI Learning Lab 032번까지 실발행했으며 현재 스케줄러 재가동 여부를 검토 중입니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">EGO MAIL ENGINE</span>
+            </div>
+            <h3>ego-browser 기반 메일 발송·조회·첨부</h3>
+            <p>PRECHECK·작성창 고정·전송 직전 대조의 3중 방어와 보낸편지함 제목 확인을 갖춘 메일 자동화 및 첨부 다운로드 스크립트를 운영합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">THUMBNAIL APP</span>
+            </div>
+            <h3>Flask + Pillow 썸네일 텍스트 생성기</h3>
+            <p>로컬 웹 화면(<code>localhost:5000</code>)에서 제목만 입력하면 일관된 타이포와 여백의 블로그 썸네일 이미지를 즉시 생성합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">SAFETY GATE</span>
+            </div>
+            <h3>Hook 기반 위험 도구 게이트 잠금</h3>
+            <p>모바일 화면 원격 제어(ARTEMIS)는 일상 전송은 공식 API로 분리하고, 원격 조작 자체는 세션 전용 명령을 입력해야만 해제되는 3경우 검증 Hook으로 보호합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">실행 전 점검과 결과 검증이<br>자동화 파이프라인의 기본 구조입니다.</h2>
+          </div>
+          <p class="section-desc">비식별 운영 자동화 모듈 3종의 핵심 동작 흐름입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 티스토리 발행 파이프라인</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>19_send_tistory.js</span><span style="color:#7D5516;font-weight:700;">032편 누적 · 대기</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">발행 4단계</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>0단계: 카카오 SSO 세션 선점검</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>table 블록 · setContent() + save()</span></div></div>
+            </div>
+            <p class="mockup-caption">카카오 장기토큰 만료 시 원클릭 로그인 복구 런처로 세션을 갱신합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · ego-browser 메일 3중 방어</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>ego-mail</span><span style="color:#165424;font-weight:700;">3중 방어 통과</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>PRECHECK → 작성창 고정 → 전송 직전 대조</strong>전송 완료 후 보낸편지함 제목 일치까지 자동 확인</div>
+            </div>
+            <p class="mockup-caption">구 Playwright 경로를 예비로 두고 ego-browser 엔진으로 안정화했습니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 썸네일 생성기 &amp; 안전 게이트</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>Flask + Hook Gate</span><span style="color:#a3283c;font-weight:700;">LOCKED BY DEFAULT</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 썸네일 생성기: Flask + Pillow 로컬 웹<br>• 원격 제어 게이트: 기본 차단 · 명시적 해제 시에만 허용</div>
+            </div>
+            <p class="mockup-caption">위험 작업은 기본 잠금으로 두고 승인된 세션에서만 동작시킵니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">브라우저 자동화와 로컬 웹, 보안 Hook을<br>목적에 맞게 조합했습니다.</h2>
+          </div>
+          <p class="section-desc">Node.js + ego-browser + Playwright + Python Flask + Hook 스크립트로 구성했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="자동화프로그램 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>TRIGGERS</small>
+                <strong>Windows 스케줄러 · AI 스킬</strong>
+                <span>정기 발행 · 요청 시 메일/조회</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>AUTOMATION ENGINE</small>
+                <strong>ego-browser + Playwright + Flask/Pillow</strong>
+                <span>세션 선점검 · 3중 발송 방어 · 블록 서식 변환</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>SAFETY LAYER</small>
+                <strong>PreToolUse Hook 게이트</strong>
+                <span>위험 원격 제어 기본 차단 및 명시적 해제</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>BROWSER AUTO</small>
+            <ul>
+              <li>ego-browser Node.js 엔진</li><li>Playwright (블로그·예비 경로)</li><li>카카오 SSO 자동 재로그인</li><li>SmartEditor · 티스토리 블록 변환</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>LOCAL TOOLS</small>
+            <ul>
+              <li>Python Flask + Pillow</li><li>썸네일 텍스트 생성기</li><li>Windows 작업 스케줄러</li><li>원클릭 로그인 복구 런처</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SAFETY</small>
+            <ul>
+              <li>메일 3중 PRECHECK 방어</li><li>보낸편지함 제목 사후 대조</li><li>ARTEMIS Hook 게이트 잠금</li><li>API 우선 · 원격 제어 예외 분리</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>OPEN TASKS</small>
+            <ul>
+              <li>AI Lab 스케줄러 재가동 결정</li><li><code>ExecutionTimeLimit</code> 시간 상향</li><li>티스토리 <code>postId</code> 추출 보강</li><li>입력 JSON 동시성 분리 개선</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · EDITOR</small>
+            <h4>티스토리 수정 발행 유실 방지</h4>
+            <p><code>setContent()</code> 직후 저장 시 본문이 날아가던 현상을 <code>save()</code>와 <code>fire('change')</code> 명시 호출로 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · AUTH POPUP</small>
+            <h4>반복되는 Google 권한 동의 창 원인 제거</h4>
+            <p>Gmail 자동화마다 뜨던 권한 동의 팝업의 원인이 서드파티 메일 추적 확장임을 특정해 제거함으로써 무중단 흐름을 복구했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · SECURITY</small>
+            <h4>모바일 원격 제어 도구의 선제적 게이트 잠금</h4>
+            <p>테스트 성공 직후 무단 실행 위험을 판단해 평소 전면 차단하는 Hook 게이트를 직접 구현하고 3가지 시나리오를 검증했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 · 부분 중단 관리</span>
+            <h3>메일·썸네일 운영 중 / 블로그 재가동 대기</h3>
+            <p>ego-browser 메일 엔진과 안전 게이트가 가동 중이며, 32편까지 발행한 블로그 스케줄러는 재가동 여부 결정을 기다리고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 계정 세션 및 발송 자동화 스크립트가 포함되어 비공개로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">로컬 운영 스위트</span>
+            <h3>비공개 로컬 자동화 환경</h3>
+            <p>공개 URL 없이 개인 PC 운영 자동화 용도로 가동 중입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-capture-annotator.html"><span aria-hidden="true">←</span> 이전: capture-annotator</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-video-pipeline.html">다음: 영상생성자동화 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 02</span></p>
+      <p>자동화프로그램 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

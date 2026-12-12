@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="slide-master 상세페이지. 이미지 캡처가 아닌 텍스트·도형 편집이 가능한 네이티브 PPTX를 다크 네온 톤으로 생성하고 수정하는 파이프라인입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>slide-master 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">slide-master</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 07 · NATIVE PPTX PIPELINE</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 스킬 연계</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">slide-master</h1>
+        <p class="detail-subtitle">이미지 한 장으로 굳어 버리는 변환 대신, 파워포인트에서 글자·표·도형을 직접 수정할 수 있는 네이티브 PPTX를 다크 네온 톤으로 생성·편집하는 파이프라인입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“AI가 만든 발표자료도 현장에서 1분 만에 글자를 고칠 수 있어야 진짜 실무 PPTX입니다.”</h3>
+          <p><code>26_slide-master</code> 엔진과 <code>편집형 PPTX</code> 스킬을 결합해 <strong>다크(#0F0F0F)+라임네온(#CBF400) 브랜드 색상과 폰트는 고정</strong>하되, <strong>슬라이드 레이아웃은 내용 성격에 맞춰 매번 다양하게 설계</strong>하는 편집 가능 PPTX 제작 체계를 구축했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>편집 가능 네이티브 PPTX 파이프라인</strong>
+            <span>생성 · 수정 · 브랜드 톤 고정</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>파이프라인 통합 · 브랜드 스킬 설계</strong>
+            <span><code>편집형 PPTX</code> · 레이아웃 원칙</span>
+          </div>
+          <div class="meta-cell">
+            <small>BRAND TONE</small>
+            <strong>다크 #0F0F0F + 라임네온 #CBF400</strong>
+            <span>Black Han Sans · Noto Sans KR</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>실사용 운영 중 (스킬 연동)</strong>
+            <span>로컬 제작 파이프라인 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">HTML 스크린샷 PPT는 보기엔 예쁘지만,<br>발표 직전 오타 하나 고치기가 너무 번거로웠습니다.</h2>
+          </div>
+          <p class="section-desc">시각 완성도와 현장 편집 가능성 사이의 간극을 메우기 위해 네이티브 PPTX 파이프라인을 분리 운영합니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">UNEDITABLE IMAGE</span>
+            </div>
+            <h3>이미지 변환 PPT의 현장 수정 불가</h3>
+            <p>HTML을 스크린샷으로 찍어 PPTX에 넣으면 디자인은 완벽하지만, 공동 발표자나 담당자가 파워포인트에서 문구를 수정할 수 없습니다.</p>
+            <ul>
+              <li>오타 1글자 수정에도 원본 HTML 재렌더 필요</li><li>기관·고객사 제출 시 편집 가능 원본 요구</li><li>표·차트 숫자 업데이트의 번거로움</li>
+            </ul>
+            <p class="audience">해법: 텍스트·도형 객체가 살아 있는 네이티브 PPTX 생성</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">COOKIE-CUTTER DECK</span>
+            </div>
+            <h3>천편일률적인 자동 생성 슬라이드</h3>
+            <p>기존 자동 PPT 생성기는 모든 장을 똑같은 글머리표 3줄로 채워 발표 몰입도를 떨어뜨립니다.</p>
+            <ul>
+              <li>내용과 무관한 단조로운 템플릿 반복</li><li>브랜드 색상과 폰트 위계 붕괴</li><li>여백 부족으로 텍스트 겹침 발생</li>
+            </ul>
+            <p class="audience">해법: 브랜드 톤만 고정 + 내용별 맞춤형 레이아웃 다양성 원칙</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">TOOL FRAGMENTATION</span>
+            </div>
+            <h3>HTML 슬라이드와 네이티브 PPTX의 혼선</h3>
+            <p>언제 HTML 덱을 쓰고 언제 네이티브 PPTX를 써야 하는지 기준이 없으면 작업마다 다시 고민하게 됩니다.</p>
+            <ul>
+              <li>목적에 맞지 않는 출력 포맷 선택</li><li>수정 요청(“여기 글자 크게”) 처리 지연</li><li>브랜드별 톤앤매너 문서 분리 필요</li>
+            </ul>
+            <p class="audience">해법: HTML(<code>HTML 슬라이드</code>)과 네이티브(<code>편집형 PPTX</code>) 역할 분리</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">슬라이드 엔진 도입에서<br>편집형 네이티브 PPTX 스킬로 정착.</h2>
+          </div>
+          <p class="section-desc">기반 엔진 위에 다크 네온 색상·폰트·레이아웃 다양성 규칙을 입혀 신규 제작과 기존 PPTX 부분 수정을 모두 자동화했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>강의안 · 발표 구조 분석</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">장별 맞춤 레이아웃 설계</span>
+            <span class="flow-arrow">→</span>
+            <span>네이티브 PPTX 객체 생성</span>
+            <span class="flow-arrow">→</span>
+            <span>파워포인트 즉시 편집 · 검수</span>
+          </div>
+          <span class="flow-caption">운영 중 · 편집형 PPTX 스킬 연동</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 기반</p>
+            <h3>26_slide-master 엔진·문서 정비</h3>
+            <p>네이티브 PPTX 생성 파이프라인과 아키텍처·템플릿·설치 문서를 로컬 작업 환경에 구축했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · 브랜드화</p>
+            <h3>다크+라임네온 규격 고정</h3>
+            <p>배경 <code>#0F0F0F</code>, 강조 <code>#CBF400</code>, 제목 Black Han Sans, 본문 Noto Sans KR 기준을 <code>편집형 PPTX</code> 스킬로 정립했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 다양성 원칙</p>
+            <h3>강제 메뉴 없는 내용 중심 레이아웃</h3>
+            <p>고정 틀에 내용을 억지로 맞추지 않고 비교·흐름·강조·지표 등 메시지에 따라 매 장 레이아웃을 새로 설계하도록 기준화했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 이원화</p>
+            <h3>HTML 덱 vs 네이티브 PPTX 역할 확정</h3>
+            <p>시각 효과 극대화는 HTML+스크린샷 변환, 공동 편집·제출용은 <code>slide-master</code> 네이티브 PPTX로 명확히 이원화했습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">PRESENTATION RULE · 포맷 선택 기준</span>
+          <h3>“톤앤매너(색·폰트)는 엄격하게 고정하고, 레이아웃은 내용에 맞춰 매번 다르게 설계합니다.”</h3>
+          <p>편집 가능성이 필요한 강의안·제안서·협업 발표자료는 <code>slide-master</code> 기반 네이티브 PPTX로 바로 뽑아, 발표 5분 전에도 파워포인트에서 안전하게 손볼 수 있게 했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">현장 발표와 협업 수정에 강한<br>네 가지 핵심 특징입니다.</h2>
+          </div>
+          <p class="section-desc">파워포인트 네이티브 객체로 생성되어 실무 호환성이 높습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">NATIVE OBJECTS</span>
+            </div>
+            <h3>텍스트·도형을 편집할 수 있는 PPTX</h3>
+            <p>이미지로 굽지 않고 파워포인트 기본 텍스트 박스·도형·표로 생성해 누구나 폰트 크기와 문구를 바로 수정할 수 있습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">BRAND LOCK</span>
+            </div>
+            <h3>다크 네온 톤앤매너 고정</h3>
+            <p>다크(<code>#0F0F0F</code>) 바탕, 라임네온(<code>#CBF400</code>) 강조, Black Han Sans·Noto Sans KR 폰트 체계를 일관 적용합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">ADAPTIVE LAYOUT</span>
+            </div>
+            <h3>내용 성격별 맞춤형 레이아웃 설계</h3>
+            <p>고정 템플릿 반복을 피하고 핵심 숫자·비교표·단계 흐름·인용 등 장별 의도에 맞는 구도를 조합합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">EDIT EXISTING</span>
+            </div>
+            <h3>기존 PPTX 부분 수정 지원</h3>
+            <p>새 덱 생성뿐 아니라 기존 PPTX 파일의 특정 슬라이드 글자 확대·배치 교정 같은 부분 수정 워크플로우도 지원합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">브랜드 일관성과 편집 자유도를<br>한 파이프라인에 담았습니다.</h2>
+          </div>
+          <p class="section-desc">네이티브 PPTX 제작 및 검수 워크플로우 3단계입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 브랜드 토큰 고정</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>편집형 PPTX</span><span style="color:#165424;font-weight:700;">NATIVE PPTX</span></div><div style="background:#0F0F0F;color:#fff;border-radius:8px;padding:12px;font-size:11px;"><span style="color:#CBF400;font-weight:800;">DARK NEON</span><br>배경 #0F0F0F · 포인트 #CBF400 · 편집 가능 객체</div>
+            </div>
+            <p class="mockup-caption">다크 네온 색상과 글꼴 규격을 편집 가능한 슬라이드 객체에 적용합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 내용별 다양성 레이아웃</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>LAYOUT DESIGN</span><span style="color:#7a1220;font-weight:700;">NO REPETITION</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 장 1: 핵심 선언 + 큰 지표<br>• 장 2: Before/After 2열 비교<br>• 장 3: 4단계 프로세스 다이어그램</div>
+            </div>
+            <p class="mockup-caption">내용에 맞는 구도를 장마다 새로 설계해 단조로움을 없앱니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 파워포인트 즉시 수정</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>EDITABLE OUTPUT</span><span style="color:#1d4e89;font-weight:700;">.pptx 원본</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">현장 대응</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>텍스트·표·도형 직접 클릭 편집</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>공동 강사·기관 담당자 전달 호환</span></div></div>
+            </div>
+            <p class="mockup-caption">이미지 슬라이드와 달리 전달받은 쪽에서도 즉시 수정할 수 있습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">코드 기반 PPTX 빌더와 스킬 지침을<br>결합한 발표자료 자동화 구조입니다.</h2>
+          </div>
+          <p class="section-desc">26_slide-master 엔진, Python PPTX 생성 스택, 스킬 규칙 문서로 운영합니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="slide-master 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUT</small>
+                <strong>강의안 · 원고 · 기존 PPTX</strong>
+                <span>구조·메시지·수정 지시 입력</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>PPTX ENGINE</small>
+                <strong>26_slide-master + 편집형 PPTX 스킬</strong>
+                <span>다크+라임네온 토큰 · 맞춤형 네이티브 객체 빌드</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>DELIVERABLE</small>
+                <strong>편집 가능 .pptx 파일</strong>
+                <span>파워포인트 즉시 수정 · 배포 가능</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>ENGINE</small>
+            <ul>
+              <li><code>26_slide-master</code> 파이프라인</li><li>Python 네이티브 PPTX 빌드</li><li>아키텍처·템플릿 가이드</li><li>Windows 로컬 실행 환경</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SKILL LAYER</small>
+            <ul>
+              <li><code>편집형 PPTX</code> 스킬</li><li>다크(#0F0F0F) + 라임(#CBF400)</li><li>Black Han Sans · Noto Sans KR</li><li>내용 기반 다양성 레이아웃</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>COMPLEMENT</small>
+            <ul>
+              <li>HTML 덱은 <code>HTML 슬라이드</code></li><li>스크린샷 변환은 <code>slide-to-pptx</code></li><li>편집 필요 시 <code>slide-master</code></li><li>목적별 명확한 도구 선택</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>OPERATIONS</small>
+            <ul>
+              <li>신규 강의안 네이티브 생성</li><li>기존 PPTX 부분 수정</li><li>공동 작업자 전달 호환</li><li>지속적 레이아웃 확장</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>DESIGN 01 · EDITABILITY</small>
+            <h4>이미지 PPT의 수정 불가 한계 해결</h4>
+            <p>스크린샷 기반 PPTX와 별개로 네이티브 객체 생성 라인을 구축해 현장 수정과 기관 제출 요구를 모두 충족했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>DESIGN 02 · VARIETY</small>
+            <h4>강제 템플릿 메뉴 제거로 단조로움 극복</h4>
+            <p>색과 폰트만 브랜드 규격으로 고정하고 레이아웃은 내용에 맞춰 매번 새로 조합하는 원칙을 스킬에 명시했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>OPS 03 · ROUTING</small>
+            <h4>HTML 덱과 PPTX 스킬 경계 명확화</h4>
+            <p>두 스킬의 트리거와 적용 조건을 분리해 사용자가 ‘편집 가능한 PPT’를 원할 때 즉시 네이티브 경로로 진입하게 했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 스킬 연계</span>
+            <h3>실사용 운영 중</h3>
+            <p>강의·발표용 편집 가능 PPTX 제작과 기존 덱 수정에 상시 활용하고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>브랜드 템플릿과 스킬 지침을 내부 작업 환경에서 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">로컬 제작 파이프라인</span>
+            <h3>AI 스킬 연동 상시 가동</h3>
+            <p>강의안·제안서 네이티브 PPTX 제작 요청 시 즉시 구동하는 운영 도구입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-pdf-extractor.html"><span aria-hidden="true">←</span> 이전: pdf_image_extractor</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-ai-detail-page.html">다음: AI 상세페이지 제작 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 07</span></p>
+      <p>slide-master 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

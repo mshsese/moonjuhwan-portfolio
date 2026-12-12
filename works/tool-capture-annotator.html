@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="capture-annotator 상세페이지. Python과 PyQt5로 제작해 화면 캡처 후 도형 주석과 말풍선 메모를 즉시 붙여 PNG·클립보드로 전달하는 로컬 데스크탑 도구입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>capture-annotator 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">capture-annotator</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 01 · DESKTOP CAPTURE TOOL</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · exe 설치본</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">capture-annotator</h1>
+        <p class="detail-subtitle">AI에게 화면 오류나 기획 수정 지점을 보여 줄 때, 단축키 한 번으로 영역 캡처·네모/펜 주석·말풍선 메모를 붙여 즉시 PNG 저장 및 클립보드 복사하는 Windows 데스크탑 도구입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“AI에게 말로 길게 설명하는 대신, 화면에 네모와 메모 한 줄을 바로 얹어 붙여넣기합니다.”</h3>
+          <p>Python + PyQt5로 구축하고 <strong>Win32 <code>GetAsyncKeyState</code> 전역 단축키 감지</strong>와 <strong>PyInstaller 단일 Windows x64 설치파일(38.6MB)</strong>까지 패키징해 별도 Python 설치 없이 사용할 수 있습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>데스크탑 캡처 · 주석 유틸리티</strong>
+            <span>LLM 첨부 · 교안 캡처 최적화</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>1인 기획 · PyQt5 개발 · 설치본 빌드</strong>
+            <span>트레이 상주 · 전역 단축키 · exe 패키징</span>
+          </div>
+          <div class="meta-cell">
+            <small>TECH CORE</small>
+            <strong>Python · PyQt5 · Win32 API</strong>
+            <span>PyInstaller 단일 설치파일 (38.6MB)</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>실사용 운영 중 (로컬 전용)</strong>
+            <span>GitHub 비공개 · Windows x64</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">AI와 협업하며 화면을 공유할 때마다<br>캡처와 편집을 오가는 마찰이 반복되었습니다.</h2>
+          </div>
+          <p class="section-desc">기본 캡처 도구의 3가지 불편함을 없애기 위해 직접 데스크탑 앱을 만들었습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">MULTI-STEP EDIT</span>
+            </div>
+            <h3>캡처 후 그림판을 다시 여는 번거로움</h3>
+            <p>영역을 캡처한 뒤 별도 편집기에서 도형을 그리고 메모를 적어 저장하는 과정이 하루에도 수십 번 반복되었습니다.</p>
+            <ul>
+              <li>캡처와 주석이 한 창에서 끝나지 않음</li><li>LLM 대화창에 바로 붙여넣을 클립보드 흐름 단절</li><li>고정 단축키 오작동 시 작업 흐름 끊김</li>
+            </ul>
+            <p class="audience">해법: <code>Ctrl+Alt+Q</code> 캡처 → 즉시 주석/메모 → <code>Ctrl+V</code> 복사</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">OVERLAY ARTIFACT</span>
+            </div>
+            <h3>화면 오버레이 잔상과 한글 깨짐</h3>
+            <p>PyQt5 캔버스에서 직전 창 잔상이 캡처에 함께 찍히거나 특정 OTF 한글 폰트가 깨지는 데스크탑 특유 문제가 발생했습니다.</p>
+            <ul>
+              <li>오버레이 종료 직후 캡처 시 잔상 혼입</li><li>PyQt5 환경의 Pretendard OTF 렌더링 깨짐</li><li>위젯 메서드명(<code>width</code>) 충돌 강제 종료</li>
+            </ul>
+            <p class="audience">해법: 300ms QTimer 딜레이 · NanumGothic 고정 · 속성명 분리</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">PORTABILITY</span>
+            </div>
+            <h3>다른 PC에서 쓰기 어려운 Python 환경</h3>
+            <p>소스 실행만 가능하면 새 PC나 강의용 노트북으로 옮길 때마다 가상환경과 패키지를 다시 깔아야 합니다.</p>
+            <ul>
+              <li><code>onefile</code> 실행 시 임시 폴더 설정 유실</li><li>외부 절대경로 아이콘 의존 시 빌드 깨짐</li><li>설치·제거·자동실행 수동 설정 부담</li>
+            </ul>
+            <p class="audience">해법: <code>%APPDATA%</code> 설정 분리 + Windows x64 단일 설치파일 빌드</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">로컬 스크립트에서<br>트레이 상주 단일 설치파일(.exe)까지.</h2>
+          </div>
+          <p class="section-desc">실사용 중 부딪힌 단축키 고착과 폰트·설치 문제를 하나씩 트러블슈팅하며 안정된 데스크탑 도구로 굳혔습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>전역 단축키 감지</span>
+            <span class="flow-arrow">→</span>
+            <span>300ms 클린 캡처</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">네모·펜·말풍선 주석</span>
+            <span class="flow-arrow">→</span>
+            <span>PNG 저장 · 클립보드 복사</span>
+          </div>
+          <span class="flow-caption">운영 중 · 단일 설치파일 재배포 완료</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 핵심</p>
+            <h3>PyQt5 오버레이 캔버스 구현</h3>
+            <p>트레이 상주, 영역 선택, 네모·펜 드로잉, 말풍선 메모, 클립보드 복사 기본 흐름을 완성했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 패키징</p>
+            <h3>Windows 단일 설치파일 구축</h3>
+            <p>아이콘 번들과 <code>%APPDATA%</code> 설정 분리를 적용해 Python 없이 설치되는 Windows x64 설치본을 빌드했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 단축키 교정</p>
+            <h3>Win32 GetAsyncKeyState 전환</h3>
+            <p>부팅 직후 저장 단축키가 캡처로 오인되던 <code>keyboard.is_pressed()</code> 고착 버그를 Win32 API로 교체했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 재배포</p>
+            <h3>최신 수정 반영 설치본 재빌드</h3>
+            <p>10월 최신 단축키 수정을 포함한 38.6MB 단일 설치파일 재빌드와 독립 실행 검증을 마쳤습니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">DESKTOP DEV LESSON · 실전 회고</span>
+          <h3>“데스크탑 유틸리티의 품질은 화려한 기능이 아니라 단축키가 정확히 반응하고 다른 PC에서도 쉽게 설치할 수 있어야 합니다.”</h3>
+          <p><code>keyboard</code> 라이브러리 상태 고착, PyQt5 메서드명 충돌, <code>.bat</code> CRLF 줄바꿈 함정까지 실제 장애를 문서화하고 재발 방지 코드로 고정했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">캡처에서 AI 첨부까지 이어지는<br>네 가지 핵심 기능입니다.</h2>
+          </div>
+          <p class="section-desc">불필요한 메뉴를 덜어내고 매일 쓰는 동작만 단축키에 매핑했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">GLOBAL HOTKEY</span>
+            </div>
+            <h3>Win32 기반 정확한 전역 단축키</h3>
+            <p><code>hotkeys.py</code>에서 <code>GetAsyncKeyState</code>로 수식키 정확 일치를 판별해 부팅 직후에도 캡처(<code>Ctrl+Alt+Q</code>)와 저장(<code>Ctrl+Alt+S</code>)을 구분합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">CANVAS ANNOTATION</span>
+            </div>
+            <h3>즉시 네모 · 펜 · 말풍선 메모</h3>
+            <p>캡처 직후 뜨는 캔버스에서 강조 영역을 표시하고 말풍선 메모를 달아 AI나 동료가 한눈에 의도를 파악하게 만듭니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">ZERO ARTIFACT</span>
+            </div>
+            <h3>잔상 없는 배경 캡처와 클립보드 복사</h3>
+            <p>캔버스 닫기 후 300ms <code>QTimer</code> 딜레이를 두어 잔상을 원천 제거하고, 완성 이미지를 PNG 저장 또는 즉시 클립보드로 복사합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">STANDALONE EXE</span>
+            </div>
+            <h3>Python 불필요 Windows x64 설치본</h3>
+            <p>PyInstaller + PowerShell 빌드 스크립트로 아이콘·설정을 포함한 단일 설치파일(38.6MB)을 생성해 다른 PC에도 즉시 배포합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">트레이에서 조용히 대기하다가<br>단축키 한 번에 주석 캔버스가 열립니다.</h2>
+          </div>
+          <p class="section-desc">실제 데스크탑 워크플로우 3단계를 비식별 예시로 재구성했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 전역 단축키 캡처</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>TRAY ACTIVE</span><span style="color:#165424;font-weight:700;">Ctrl+Alt+Q</span></div><div style="background:#fff;border:1.5px dashed #7a1220;border-radius:8px;padding:18px;text-align:center;font-size:11.5px;">영역 드래그 선택<br><span style="color:#666;font-size:10px;">close() + 300ms 딜레이 클린 캡처</span></div>
+            </div>
+            <p class="mockup-caption">시스템 트레이 상주 상태에서 어느 화면에서든 즉시 영역을 지정합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 캔버스 주석 &amp; 말풍선</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>canvas.py</span><span style="color:#7a1220;font-weight:700;">NanumGothic</span></div><div style="border:2px solid #f35b22;border-radius:6px;padding:10px;background:#fff;font-size:11px;">[강조 박스] 버튼 간격 8px 확장 필요</div><div class="ui-ai-box" style="margin-top:8px;"><strong>말풍선 메모</strong>모바일 390px에서 줄바꿈 확인 요청</div>
+            </div>
+            <p class="mockup-caption">도형 주석과 한글 말풍선 메모를 한 창에서 얹습니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · PNG 저장 · 설치본</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>OUTPUT</span><span style="color:#1d4e89;font-weight:700;">38.6 MB .exe</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">출력 경로</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>클립보드 복사 → AI 창 Ctrl+V</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span><code>%APPDATA%\CaptureAnnotator\config.json</code></span></div></div>
+            </div>
+            <p class="mockup-caption">설치본 실행 시에도 설정 파일이 영구 보존되도록 경로를 분리했습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">가벼운 Python + PyQt5 코어와<br>독립 설치 패키징 파이프라인입니다.</h2>
+          </div>
+          <p class="section-desc">소스 실행과 단일 exe 설치본을 모두 지원하는 이중 실행 구조를 갖췄습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="capture-annotator 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUT</small>
+                <strong>Win32 전역 단축키 (hotkeys.py)</strong>
+                <span>GetAsyncKeyState 수식키 정확일치</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>GUI CORE</small>
+                <strong>PyQt5 트레이 &amp; 주석 캔버스 (main.py · canvas.py)</strong>
+                <span>300ms 클린 캡처 · 네모/펜/말풍선 · 클립보드</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>DISTRIBUTION</small>
+                <strong>PyInstaller Windows x64 설치본</strong>
+                <span>38.6MB 단일 exe · 자동실행·바로가기</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>CORE APP</small>
+            <ul>
+              <li>Python 3 · PyQt5</li><li><code>main.py</code> · <code>canvas.py</code></li><li><code>hotkeys.py</code> (Win32 API)</li><li>NanumGothic 한글 폰트</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>PACKAGING</small>
+            <ul>
+              <li>PyInstaller exe 번들</li><li><code>build_installer.ps1</code></li><li><code>%APPDATA%</code> 설정 분리</li><li>내장 아이콘 번들</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>UX FEATURES</small>
+            <ul>
+              <li>시스템 트레이 상주</li><li>네모 · 펜 · 말풍선 메모</li><li>PNG 파일 저장</li><li>원클릭 클립보드 복사</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT CHECKS</small>
+            <ul>
+              <li>부팅 직후 단축키 재현 최종 확인</li><li>멀티모니터·고DPI 좌표 점검</li><li>화살표·형광펜 도구 추가 검토</li><li>메모 줄바꿈 실사용 점검</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · HOTKEYS</small>
+            <h4>단축키 상태 고착 → Win32 API 교체</h4>
+            <p><code>keyboard.is_pressed()</code>의 수식키 상태 고착을 Win32 <code>GetAsyncKeyState</code>로 교체해 저장·캡처 오인을 바로잡았습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · PYQT5</small>
+            <h4><code>width/height</code> 메서드명 충돌 해결</h4>
+            <p>QWidget 내장 메서드와 이름이 겹쳐 <code>paintEvent</code>에서 종료되던 문제를 <code>pen_width</code> 등 명시적 속성명으로 개명해 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · PACKAGING</small>
+            <h4><code>onefile</code> 설정 유실 및 CRLF 교정</h4>
+            <p>설정 저장 위치를 <code>%APPDATA%</code>로 옮기고 Windows 배치 스크립트를 CRLF로 고정해 다른 PC에서도 안정 설치되게 했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · exe 설치본</span>
+            <h3>실사용 운영 중 (설치본 재빌드 완료)</h3>
+            <p>단축키 수정이 반영된 38.6MB 단일 설치본까지 빌드를 마쳤으며, 멀티모니터·고DPI 좌표 점검을 후속 과제로 두고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 실무 생산성 도구로 GitHub 비공개 관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">Windows x64 로컬 앱</span>
+            <h3>단일 설치파일 배포 가능 구조</h3>
+            <p>웹 서비스가 아닌 로컬 설치형 유틸리티로, 강의 실습 환경 소개 시 시연이 가능합니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="construction-erp.html"><span aria-hidden="true">←</span> 이전: 중견 건설사 ERP (익명)</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-automation-suite.html">다음: 자동화프로그램 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 01</span></p>
+      <p>capture-annotator 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,487 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="AI 에이전트 협업 시스템 상세페이지. 총괄·PM·비서 분업, 3관문(G1/G2/G3), 뽀순ERP·업무일지·Graphify 관계 지도·두 PC Git 동기화를 통합한 1인 AI 조직 운영 체계입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>AI 에이전트 협업 시스템 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>조직 · 시스템</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">AI 에이전트 협업 시스템</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · SYS 01 · AI AGENT ORGANIZATION</span>
+          <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 두 PC 동기화</span>
+          <span class="pill pill--private">허브 저장소 · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">AI 에이전트 협업 시스템</h1>
+        <p class="detail-subtitle">운영자가 방향을 결정하고, 총괄·PM·비서 역할을 맡은 AI 세션들이 프로젝트별 ctx·업무일지·관계 지도·두 PC Git 동기화 규격 위에서 협업하는 1인 AI 조직 운영 체계입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“AI를 일회성 채팅 상대로 쓰지 않고, 정본 문서·중간 관문·두 PC 동기화를 갖춘 팀으로 조직화했습니다.”</h3>
+          <p><strong>총괄·PM·비서 3역할 분업</strong>, <strong>G1(방향)·G2(첫 조각)·G3(통합) 중간 관문</strong>, <strong>Graphify 자동 관계 지도</strong>, 그리고 <strong>세션 시작·마감 두 PC 동기화</strong>까지 실제로 매일 가동하는 운영 아키텍처입니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>멀티 에이전트 조직 · 지식 운영 체계</strong>
+            <span>역할 분업 · 관문 검수 · 두 PC 동기화</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>조직 설계 · 운영규정 · 스킬·허브 구축</strong>
+            <span>3계층 Chief · <code>03-1.spec</code> · <code>04.spec</code></span>
+          </div>
+          <div class="meta-cell">
+            <small>CORE ASSETS</small>
+            <strong>업무지도 · 월별 일지 · Graphify · 98_wiki</strong>
+            <span>뽀순ERP 연동 · 파일 번호 슬롯 규칙</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>실전 운영 중 (Claude · Codex · Gemini)</strong>
+            <span>내부 허브 저장소 · 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">혼자서 AI와 수십 개 프로젝트를 동시에 돌리면<br>맥락 유실과 ‘깜깜이 과제작’이 가장 큰 적입니다.</h2>
+          </div>
+          <p class="section-desc">단발 프롬프트의 한계를 넘기 위해 실제 조직의 위임·관문·인수인계 문법을 AI 작업환경에 옮겼습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">CONTEXT AMNESIA</span>
+            </div>
+            <h3>세션이 바뀔 때마다 처음부터 설명하는 낭비</h3>
+            <p>어제 끝낸 결정과 실패 기록이 채팅창 속에 사라지면, 다음 날 새 세션이나 다른 PC에서 같은 실수를 반복합니다.</p>
+            <ul>
+              <li>두 대의 PC(사무실·노트북) 간 작업 이력 단절</li><li>구버전 초안과 현재 정본 파일의 혼선</li><li>프로젝트 간 연결 관계 파악에 매번 전체 탐색</li>
+            </ul>
+            <p class="audience">해법: 프로젝트 <code>00.ctx</code> 정본 표 + 두 PC Git 자동 동기화 + Graphify 지도</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">BLIND EXECUTION</span>
+            </div>
+            <h3>끝까지 다 만든 뒤에야 방향이 어긋나는 깜깜이</h3>
+            <p>큰 과제를 통째로 맡기면 AI가 엉뚱한 톤이나 잘못된 범위로 끝까지 만들어 버려 수정 비용이 커집니다.</p>
+            <ul>
+              <li>중간 확인 없이 대량 산출물 생성</li><li>발송·삭제·외부 공개 같은 비가역 작업 위험</li><li>잘못된 지침이 매번 구두로만 교정됨</li>
+            </ul>
+            <p class="audience">해법: G1(방향)·G2(첫 조각)·G3(통합) 관문 + 비가역 승인 경계 + 피드백 스킬 누적</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">NUMBERING &amp; DRIFT</span>
+            </div>
+            <h3>문서 폭증과 에이전트 지침 불일치</h3>
+            <p>프로젝트가 커지면 문서 번호가 중복되고, 새로 합의한 규칙이 일부 에이전트 파일에 누락되는 드리프트가 생깁니다.</p>
+            <ul>
+              <li>구현계획 누적 시 폴더 번호 충돌</li><li>역할 간 수정 권한 경계 모호</li><li>실패를 0건으로 착각하는 조회 오류</li>
+            </ul>
+            <p class="audience">해법: 역할 고정 슬롯(06~11) 번호 개정 + 총괄/PM 수정 권한 분리</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">Chief 운영규정과 lb 스킬 8종에서<br>두 PC 동기화·Graphify·3대 AI 팀 가동까지.</h2>
+          </div>
+          <p class="section-desc">6월 골격 설계부터 11월 한글 호출·3대 AI 병렬 가동까지 실전 시행착오를 그대로 규칙에 반영하며 진화시켰습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>세션 시작과 자동 동기화</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">총괄 지시 · PM 전담 실행</span>
+            <span class="flow-arrow">→</span>
+            <span>G1·G2·G3 관문 검수</span>
+            <span class="flow-arrow">→</span>
+            <span>세션 마감과 일지·지도·Git 정리</span>
+          </div>
+          <span class="flow-caption">매일 실전 운영 중 · 2개 PC 동기화 체계</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 3계층 Chief</p>
+            <h3>운영규정 + 중간 관문(G1/G2/G3)</h3>
+            <p>공통 운영원칙과 도메인 Chief(강의·개발), 교육·제작 전문 스킬 8종, 첫 조각 먼저 보여 주는 G2 관문 체계를 세웠습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 규격 개정</p>
+            <h3>파일 번호 고정 슬롯 체계 개정</h3>
+            <p>폴더 번호 중복 사고를 계기로 역할 고정 슬롯(06 개요~11 작업목록, <code>11-NN</code> 구현계획)과 <code>ctx-update</code> 구조 감사를 도입했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 경험 연결</p>
+            <h3>뽀순ERP · OKF · Graphify 통합</h3>
+            <p>일정 정본(뽀순ERP), 사실 기록(월별 일지), 46개 원문 규칙 추출 관계 지도(Graphify)와 두 PC 자동 동기화를 완성했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 3대 AI 팀</p>
+            <h3>Claude·Codex·Gemini 병렬 실전 가동</h3>
+            <p>Herdr 분할 워크스페이스와 한글 호출(<code>클총괄·코총괄·안총괄 / 안피엠</code> 등)로 서로 다른 AI 모델을 한 팀으로 통합 운영 중입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">ORG DESIGN PRINCIPLE · 운영 철학</span>
+          <h3>“만드는 것은 자율, 방향·대외·비용·최종은 승인. 그리고 헤맨 경험은 매번 규칙과 스킬에 누적합니다.”</h3>
+          <p>실제로 지금 보시는 포트폴리오 사이트 역시 <strong>문총괄의 지시 → 안PM-1의 G2 첫 조각(뽀순ERP) 검수 → 코치 승인 후 전수 확장</strong>이라는 이 조직 체계의 실전 산출물입니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">1인 AI 조직이 흔들리지 않고 돌아가는<br>여섯 가지 핵심 운영 장치입니다.</h2>
+          </div>
+          <p class="section-desc">도구가 바뀌어도 기록과 품질 기준이 유지되도록 문서 중심으로 설계했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">ROLE BOUNDARY</span>
+            </div>
+            <h3>총괄 · PM · 비서 역할과 수정 권한 분리</h3>
+            <p>PM은 배정된 프로젝트 폴더만 수정하고 3항목 보고(한 일·안 한 일·근거)를 올리며, 공통 업무일지·업무지도·허브 마감은 문총괄이 전담합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">3-GATE REVIEW</span>
+            </div>
+            <h3>G1(방향) · G2(첫 조각) · G3(통합) 관문</h3>
+            <p>큰 작업을 한 번에 밀어붙이지 않고 첫 조각 시안을 먼저 확인받아 방향 오차를 초기에 차단합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">SINGLE SOURCE</span>
+            </div>
+            <h3>정보별 정본 표(OKF)와 고정 슬롯 규칙</h3>
+            <p>일정은 뽀순ERP, 수행 사실은 월별 일지, 현재 상태는 프로젝트 <code>00.ctx</code>로 정본을 못 박고 구버전 초안과 명확히 구분합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">GRAPHIFY MAP</span>
+            </div>
+            <h3>원문 기반 자동 관계 지도 (Graphify)</h3>
+            <p>46개 핵심 문서에서 프로젝트 간 연결을 추출해 <code>EXTRACTED / INFERRED / AMBIGUOUS</code> 확실성 등급으로 탐색합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">05</span>
+              <span class="feature-tag">TWO-PC SYNC</span>
+            </div>
+            <h3>세션 시작·마감 두 PC 동기화</h3>
+            <p>세션 시작 시 공통 자산과 허브 저장소를 자동 pull·병합하고, 마감 시 미전송 커밋 0건 확인까지 일괄 처리합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">06</span>
+              <span class="feature-tag">MULTI-MODEL</span>
+            </div>
+            <h3>Claude · Codex · Gemini 동일 규격 협업</h3>
+            <p>모델이 달라도 같은 스킬 폴더, 같은 보고 양식, 같은 정본 문서를 공유해 작업 연속성을 유지합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">총괄의 지시에서 두 PC 동기화 확인까지<br>표준 흐름으로 돌아갑니다.</h2>
+          </div>
+          <p class="section-desc">AI 협업 체계의 핵심 구성 3가지를 요약했습니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · 역할 분업 &amp; inbox 보고함</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>SESSION TEAM</span><span style="color:#7a1220;font-weight:700;">3항목 보고</span></div><div class="ui-group ui-group--education"><p class="ui-group-label">권한 경계</p><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>문총괄: 지시 · 일지 · 업무지도 · 마감</span></div><div class="ui-task"><span class="ui-chk ui-chk--done"></span><span>PM: 단일 프로젝트 전담 · inbox 보고</span></div></div>
+            </div>
+            <p class="mockup-caption">동시 수정 충돌을 막기 위해 공통 문서와 프로젝트 문서의 쓰기 권한을 분리합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · 정보 정본 &amp; Graphify 탐색</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>OKF + GRAPHIFY</span><span style="color:#165424;font-weight:700;">46개 원문 색인</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 일정: 뽀순ERP (read_erp_lb.mjs)<br>• 사실: 월별 업무일지<br>• 관계: Graphify (확실성 3등급 구분)</div>
+            </div>
+            <p class="mockup-caption">추정 관계를 확정처럼 안내하지 않고 원문 파일과 줄 번호로 검증합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 두 PC 시작/마감 동기화</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>TWO-PC GIT SYNC</span><span style="color:#1d4e89;font-weight:700;">NO FORCE-PUSH</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>시작 → 작업 → 마감</strong>commit · fetch · merge(--no-edit) · push · 미전송 0 확인</div>
+            </div>
+            <p class="mockup-caption">양쪽 PC 변경을 rebase·reset 없이 보존 병합해 기록 유실을 막습니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">문서 규격, 관계 색인, Git 동기화가<br>모델 독립적 운영 뼈대를 이룹니다.</h2>
+          </div>
+          <p class="section-desc">특정 AI 모델에 종속되지 않도록 마크다운 정본과 CLI 스크립트 중심으로 구축했습니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="AI 에이전트 협업 시스템 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>INPUTS</small>
+                <strong>뽀순ERP · 98_wiki · 99_IP</strong>
+                <span>일정 · 지식 창고 · 본인 IP 정본</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>AGENT HUB</small>
+                <strong>업무 허브와 공용 스킬</strong>
+                <span>총괄·PM·비서 지침 · 업무일지 · 업무지도 · Graphify</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>SYNC &amp; OPS</small>
+                <strong>두 PC Git 동기화 + Herdr</strong>
+                <span>Claude · Codex · Gemini 동일 규격 실행</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>GOVERNANCE</small>
+            <ul>
+              <li><code>03.spec</code> · <code>03-1.spec</code> · <code>04.spec</code></li><li>3계층 Chief 운영원칙</li><li>G1/G2/G3 중간 관문</li><li>비가역 작업 코치 승인 경계</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>KNOWLEDGE</small>
+            <ul>
+              <li>프로젝트별 <code>00.ctx</code> 정본 표</li><li><code>98_wiki</code> + 옵시디언 CLI</li><li>Graphify 0.9.100 관계 지도</li><li>파일 번호 고정 슬롯(06~11)</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>AUTOMATION</small>
+            <ul>
+              <li><code>lb.ps1</code> · <code>LbCall</code> 실행기</li><li><code>read_erp_lb.mjs</code> ERP 조회</li><li><code>context_sync.py</code> 공통 자산</li><li>Herdr 3대 AI 분할 실행</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>QUALITY</small>
+            <ul>
+              <li>조회 실패(코드 2) vs 0건 구분</li><li>근거 없는 내용 ‘추정’ 표기</li><li>피드백 → 스킬·규칙 즉시 누적</li><li>실전 프로젝트 지속 검증</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · DRIFT</small>
+            <h4>에이전트 파일 드리프트 전수 감사 및 교정</h4>
+            <p>역할명 오해와 규칙 누락 3건을 실제 파일 대조로 발견해 수정하고, 정기 ctx 갱신은 스킬 전담으로 역할을 명확히 나눴습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · NUMBERING</small>
+            <h4>번호 중복 폭주 → 역할 고정 슬롯으로 해결</h4>
+            <p>단일 프로젝트 폴더 번호가 56번까지 폭증·중복된 경험을 교훈 삼아 06~11 고정 슬롯과 <code>ctx-update</code> 구조 감사를 전 스킬에 반영했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · TWO-PC</small>
+            <h4>Commit만 하고 끝난 동기화 분기 해소</h4>
+            <p>두 PC 기록이 갈라진 사례 이후 마감 8단계에 <code>push</code>와 미전송 0건 확인, 종료 직후 자동 마감 점검을 추가했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--live"><i class="pill-dot" aria-hidden="true"></i>운영 중 · 두 PC 동기화</span>
+            <h3>매일 실전 운영 중</h3>
+            <p>두 PC 동기화, Herdr 3대 AI 협업, 뽀순ERP·Graphify 연동이 실제 프로젝트 전반에서 가동 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">허브 저장소 · 비공개(Private)</span>
+            <h3>허브 저장소 비공개</h3>
+            <p>내부 업무일지와 프로젝트 지도를 포함하므로 비공개 저장소로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--live">내부 운영 아키텍처</span>
+            <h3>AI 조직 운영 사례</h3>
+            <p>1인·소규모 팀이 AI를 조직처럼 운영하는 실제 아키텍처 사례로 강의 및 컨설팅에서 소개할 수 있습니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-hermes-herdr.html"><span aria-hidden="true">←</span> 이전: 헤르메스 · Herdr</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="sys-slide-design.html">다음: 슬라이드 디자인 시스템 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Sys 01</span></p>
+      <p>AI 에이전트 협업 시스템 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

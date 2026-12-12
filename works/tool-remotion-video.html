@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Remotion 영상 엔진 상세페이지. React 코드 기반으로 기업 AX 강의 인트로 MP4와 ProRes 4444 투명 배경 오버레이(QuoteOverlay)를 렌더링 검증한 모션그래픽 프로젝트입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>Remotion 영상 엔진 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">Remotion 영상 엔진</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 11 · CODE-BASED MOTION GRAPHICS</span>
+          <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>활용 · 투명 오버레이 검증</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">Remotion 영상 엔진</h1>
+        <p class="detail-subtitle">React 컴포넌트 코드로 강의 인트로 영상과 편집 프로그램(CapCut) 위에 바로 얹는 투명 배경(ProRes 4444 알파 채널) 모션 오버레이를 렌더링하는 코드 기반 영상 엔진입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“키프레임을 마우스로 찍는 대신 React 코드로 모션을 정의해, 같은 소스로 투명 오버레이를 다시 렌더링합니다.”</h3>
+          <p>기업 AX 교육 인트로 MP4 렌더링에 이어, 색상·폰트·이징을 <code>src/theme.ts</code>로 분리하고 <strong>ProRes 4444 알파 채널 투명 오버레이(<code>QuoteOverlay</code>)</strong>의 실제 합성 동작까지 검증했습니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>React 코드 기반 모션그래픽</strong>
+            <span>강의 인트로 · 투명 오버레이(.mov)</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>Remotion 템플릿 설계 · 알파 렌더 검증</strong>
+            <span><code>theme.ts</code> 모듈화 · 렌더링 규칙화</span>
+          </div>
+          <div class="meta-cell">
+            <small>KEY TECH</small>
+            <strong>Remotion · React · TypeScript</strong>
+            <span>ProRes 4444 (<code>--prores-profile=4444</code>)</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>인트로·오버레이 검증 / 실촬영 합성 대기</strong>
+            <span>로컬 렌더 프로젝트 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">실제 촬영 영상 위에 깔끔한 인용구와 인트로를 얹으려 해도<br>편집 툴마다 다시 만드는 작업이 반복되었습니다.</h2>
+          </div>
+          <p class="section-desc">코드로 재사용 가능한 모션 템플릿과 투명 오버레이 파이프라인의 가능성을 검증했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">MANUAL MOTION</span>
+            </div>
+            <h3>영상마다 새로 맞추는 모션 타이밍</h3>
+            <p>강의 인트로나 핵심 인용 자막을 편집 툴에서 매번 수동 애니메이션으로 잡으면 브랜드 이징과 여백이 조금씩 어긋납니다.</p>
+            <ul>
+              <li>색상·폰트·이징 일관성 유지 어려움</li><li>문구만 바꿔도 타임라인 재조정 필요</li><li>템플릿 재사용과 버전 관리 한계</li>
+            </ul>
+            <p class="audience">해법: React 컴포넌트 + 공용 <code>src/theme.ts</code> 코드 템플릿</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">SILENT ALPHA DROP</span>
+            </div>
+            <h3>에러 없이 투명 배경이 사라지는 ProRes 함정</h3>
+            <p>영상 편집 툴 위에 얹으려면 투명 배경(알파 채널)이 필수인데, 옵션을 하나 빼먹으면 오류 메시지 없이 불투명 422로 렌더링됩니다.</p>
+            <ul>
+              <li>기본 ProRes 프로파일(422)은 알파 채널 미지원</li><li>렌더링은 성공해 보여 합성 단계에서야 발견</li><li>명령어 규격을 표준화하지 않으면 재발</li>
+            </ul>
+            <p class="audience">해법: <code>--prores-profile=4444</code> 필수 규격화 + 배경 교체 실증</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">WORKFLOW BRIDGE</span>
+            </div>
+            <h3>코드 렌더와 실촬영 편집의 단절</h3>
+            <p>전체 화면 코드 영상만으로는 실제 강연 촬영본과 자연스럽게 섞기 어렵습니다.</p>
+            <ul>
+              <li>촬영본 위에 얹을 경량 투명 오버레이 필요</li><li>Vrew·SRT 자막 교정 흐름과의 연결 필요</li><li>재현 가능한 로컬 프로젝트 보관 필요</li>
+            </ul>
+            <p class="audience">해법: 전체화면 인트로 + 투명 <code>QuoteOverlay.mov</code> 이원화 설계</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">전체 화면 강의 인트로 실험에서<br>실전 대본 투명 오버레이(ProRes 4444) 검증까지.</h2>
+          </div>
+          <p class="section-desc">기존 인트로 소스를 보존하면서 공용 테마를 분리하고, 실제 기업 AX 교육 대본 문구로 투명 알파 채널 합성을 실증했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>src/theme.ts 토큰 정의</span>
+            <span class="flow-arrow">→</span>
+            <span>React 모션 컴포넌트 작성</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">ProRes 4444 알파 렌더</span>
+            <span class="flow-arrow">→</span>
+            <span>CapCut 실촬영본 합성 (예정)</span>
+          </div>
+          <span class="flow-caption">인트로·투명 오버레이 실증 완료 · 실촬영 합성 대기</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 인트로</p>
+            <h3>기업 AX 교육 전체 화면 인트로 제작</h3>
+            <p>Remotion으로 중견 기업 대상 AX 교육 강의 인트로 MP4(<code>LectureIntro.tsx</code>)를 첫 실험 렌더링했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 02 · 모듈화</p>
+            <h3>색상·폰트·이징 <code>src/theme.ts</code> 분리</h3>
+            <p>기존 인트로를 손대지 않고 보존한 채 재사용 가능한 스타일·이징 헬퍼를 <code>src/theme.ts</code>로 분리했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 03 · 알파 실증</p>
+            <h3>실전 대본 <code>QuoteOverlay</code> 투명 렌더</h3>
+            <p>“사람은 사람을 가르칠 수 없습니다.” 실전 AX 대본으로 <code>ProRes 4444</code> 투명 배경을 렌더링하고 배경색 교체 합성으로 알파 동작을 검증했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 다음 단계</p>
+            <h3>실촬영 CapCut 합성 및 자막 교정 확장</h3>
+            <p>실제 강의 촬영분이 확보되면 <code>QuoteOverlay.mov</code> 합성 검증과 Vrew→SRT→AI 교정 파트로 확장할 예정입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">RENDERING GOTCHA · 알파 채널 교훈</span>
+          <h3>“ProRes 투명 렌더는 --prores-profile=4444를 빼면 에러 없이 불투명 422로 떨어집니다.”</h3>
+          <p>조용히 실패하는 코덱 옵션을 직접 잡아내어 프로젝트 전용 <code>CLAUDE.md</code> 렌더링 규칙 정본에 기록하고, 배경 교체 테스트로 투명도를 확실히 검증했습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">코드로 제어하는 모션그래픽의<br>네 가지 핵심 구현 내용입니다.</h2>
+          </div>
+          <p class="section-desc">재현성과 편집 툴 연동성을 중심으로 검증했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">FULLSCREEN INTRO</span>
+            </div>
+            <h3>기업 AX 강의 인트로 MP4 템플릿</h3>
+            <p><code>LectureIntro.tsx</code>로 브랜드 타이포와 모션이 담긴 전체 화면 강의 인트로를 <code>npm run render</code> 한 줄로 재렌더링합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">ALPHA OVERLAY</span>
+            </div>
+            <h3>ProRes 4444 투명 배경 <code>QuoteOverlay</code></h3>
+            <p>실제 강연 대본 인용구를 투명 배경 <code>.mov</code>로 뽑아 CapCut 등 편집 툴의 촬영본 위에 바로 얹을 수 있게 검증했습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">THEME MODULE</span>
+            </div>
+            <h3>공용 디자인·이징 헬퍼 (<code>src/theme.ts</code>)</h3>
+            <p>색상, 폰트, 애니메이션 이징 값을 중앙 모듈로 분리해 새 장면을 만들 때마다 동일한 모션 결을 유지합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">REPRODUCIBLE</span>
+            </div>
+            <h3>규칙 정본 기반 재현 가능 소스 보관</h3>
+            <p>색상·폰트·오버레이 명령 규칙을 프로젝트 내 정본 문서로 묶어 언제든 같은 품질의 영상을 다시 출력합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">React 컴포넌트가 투명 오버레이와<br>강의 인트로로 바로 렌더링됩니다.</h2>
+          </div>
+          <p class="section-desc">검증된 Remotion 컴포넌트와 렌더링 출력 흐름입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · src/theme.ts + LectureIntro.tsx</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>REMOTION · MP4</span><span style="color:#165424;font-weight:700;">재렌더 확인</span></div><div style="background:#0F0F0F;color:#fff;border-radius:8px;padding:12px;font-size:11px;">기업 AX 교육 인트로 템플릿<br><span style="color:#CBF400;font-size:10px;">npm run render → 재현 가능 MP4</span></div>
+            </div>
+            <p class="mockup-caption">기존 인트로 컴포넌트를 보존하면서 공용 테마 모듈을 분리했습니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · QuoteOverlay (ProRes 4444)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>ALPHA CHANNEL</span><span style="color:#7a1220;font-weight:700;">--prores-profile=4444</span></div><div style="background:repeating-conic-gradient(#e5e5e5 0% 25%, #fff 0% 50%) 50% / 14px 14px;border:1px solid #d4d4d4;border-radius:8px;padding:14px;text-align:center;font-family:var(--serif);font-size:12px;font-weight:700;">“사람은 사람을 가르칠 수 없습니다.”</div>
+            </div>
+            <p class="mockup-caption">투명 배경 알파 채널이 정상 작동함을 배경색 교체 합성으로 실증했습니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · 편집 워크플로우 확장 (예정)</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>NEXT · CAPCUT</span><span style="color:#5B5046;font-weight:700;">실촬영 대기</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 실촬영본 + QuoteOverlay.mov 합성<br>• Vrew → SRT → AI 자막 교정 연계</div>
+            </div>
+            <p class="mockup-caption">실제 강의 촬영본 확보 후 최종 합성 단계를 검증할 예정입니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">React + TypeScript + Remotion CLI로<br>영상 제작을 소프트웨어처럼 버전 관리합니다.</h2>
+          </div>
+          <p class="section-desc">로컬 Node.js 프로젝트에서 MP4와 ProRes 4444 MOV를 모두 출력합니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="Remotion 영상 엔진 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>TOKENS</small>
+                <strong>src/theme.ts</strong>
+                <span>색상 · 폰트 · 이징 공용 헬퍼</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>REACT VIDEO ENGINE</small>
+                <strong>Remotion (LectureIntro · QuoteOverlay)</strong>
+                <span>프레임 단위 결정적 렌더링 · ProRes 4444</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>DELIVERABLES</small>
+                <strong>인트로 MP4 · 투명 .mov</strong>
+                <span>CapCut 실촬영본 합성용 에셋</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>ENGINE</small>
+            <ul>
+              <li>Remotion · React · TypeScript</li><li><code>npm run render</code> 자동 출력</li><li><code>LectureIntro.tsx</code> 보존</li><li><code>QuoteOverlay.tsx</code> 실증</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>CODEC &amp; ALPHA</small>
+            <ul>
+              <li>H.264 MP4 전체 화면 렌더</li><li><code>--prores-profile=4444</code></li><li>알파 채널 배경 교체 검증</li><li>오버레이 전용 렌더링 규칙</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>DESIGN SYSTEM</small>
+            <ul>
+              <li><code>src/theme.ts</code> 토큰 분리</li><li>색상 · 폰트 · 이징 표준화</li><li>프로젝트 전용 규칙 정본</li><li>고객사 실명 비식별 처리</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT</small>
+            <ul>
+              <li>실강의 촬영본 CapCut 합성</li><li><code>LectureIntro</code> 테마 통합</li><li>Vrew → SRT 자막 교정 연계</li><li>3D 쇼츠 등 확장 검토</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · CODEC</small>
+            <h4>ProRes 422 조용한 폴백 차단</h4>
+            <p><code>--prores-profile=4444</code> 옵션을 빠뜨리면 에러 없이 알파 채널이 날아가는 문제를 찾아내어 필수 명령으로 문서화했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · REFACTOR</small>
+            <h4>기존 인트로 무변경 보존 + 테마 분리</h4>
+            <p>이미 동작하는 인트로를 깨뜨리지 않으면서 새 오버레이 컴포넌트부터 <code>theme.ts</code>를 쓰도록 안전하게 점진 분리했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>ETHICS 03 · ANONYMITY</small>
+            <h4>고객사명 비식별 처리</h4>
+            <p>포트폴리오 공개 시 실제 교육 고객사 상호를 제외하고 ‘기업 AX 교육 인트로’로 일반화했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>활용 · 투명 오버레이 검증</span>
+            <h3>인트로·투명 오버레이 검증 완료</h3>
+            <p>전체 화면 인트로와 ProRes 4444 투명 오버레이 실증을 마쳤으며, 실제 촬영본 확보 시 CapCut 최종 합성을 진행합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>로컬 <code>remotion-lecture-intro</code> 소스로 보관·관리 중입니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--dev">로컬 렌더 프로젝트</span>
+            <h3>로컬 CLI 렌더링 전용</h3>
+            <p>강의·영상 제작 시 로컬에서 실행해 MP4·MOV 에셋을 뽑는 도구입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-api-nexus.html"><span aria-hidden="true">←</span> 이전: API Nexus (API 탐험대)</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-hermes-herdr.html">다음: 헤르메스 · Herdr <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 11</span></p>
+      <p>Remotion 영상 엔진 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>

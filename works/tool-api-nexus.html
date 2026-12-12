@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="API Nexus(API 탐험대) 상세페이지. 한국 특화 공개 API 50선 카탈로그를 정리하고, 카카오톡 나에게 보내기 OAuth·토큰 자동 갱신 스킬(/send-kakao)을 실전 연동한 프로젝트입니다.">
+  <meta name="theme-color" content="#F7F1E8">
+  <title>API Nexus (API 탐험대) 상세 | 문주환 코치 포트폴리오</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Noto+Serif+KR:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.css">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+  <a class="skip" href="#detail-main">본문으로 이동</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../index.html#home" aria-label="문주환 코치 포트폴리오 처음으로">문주환 코치<small>PORTFOLIO</small></a>
+      <button class="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false">메뉴 ☰</button>
+      <nav class="nav" id="site-nav" aria-label="포트폴리오 메뉴">
+        <a href="../index.html#home">홈</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#works" class="active">Works</a>
+        <a href="../index.html#skills">AI Skills</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="detail-main">
+    <section class="detail-hero" aria-labelledby="project-title">
+      <div class="wrap">
+        <nav class="breadcrumb" aria-label="현재 위치">
+          <a href="../index.html#home">홈</a>
+          <span aria-hidden="true">/</span>
+          <a href="../index.html#works">Works</a>
+          <span aria-hidden="true">/</span>
+          <span>운영 도구</span>
+          <span aria-hidden="true">/</span>
+          <strong style="color:var(--wine);">API Nexus (API 탐험대)</strong>
+        </nav>
+
+        <div class="detail-hero-head">
+          <span class="eyebrow">WORKS · TOOL 10 · PUBLIC API LAB &amp; SKILL</span>
+          <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>운영 · 확장 진행 중</span>
+          <span class="pill pill--private">GitHub · 비공개(Private)</span>
+        </div>
+
+        <h1 id="project-title">API Nexus (API 탐험대)</h1>
+        <p class="detail-subtitle">한국 특화 공개 API를 AI 코딩 환경과 직접 연결해 실생활 자동화 도구와 강의 실습 소재로 확장하는 API 탐험 프로젝트입니다.</p>
+
+        <div class="insight-box">
+          <span class="insight-tag">ONE-LINE SUMMARY · 핵심 가치</span>
+          <h3>“공개 API 하나를 직접 뚫어 AI 스킬로 연결하면, ‘카톡으로 보내줘’ 한 마디가 실제 자동화가 됩니다.”</h3>
+          <p>공개 API 활용 <strong>50선 카탈로그(요금·무료/유료 구분 포함)</strong>를 정리하고, 첫 실전 연동으로 <strong>카카오톡 나에게 보내기 OAuth · Access Token 자동 갱신 · <code>/send-kakao</code> 스킬</strong>을 완성해 실제 메시징에 활용 중입니다.</p>
+        </div>
+
+        <div class="meta-strip">
+          <div class="meta-cell">
+            <small>CATEGORY</small>
+            <strong>공개 API 연동 실험 · AI 스킬화</strong>
+            <span>OAuth 인증 · 토큰 갱신 · 50선 카탈로그</span>
+          </div>
+          <div class="meta-cell">
+            <small>MY ROLE</small>
+            <strong>API 탐색 · OAuth 디버깅 · 스킬 등록</strong>
+            <span>PowerShell REST 연동 · 시행착오 기록</span>
+          </div>
+          <div class="meta-cell">
+            <small>DELIVERABLES</small>
+            <strong>카카오톡 전송 스킬 + API 50선 스펙</strong>
+            <span>기상청·네이버·공공데이터 후속 탐험</span>
+          </div>
+          <div class="meta-cell">
+            <small>STATUS &amp; ACCESS</small>
+            <strong>1호 연동 운영 중 · 2호 API 확장 예정</strong>
+            <span>로컬 시크릿 분리 · GitHub 비공개</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">01 · Problem Recognition</p>
+            <h2 id="problem-title">공개 API 목록은 많지만,<br>인증 오류와 토큰 만료 앞에서 대부분 첫 발을 못 뗍니다.</h2>
+          </div>
+          <p class="section-desc">비전공자 강의 실습에서도 재현할 수 있도록 실제 인증 시행착오까지 정직하게 기록하며 연동했습니다.</p>
+        </div>
+
+        <div class="fields-grid reveal">
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">01</span>
+              <span class="field-label">OAUTH FRICTION</span>
+            </div>
+            <h3>첫 연동에서 막히는 OAuth 설정과 오류 코드</h3>
+            <p>리다이렉트 URI 등록, 동의항목 스코프 활성화, 클라이언트 시크릿 포함 여부 등 작은 설정 누락 하나로 <code>KOE006</code>·<code>KOE010</code>·<code>code -3</code> 오류가 연달아 터집니다.</p>
+            <ul>
+              <li>신규 개발자 콘솔 UI에서 설정 위치 변경</li><li>인가 코드 1~2분 만료로 교환 타이밍 실패</li><li>6시간마다 만료되는 Access Token 수동 갱신</li>
+            </ul>
+            <p class="audience">해법: 오류 6종 원인·해결표 문서화 + Refresh Token 자동 갱신 스킬화</p>
+          </article>
+          <article class="field">
+            <div class="field-top">
+              <span class="field-number">02</span>
+              <span class="field-label">SECRET EXPOSURE</span>
+            </div>
+            <h3>스크립트 안에 키를 적어 두는 보안 습관</h3>
+            <p>테스트 코드에 API 키와 토큰을 하드코딩하면 문서나 저장소에 실수로 유출되기 쉽습니다.</p>
+            <ul>
+              <li>토큰 파일과 실행 스크립트 혼재</li><li>Refresh Token 2개월 만료 관리 누락</li><li>강의 시연 시 키 노출 위험</li>
+            </ul>
+            <p class="audience">해법: 외부 시크릿 JSON 분리(<code>~/.claude/secrets/</code>) · 키 비노출 원칙</p>
+          </article>
+          <article class="field field--accent">
+            <div class="field-top">
+              <span class="field-number">03</span>
+              <span class="field-label">LECTURE MATERIAL</span>
+            </div>
+            <h3>강의에서 바로 쓸 공개 API 후보 정리 부재</h3>
+            <p>AI·AX 교육 실습에서 수강생이 무료로 체험할 만한 한국 특화 API를 매번 새로 찾기 번거로웠습니다.</p>
+            <ul>
+              <li>무료/유료 한도가 뒤섞인 목록</li><li>실생활 활용 시나리오 연결 부족</li><li>다음 미니앱 후보 선정 기준 부재</li>
+            </ul>
+            <p class="audience">해법: <code>03.spec.api-catalog.md</code> 한국 공개 API 활용 50선 정리</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="story-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">02 · Design &amp; Evolution</p>
+            <h2 id="story-title">한국 공개 API 50선 정리에서<br>카카오톡 자동 갱신 스킬 실전 가동까지.</h2>
+          </div>
+          <p class="section-desc"><code>public-apis-4Kr</code>에서 출발해 1호 실전 API(카카오톡)의 OAuth 시행착오 6건을 모두 해결하고, AI 명령 한 마디로 전송되는 스킬로 완성했습니다.</p>
+        </div>
+
+        <div class="flow-strip reveal">
+          <div class="flow-nodes">
+            <span>공개 API 50선 탐색</span>
+            <span class="flow-arrow">→</span>
+            <span>OAuth · 스코프 디버깅</span>
+            <span class="flow-arrow">→</span>
+            <span style="color:var(--wine);">Refresh Token 자동 갱신</span>
+            <span class="flow-arrow">→</span>
+            <span>/send-kakao AI 스킬 가동</span>
+          </div>
+          <span class="flow-caption">1호 연동 운영 중 · 2호 API(날씨·검색·공공데이터) 확장 예정</span>
+        </div>
+
+        <div class="timeline reveal">
+          <article class="tl-item">
+            <p class="tl-phase">STEP 01 · 카탈로그</p>
+            <h3>공개 API 활용 50선 스펙 정리</h3>
+            <p>한국 특화 공개 API를 대표 API명과 무료/유료 요금 체계로 분류해 강의 실습 소재로 정리했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--pivot">
+            <p class="tl-phase">STEP 02 · OAuth 돌파</p>
+            <h3>카카오 OAuth 시행착오 6건 해결</h3>
+            <p><code>KOE006</code>, <code>KOE010</code>, <code>code -3</code>, <code>401</code>(I/l 오독) 등 6가지 실제 오류 원인과 신 UI 설정 위치를 표로 기록했습니다.</p>
+          </article>
+          <article class="tl-item">
+            <p class="tl-phase">STEP 03 · 스킬화</p>
+            <h3>토큰 자동 갱신 & /send-kakao 완성</h3>
+            <p>6시간 유효 Access Token을 Refresh Token으로 자동 갱신한 뒤 전송하는 PowerShell 패턴을 AI 스킬로 등록했습니다.</p>
+          </article>
+          <article class="tl-item tl-item--end">
+            <p class="tl-phase">STEP 04 · 확장 후보</p>
+            <h3>2호 API 탐험 및 강의 미니앱 선정</h3>
+            <p>기상청 날씨, 네이버 검색, 공공데이터포털, 카카오맵, 유튜브 Data API 중 다음 실습용 미니앱을 선정할 예정입니다.</p>
+          </article>
+        </div>
+
+        <div class="insight-box reveal" style="margin-top: 28px;">
+          <span class="insight-tag">PRACTICAL API LESSON · 비전공자 연동 노하우</span>
+          <h3>“API를 연동할 때 OAuth 설정 위치, 동의할 권한, 토큰 갱신 주기를 확인합니다.”</h3>
+          <p>실제로 겪은 6가지 인증 오류와 해결 과정을 표로 남겨 두어, 향후 기업·입문자 AI 교육에서 “실패를 통과해 첫 자동화를 완성하는” 생생한 실습 교안으로 활용할 수 있습니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">03 · Core Features</p>
+            <h2 id="features-title">실생활 자동화와 교육 소재를 함께 키우는<br>네 가지 핵심 자산입니다.</h2>
+          </div>
+          <p class="section-desc">보안 키 분리 원칙을 지키면서 즉시 재사용 가능한 형태로 정리했습니다.</p>
+        </div>
+
+        <div class="feature-grid reveal">
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">01</span>
+              <span class="feature-tag">API CATALOG</span>
+            </div>
+            <h3>한국 특화 공개 API 활용 50선</h3>
+            <p><code>03.spec.api-catalog.md</code>에 대표 API명, 활용 아이디어, 무료/유료 요금 여부를 체계화해 실습 후보 선정 시간을 줄였습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">02</span>
+              <span class="feature-tag">AUTO REFRESH</span>
+            </div>
+            <h3>OAuth 토큰 자동 갱신 파이프라인</h3>
+            <p>6시간 만료 Access Token을 Refresh Token으로 자동 재발급한 뒤 메시징 API를 호출해 수동 재인증 번거로움을 없앴습니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">03</span>
+              <span class="feature-tag">AI SKILL</span>
+            </div>
+            <h3>자연어 한 줄 전송 스킬 (<code>/send-kakao</code>)</h3>
+            <p>“카톡으로 보내줘” 요청 한 번으로 토큰 갱신부터 URL 인코딩·POST 전송까지 AI 세션 안에서 완결합니다.</p>
+          </article>
+          <article class="feature-card">
+            <div class="feature-head">
+              <span class="feature-num">04</span>
+              <span class="feature-tag">ERROR PLAYBOOK</span>
+            </div>
+            <h3>OAuth 오류 6종 실전 트러블슈팅 표</h3>
+            <p><code>KOE006</code>·<code>KOE010</code>·<code>code -3</code>·<code>401</code> 원인과 신 콘솔 UI 메뉴 경로를 문서화해 재현 오류를 즉시 해결합니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="screen-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">04 · Interface &amp; Workflow Blueprint</p>
+            <h2 id="screen-title">시크릿 분리, 토큰 자동 갱신, 스킬 호출까지<br>안전한 3단계 연동 구조입니다.</h2>
+          </div>
+          <p class="section-desc">실제 API 키와 토큰을 완전히 제외한 비식별 연동 구조입니다.</p>
+        </div>
+
+        <div class="mockup-grid reveal">
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>01 · API 50선 카탈로그</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>03.spec.api-catalog.md</span><span style="color:#7a1220;font-weight:700;">50 APIs</span></div><div style="font-size:11px;line-height:1.7;color:#333;">• 완료: 카카오톡 나에게 보내기 (무료)<br>• 후보: 기상청 날씨 · 네이버 검색 · 공공데이터 · 카카오맵</div>
+            </div>
+            <p class="mockup-caption">강의 실습과 개인 자동화 후보를 무료/유료 기준으로 정리했습니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>02 · OAuth 자동 갱신 &amp; 전송</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>/send-kakao</span><span style="color:#165424;font-weight:700;">AUTO REFRESH</span></div><div class="ui-ai-box" style="margin-top:0;"><strong>1. secrets JSON 로드 → 2. Refresh Token 갱신 → 3. REST POST</strong>모든 키·토큰은 프로젝트 문서·Git 외부에 격리</div>
+            </div>
+            <p class="mockup-caption">시크릿 파일 격리와 토큰 자동 갱신으로 안전하고 끊김 없이 전송합니다.</p>
+          </div>
+          <div class="mockup-frame">
+            <div class="mockup-bar">
+              <span>03 · OAuth 시행착오 6종 교본</span>
+              <span class="mockup-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+            </div>
+            <div class="ui-panel">
+              <div class="ui-date-head"><span>DEBUG PLAYBOOK</span><span style="color:#1d4e89;font-weight:700;">6 ERRORS FIXED</span></div><div style="font-size:10.5px;line-height:1.65;color:#333;">• KOE006: Redirect URI 미등록<br>• KOE010: client_secret 누락/코드 만료<br>• code -3: talk_message 동의항목 비활성</div>
+            </div>
+            <p class="mockup-caption">비전공자 교육에서도 바로 써먹는 실전 오류 해결 가이드입니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="tech-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">05 · Architecture &amp; Tech Stack</p>
+            <h2 id="tech-title">가벼운 PowerShell REST 호출과<br>외부 시크릿 격리 구조입니다.</h2>
+          </div>
+          <p class="section-desc">별도 서버 없이 로컬 AI 세션에서 직접 공개 API를 호출하고 스킬로 재사용합니다.</p>
+        </div>
+
+        <div class="arch-diagram reveal" aria-label="API Nexus (API 탐험대) 시스템 구조">
+          <div class="arch-lanes">
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>SECRETS</small>
+                <strong>외부 격리 토큰 JSON</strong>
+                <span>Git·문서 밖 로컬 시크릿 경로</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">⇄</div>
+            <div class="arch-col">
+              <div class="arch-node arch-node--core">
+                <small>SKILL &amp; REST</small>
+                <strong>/send-kakao 스킬 + PowerShell REST</strong>
+                <span>OAuth Refresh 자동 갱신 · URL 인코딩 전송</span>
+              </div>
+            </div>
+            <div class="arch-arrow" aria-hidden="true">→</div>
+            <div class="arch-col">
+              <div class="arch-node">
+                <small>PUBLIC APIS</small>
+                <strong>카카오 API → 50선 확장</strong>
+                <span>날씨 · 검색 · 공공데이터 실습 미니앱</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-card">
+            <small>PROTOCOL</small>
+            <ul>
+              <li>REST API (HTTPS POST)</li><li>OAuth 2.0 (Access/Refresh)</li><li>URL Encoding 페이로드</li><li>PowerShell Invoke-RestMethod</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>ASSETS</small>
+            <ul>
+              <li><code>03.spec.api-catalog.md</code> (50선)</li><li><code>/send-kakao</code> AI 스킬</li><li>OAuth 오류 6종 해결표</li><li>강의 실습 미니앱 후보군</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>SECURITY</small>
+            <ul>
+              <li>키·토큰 외부 시크릿 분리</li><li>포트폴리오 키 값 전면 비노출</li><li>Refresh 2개월 주기 관리</li><li>최소 스코프(talk_message)</li>
+            </ul>
+          </div>
+          <div class="stack-card">
+            <small>NEXT</small>
+            <ul>
+              <li>링크 없는 순수 텍스트 전송 테스트</li><li>2호 API(날씨·검색·공공데이터) 연동</li><li>강의 실습용 미니앱 1~2개 제작</li><li>공용 API 호출 패턴 정리</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="solve-grid reveal">
+          <article class="solve-card">
+            <small>FIX 01 · OAUTH</small>
+            <h4>KOE006 · KOE010 · code -3 연쇄 인증 오류 해결</h4>
+            <p>개발자 콘솔 신 UI의 플랫폼 키 메뉴 경로와 <code>client_secret</code> 필수 파라미터, <code>talk_message</code> 스코프 활성화를 정확히 기록해 해결했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 02 · COPY</small>
+            <h4>시크릿 문자열 <code>I/l</code> 오독(401) 방지</h4>
+            <p>이미지·화면 육안 타이핑 시 발생하던 401 오류를 직접 복사 버튼 사용 원칙으로 표준화했습니다.</p>
+          </article>
+          <article class="solve-card">
+            <small>FIX 03 · SECURITY</small>
+            <h4>대외 문서에서 API 키·민감 예시 완전 격리</h4>
+            <p>포트폴리오 공개 시 실제 앱 ID·키·개인 메시지 예시를 배제하고 안전한 연동 구조와 교훈만 수록했습니다.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--paper" aria-labelledby="status-title">
+      <div class="wrap">
+        <div class="section-heading reveal">
+          <div>
+            <p class="eyebrow">06 · Status &amp; Repository</p>
+            <h2 id="status-title">현재 상태와<br>저장소 공개 범위.</h2>
+          </div>
+          <p class="section-desc">모든 포트폴리오 프로젝트는 실제 진행 상태와 코드 공개 여부를 동일 규격으로 정직하게 안내합니다.</p>
+        </div>
+
+        <div class="repo-panel reveal">
+          <div class="repo-col">
+            <small>PROJECT STATUS</small>
+            <span class="pill pill--dev"><i class="pill-dot" aria-hidden="true"></i>운영 · 확장 진행 중</span>
+            <h3>1호 연동 운영 중 · 2호 API 확장 대기</h3>
+            <p>카카오톡 자동 갱신 전송 스킬과 API 50선 카탈로그를 완료해 운영 중이며, 기상청·네이버·공공데이터 등 후속 API 실습 연동을 준비하고 있습니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>SOURCE CODE · GITHUB</small>
+            <span class="pill pill--private">GitHub · 비공개(Private)</span>
+            <h3>로컬·비공개 관리</h3>
+            <p>개인 OAuth 연동 설정과 내부 카탈로그를 비공개로 관리합니다.</p>
+          </div>
+          <div class="repo-col">
+            <small>LIVE SERVICE · ACCESS</small>
+            <span class="pill pill--dev">로컬 AI 스킬 연동</span>
+            <h3>AI 세션 내 호출 가능</h3>
+            <p>공개 웹 서비스가 아닌 로컬 API 자동화 및 강의 실습 연구 프로젝트입니다.</p>
+            
+          </div>
+        </div>
+
+        <div class="detail-nav-footer reveal">
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button secondary" href="tool-local-rag-mcp.html"><span aria-hidden="true">←</span> 이전: 로컬 RAG · MCP</a>
+            <a class="button secondary" href="../index.html#works">Works 전체 목록</a>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:10px;align-items:center;">
+            <a class="button" href="tool-remotion-video.html">다음: Remotion 영상 엔진 <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-name">문주환 코치 <span style="font-family:var(--sans);font-size:11.5px;font-weight:400;margin-left:10px;color:var(--muted);">Works Tool 10</span></p>
+      <p>API Nexus (API 탐험대) 상세페이지</p>
+      <a href="../index.html#home">포트폴리오 메인으로 ↗</a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      document.documentElement.classList.add('js-ready');
+      const progressBar = document.getElementById('scrollProgress');
+      function updateProgress() {
+        const doc = document.documentElement;
+        const max = doc.scrollHeight - doc.clientHeight;
+        const pct = max > 0 ? (window.scrollY / max) * 100 : 0;
+        progressBar.style.width = Math.min(100, Math.max(0, pct)) + '%';
+      }
+      window.addEventListener('scroll', updateProgress, { passive: true });
+      updateProgress();
+
+      const menuBtn = document.querySelector('.menu-toggle');
+      const nav = document.getElementById('site-nav');
+      function closeMenu() {
+        nav.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+      }
+      menuBtn.addEventListener('click', function () {
+        const open = menuBtn.getAttribute('aria-expanded') !== 'true';
+        menuBtn.setAttribute('aria-expanded', String(open));
+        nav.classList.toggle('open', open);
+      });
+      nav.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', closeMenu);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && nav.classList.contains('open')) {
+          closeMenu();
+          menuBtn.focus();
+        }
+      });
+
+      const reveals = document.querySelectorAll('.reveal');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -30px 0px' });
+        reveals.forEach(function (el) { observer.observe(el); });
+      } else {
+        reveals.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+</body>
+</html>
